@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sage Builders Case Study: Contractor &amp; Roofing Websites | Decibel</title>
+<meta name="description" content="A website for Sage Builders, a Pocatello general contractor, and a dedicated site for its roofing division, Sage Roofers of Idaho.">
+<link rel="canonical" href="https://decibeldevelopment.com/sage.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Decibel Development">
+<meta name="theme-color" content="#071D23">
+<meta name="geo.region" content="US-ID"><meta name="geo.placename" content="Pocatello">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Decibel Development"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Sage Builders Case Study: Contractor &amp; Roofing Websites | Decibel"><meta property="og:description" content="A website for Sage Builders, a Pocatello general contractor, and a dedicated site for its roofing division, Sage Roofers of Idaho."><meta property="og:url" content="https://decibeldevelopment.com/sage.html">
+<meta property="og:image" content="https://decibeldevelopment.com/og/sage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Sage Builders Case Study: Contractor &amp; Roofing Websites">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Sage Builders Case Study: Contractor &amp; Roofing Websites | Decibel"><meta name="twitter:description" content="A website for Sage Builders, a Pocatello general contractor, and a dedicated site for its roofing division, Sage Roofers of Idaho."><meta name="twitter:image" content="https://decibeldevelopment.com/og/sage.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://decibeldevelopment.com/sage.html#work", "name": "Sage Builders Case Study: Contractor & Roofing Websites", "headline": "Sage Builders Case Study: Contractor & Roofing Websites", "description": "A website for Sage Builders, a Pocatello general contractor, and a dedicated site for its roofing division, Sage Roofers of Idaho.", "url": "https://decibeldevelopment.com/sage.html", "image": "https://decibeldevelopment.com/og/sage.jpg", "keywords": "contractor website, roofing website, web design, Pocatello, local SEO", "creator": {"@id": "https://decibeldevelopment.com/#org"}, "publisher": {"@id": "https://decibeldevelopment.com/#org"}, "about": {"@type": "Organization", "name": "Sage Builders LLC", "url": "https://sagebuildersofidaho.com"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://decibeldevelopment.com/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://decibeldevelopment.com/#work"}, {"@type": "ListItem", "position": 3, "name": "Sage Builders LLC", "item": "https://decibeldevelopment.com/sage.html"}]}, {"@type": ["ProfessionalService", "Organization"], "@id": "https://decibeldevelopment.com/#org", "name": "Decibel Development", "url": "https://decibeldevelopment.com/"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@400..800&family=Geist+Mono:wght@400;500&family=Josefin+Sans:wght@300;400;600;700&display=swap">
+<style>
+/* Layout: Decibel's night shell around Sage's world (near-black, warm gold, Josefin Sans), then the roofing division
+   in its own navy. One 12-column grid, 1360px max. Centrepiece: the Berkshire Road parade home as a scroll-driven filmstrip. */
+:root{
+  --night:#071D23; --ink:#0F343C; --signal:#00C6E6; --coral:#F47F55; --paper:#F8F4EC;
+  --on-night:#F8F4EC; --on-night-2:rgba(248,244,236,.66); --on-night-3:rgba(248,244,236,.42); --night-line:rgba(248,244,236,.12);
+  --on-paper:#0F343C; --on-paper-2:rgba(15,52,60,.7); --on-paper-3:rgba(15,52,60,.5); --paper-line:rgba(15,52,60,.14);
+  /* Sage Builders, from the shipped site */
+  --s-black:#0D0D0D; --s-char:#161616; --s-gold:#C4A92E; --s-gold-deep:#958225; --s-white:#FFFFFF; --s-bone:#F4F1E8;
+  --s-w2:rgba(255,255,255,.66); --s-w3:rgba(255,255,255,.42); --s-wline:rgba(255,255,255,.12);
+  --s-k2:rgba(13,13,13,.68); --s-k3:rgba(13,13,13,.46); --s-kline:rgba(13,13,13,.12);
+  /* Sage Roofers of Idaho */
+  --r-navy:#0C1829; --r-navy-2:#13243B; --r-gold:#B8970E; --r-gold-2:#D4AF37; --r-cream:#F5F4EF;
+  /* the shell's base styles read these */
+  --f-black:var(--night); --f-off:var(--on-night); --f-orange:var(--s-gold); --f-off-2:var(--on-night-2); --f-off-3:var(--on-night-3); --f-off-line:var(--night-line);
+  --f-blk-2:var(--s-k2); --f-blk-3:var(--s-k3); --f-blk-line:var(--s-kline);
+
+  --f-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --f-sage:"Josefin Sans","Futura","Century Gothic",Arial,sans-serif;
+
+  --t-display:clamp(2.5rem,5.8vw,6.25rem); --t-h3:clamp(1.5rem,2.2vw,2rem);
+  --t-lede:clamp(1.0625rem,1.35vw,1.3125rem); --t-body:1.0625rem; --t-ui:.9375rem; --t-label:.75rem;
+  --ease-out:cubic-bezier(0.23,1,0.32,1); --ease-in-out:cubic-bezier(0.77,0,0.175,1);
+  --hdr:72px; --gutter:clamp(16px,4vw,48px); --max:1360px;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:var(--hdr);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--f-black);color:var(--f-off);font:400 var(--t-body)/1.55 var(--f-body);overflow-x:clip}
+img,svg,canvas{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4,p,figure{margin:0}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance}
+p{text-wrap:pretty}
+::selection{background:var(--f-orange);color:var(--f-off)}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:6px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:200;background:var(--paper);color:var(--night);padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + 12px)}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.label{font:500 var(--t-label)/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--f-off-2);display:flex;align-items:center;gap:10px}
+.label::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--f-orange);flex:none}
+.on-off{background:var(--f-off);color:var(--f-black);color-scheme:light}
+.on-off .label{color:var(--f-blk-2)}
+.on-off :focus-visible{outline-color:var(--f-black)}
+.light{background:var(--paper);color:var(--on-paper);color-scheme:light}
+.light .label{color:var(--on-paper-2)}
+.light .label::before{background:var(--coral)}
+.night{background:var(--night);color:var(--on-night)}
+.night .label{color:var(--on-night-2)}
+.night .label::before{background:var(--signal)}
+
+/* Buttons */
+.btn{-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;gap:10px;padding-block:15px;padding-inline:24px 22px;border-radius:999px;border:1px solid transparent;font:600 var(--t-ui)/1 var(--f-body);text-decoration:none;cursor:pointer;white-space:nowrap;transition-property:scale,background-color,color,box-shadow;transition-duration:150ms;transition-timing-function:ease-out}
+.btn:not(:disabled):active{scale:.96}
+.btn svg{width:1.1em;height:1.1em;flex:none}
+.btn-coral{background:var(--coral);color:var(--night)}
+.btn-night{background:var(--night);color:var(--paper)}
+.btn-paper{background:var(--paper);color:var(--night)}
+.btn-lg{padding-block:19px;padding-inline:30px 26px;font-size:1.0625rem}
+@media (hover:hover) and (pointer:fine){.btn-paper:hover{background:#fff}.btn-coral:hover{background:#F66B3C}.btn-night:hover{background:#0C2C34}}
+.toggle{-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;gap:10px;height:40px;padding-inline:14px 16px;border-radius:999px;border:1px solid transparent;cursor:pointer;background:rgba(237,235,218,.08);box-shadow:inset 0 0 0 1px var(--f-off-line);color:var(--f-off);font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;transition-property:scale,background-color;transition-duration:150ms;transition-timing-function:ease-out}
+.toggle:active{scale:.96}
+.toggle i{width:26px;height:14px;border-radius:999px;background:rgba(237,235,218,.2);position:relative;transition:background-color 200ms ease}
+.toggle i::after{content:"";position:absolute;top:2px;left:2px;width:10px;height:10px;border-radius:50%;background:var(--f-off);transition:translate 200ms var(--ease-out)}
+.toggle[aria-pressed="true"] i{background:var(--f-orange)}
+.toggle[aria-pressed="true"] i::after{translate:12px 0}
+@media (hover:hover) and (pointer:fine){.toggle:hover{background:rgba(237,235,218,.12)}}
+
+/* Header */
+.hdr{position:fixed;inset:0 0 auto;z-index:60;padding-top:env(safe-area-inset-top,0px);color:var(--on-night);transition-property:background-color,box-shadow;transition-duration:200ms;transition-timing-function:ease-out}
+.hdr[data-scrolled="true"]{background:rgba(6,6,6,.78);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 rgba(237,235,218,.1)}
+.hdr-progress{position:absolute;left:0;right:0;bottom:0;height:2px;overflow:hidden;pointer-events:none}
+.hdr-progress i{display:block;height:100%;background:var(--signal);transform-origin:left;transform:scaleX(var(--sp,0))}
+.nav{height:var(--hdr);display:flex;align-items:center;gap:24px}
+.brand{display:flex;flex:none;text-decoration:none}
+.brand svg{height:36px;width:auto}
+.crumb{display:flex;align-items:center;gap:10px;font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--on-night-3)}
+.crumb a{color:var(--on-night-2);text-decoration:none;transition:color 120ms ease}
+@media (hover:hover) and (pointer:fine){.crumb a:hover{color:var(--on-night)}}
+.nav .btn{margin-left:auto;padding-block:12px;padding-inline:20px 18px}
+
+/* Entrance + reveals */
+@keyframes in-fade{from{opacity:0}}
+@keyframes in-up{from{opacity:0;transform:translateY(12px);filter:blur(4px)}}
+@keyframes rise{from{transform:translateY(105%)}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}}
+@keyframes unveil{from{clip-path:inset(100% 0 0 0 round 20px)}}
+.enter{animation:in-fade 300ms var(--ease-out) both;animation-delay:var(--d,0ms)}
+@media (prefers-reduced-motion:no-preference){.enter{animation-name:in-up}}
+.wm{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.wm-i{display:inline-block}
+@media (prefers-reduced-motion:no-preference){
+  .rv-wait[data-reveal="words"] .wm-i{transform:translateY(108%)}
+  .rv-in[data-reveal="words"] .wm-i{transition:transform 650ms var(--ease-out);transition-delay:calc(var(--wi) * 80ms)}
+  .rv-wait[data-reveal="up"]{opacity:0;transform:translateY(12px);filter:blur(4px)}
+  .rv-in[data-reveal="up"]{transition-property:opacity,transform,filter;transition-duration:300ms;transition-timing-function:var(--ease-out);transition-delay:calc(var(--ri,0) * 100ms)}
+  .rv-wait[data-reveal="clip"] > *{clip-path:inset(100% 0 0 0)}
+  .rv-in[data-reveal="clip"] > *{transition:clip-path 1100ms var(--ease-in-out);transition-delay:calc(var(--ri,0) * 120ms + var(--ci,0) * 70ms)}
+}
+@media (prefers-reduced-motion:reduce){.rv-wait[data-reveal]{opacity:0}.rv-in[data-reveal]{transition:opacity 300ms ease-out}}
+
+.sec{padding-block:clamp(88px,11vw,160px)}
+.head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px 24px;margin-bottom:clamp(40px,6vw,80px);align-items:end}
+.head .label{grid-column:1 / -1}
+.head h2{grid-column:1 / span 7;font-size:var(--t-display);font-weight:800;font-stretch:90%;line-height:.94;letter-spacing:-.03em}
+.head p{grid-column:9 / span 4;max-width:42ch;color:var(--f-off-2)}
+.on-off .head p{color:var(--f-blk-2)}
+.light .head p{color:var(--on-paper-2)}
+.night .head p{color:var(--on-night-2)}
+
+
+body{background:var(--night);color:var(--on-night)}
+::selection{background:var(--s-gold);color:var(--s-black)}
+.bone{background:var(--s-bone);color:var(--s-black);color-scheme:light}
+.bone :focus-visible{outline-color:var(--s-black)}
+.bone .head p{color:var(--s-k2)}
+.coal{background:var(--s-black);color:var(--s-white)}
+.coal .head p{color:var(--s-w2)}
+.gold{color:var(--s-gold)}
+.kicker{font:600 .8125rem/1 var(--f-sage);letter-spacing:.22em;text-transform:uppercase;color:var(--s-gold);display:flex;align-items:center;gap:14px}
+.kicker::before{content:"";width:36px;height:1px;background:currentColor}
+
+/* ===== Hero ===== */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--s-black);color:var(--s-white);isolation:isolate}
+.hero-img,.hero-vid{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(calc(1.04 + var(--hz,0)));animation:settle 2600ms var(--ease-out) both}
+/* The photo paints first; the video fades in over it once it is actually playing. */
+.hero-vid{opacity:0;transition:opacity 900ms var(--ease-out)}
+.hero-vid.is-on{opacity:1}
+.hero .icon-btn{grid-column:12;justify-self:end;align-self:end}
+.icon-btn{-webkit-tap-highlight-color:transparent;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;background:rgba(13,13,13,.5);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);transition-property:scale,background-color,opacity;transition-duration:150ms;transition-timing-function:ease-out}
+.icon-btn:active{scale:.96}
+.icon-btn[hidden]{display:none}
+.icon-btn svg{width:18px;height:18px}
+.swap{display:grid}
+.swap > *{grid-area:1 / 1;transition-property:opacity,scale,filter;transition-duration:300ms;transition-timing-function:cubic-bezier(.2,0,0,1)}
+.swap .is-off{opacity:0;scale:.25;filter:blur(4px)}
+@media (hover:hover) and (pointer:fine){.icon-btn:hover{background:rgba(13,13,13,.7)}}
+@keyframes settle{from{transform:scale(1.16)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,13,13,.62) 0%,rgba(13,13,13,.18) 36%,rgba(13,13,13,.5) 64%,rgba(13,13,13,.96) 100%)}
+.hero-in{width:100%;padding-top:calc(var(--hdr) + 40px);padding-bottom:clamp(40px,6vw,80px)}
+.hero-logo{width:clamp(150px,16vw,230px);height:auto;color:var(--s-white);margin-bottom:clamp(20px,3vw,36px)}
+.hero-logo svg{width:100%;height:auto;display:block}
+.masthead{margin:0;font:700 clamp(3.6rem,12.4vw,12.5rem)/.86 var(--f-sage);letter-spacing:.02em;text-transform:uppercase}
+.masthead .ln{display:block;overflow:hidden;padding-bottom:.04em;margin-bottom:-.04em}
+.masthead .ln > span{display:inline-block;animation:rise 1000ms var(--ease-out) both;animation-delay:var(--d)}
+.masthead .ln:last-child > span{color:var(--s-gold)}
+@keyframes rise{from{transform:translateY(105%)}}
+.hero-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:end;margin-top:clamp(28px,4vw,56px);padding-top:24px;border-top:1px solid var(--s-wline)}
+.hero h1{grid-column:1 / span 6;font:600 clamp(1.375rem,2vw,1.875rem)/1.2 var(--f-display);font-stretch:96%;letter-spacing:-.015em;max-width:28ch}
+.meta{grid-column:7 / span 5;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin:0}
+.meta div{display:grid;gap:5px;min-width:0}
+.meta dt{font:500 var(--t-label)/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--s-w3)}
+.meta dd{margin:0;font-weight:500;line-height:1.4}
+@media (prefers-reduced-motion:reduce){.masthead .ln > span{animation-name:in-fade;animation-duration:400ms}.hero-img,.hero-vid{animation:none}}
+
+/* ===== Brief ===== */
+.brief{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:start}
+.brief-q{grid-column:1 / span 9;font:600 clamp(1.75rem,3.4vw,3.125rem)/1.12 var(--f-display);font-stretch:96%;letter-spacing:-.02em}
+.brief-q span{color:var(--s-k3)}
+.brief-cols{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(32px,4vw,56px);padding-top:24px;border-top:1px solid var(--s-kline)}
+.brief-cols h3{font:500 var(--t-label)/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--s-k3);margin-bottom:10px}
+.brief-cols p{color:var(--s-k2)}
+.stats{grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(40px,5vw,72px)}
+.stat{display:grid;gap:8px;padding-top:18px;border-top:2px solid var(--s-black)}
+.stat b{font:700 clamp(2.75rem,5.4vw,5rem)/.9 var(--f-sage);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.stat span{font:600 .75rem/1.3 var(--f-sage);letter-spacing:.18em;text-transform:uppercase;color:var(--s-k2)}
+
+/* ===== Filmstrip: Berkshire Road ===== */
+.reel{position:relative;height:420vh;background:var(--s-black);color:var(--s-white)}
+.reel-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;padding-top:calc(var(--hdr) + clamp(16px,3vw,36px));padding-bottom:clamp(20px,3vw,40px)}
+.reel-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.reel-head h2{font:700 clamp(2.25rem,5vw,4.75rem)/.92 var(--f-sage);text-transform:uppercase;letter-spacing:.01em}
+.reel-head h2 span{display:block;font-weight:300;color:var(--s-gold);letter-spacing:.05em}
+.reel-head p{max-width:36ch;color:var(--s-w2)}
+.track-wrap{position:relative;min-height:0;min-width:0;display:flex;align-items:center}
+.track{display:flex;gap:clamp(12px,1.6vw,24px);padding-inline:var(--gutter);will-change:transform;transform:translate3d(var(--tx,0px),0,0)}
+.frame{position:relative;flex:none;height:min(56vh,620px);aspect-ratio:4 / 3;margin:0;border-radius:6px;overflow:hidden;background:var(--s-char)}
+.frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.12) translateX(var(--px,0px))}
+.frame figcaption{position:absolute;left:14px;bottom:14px;font:600 .75rem/1 var(--f-sage);letter-spacing:.18em;text-transform:uppercase;color:#fff;padding:8px 10px;background:rgba(13,13,13,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:3px}
+.frame.title-card{aspect-ratio:3 / 4;background:var(--s-gold);color:var(--s-black);display:grid;align-content:space-between;padding:clamp(20px,2.4vw,32px)}
+.title-card b{font:700 clamp(2rem,3.4vw,3.25rem)/.95 var(--f-sage);text-transform:uppercase}
+.title-card dl{margin:0;display:grid;gap:12px}
+.title-card dt{font:600 .6875rem/1 var(--f-sage);letter-spacing:.2em;text-transform:uppercase;opacity:.65}
+.title-card dd{margin:4px 0 0;font:600 1.125rem/1.2 var(--f-sage)}
+.reel-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--s-w3)}
+.reel-bar{position:relative;flex:1;max-width:320px;height:2px;background:var(--s-wline);overflow:hidden}
+.reel-bar i{position:absolute;inset:0;background:var(--s-gold);transform-origin:left;transform:scaleX(var(--rp,0))}
+@media (prefers-reduced-motion:reduce){.reel{height:auto}.reel-stage{position:relative;height:auto;gap:28px}.track-wrap{overflow-x:auto;scroll-snap-type:x mandatory}.frame{scroll-snap-align:start}.frame img{transform:none}}
+
+/* ===== The site ===== */
+.site{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:center}
+.browser{grid-column:1 / span 8;border-radius:14px;overflow:hidden;background:#111;box-shadow:0 0 0 1px rgba(13,13,13,.1),0 60px 120px -60px rgba(13,13,13,.75)}
+.browser-bar{display:flex;align-items:center;gap:6px;height:34px;padding-inline:14px;background:#1C1C1C;border-bottom:1px solid rgba(255,255,255,.06)}
+.browser-bar i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.18)}
+.browser-bar span{margin-left:10px;font:500 .75rem/1 var(--f-mono);color:rgba(255,255,255,.45)}
+/* Rebuilt hero of sagebuildersofidaho.com */
+.mini{position:relative;aspect-ratio:16 / 10;overflow:hidden;color:#fff;font-family:var(--f-sage);isolation:isolate;container-type:inline-size}
+.mini > img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.mini::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(13,13,13,.86) 0%,rgba(13,13,13,.55) 55%,rgba(13,13,13,.25) 100%)}
+.mini-nav{display:flex;justify-content:space-between;align-items:center;padding:3.2cqi 4.4cqi}
+.mini-nav .lg{width:13cqi;color:#fff}
+.mini-nav .lg svg{width:100%;height:auto;display:block}
+.mini-nav ul{display:flex;gap:2.6cqi;list-style:none;margin:0;padding:0;font-size:1.25cqi;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.mini-nav b{font-size:1.2cqi;letter-spacing:.14em;padding:1.2cqi 1.8cqi;background:var(--s-gold-deep);border-radius:.4cqi}
+.mini-copy{position:absolute;left:4.4cqi;bottom:9cqi;max-width:58cqi}
+.mini-copy small{display:block;font-size:1.2cqi;letter-spacing:.2em;color:var(--s-gold);margin-bottom:2cqi}
+.mini-copy h4{margin:0;font-size:8.4cqi;line-height:.92;font-weight:700;text-transform:uppercase}
+.mini-copy h4 span{display:block;color:var(--s-gold)}
+.mini-copy p{margin:2.2cqi 0 0;font-size:1.55cqi;line-height:1.5;color:rgba(255,255,255,.82);max-width:46cqi}
+.mini-copy .cta{display:flex;gap:1.4cqi;margin-top:2.8cqi}
+.mini-copy .cta span{font-size:1.2cqi;font-weight:600;letter-spacing:.16em;padding:1.5cqi 2.2cqi;border-radius:.4cqi}
+.mini-copy .cta span:first-child{background:var(--s-gold-deep)}
+.mini-copy .cta span:last-child{box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
+.site-notes{grid-column:10 / span 3;list-style:none;margin:0;padding:0;border-top:1px solid var(--s-kline)}
+.site-notes li{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:10px;padding-block:18px;border-bottom:1px solid var(--s-kline)}
+.site-notes span{font:500 var(--t-label)/1.7 var(--f-mono);color:var(--s-gold-deep)}
+.site-notes b{display:block;font:700 1.125rem/1.2 var(--f-display);font-stretch:95%;letter-spacing:-.01em;margin-bottom:4px}
+.site-notes p{color:var(--s-k2);font-size:.9375rem}
+
+/* Trades */
+.trades{list-style:none;margin:clamp(56px,7vw,96px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--s-kline);border-left:1px solid var(--s-kline)}
+.trades li{position:relative;padding:22px 18px 20px;border-right:1px solid var(--s-kline);border-bottom:1px solid var(--s-kline);display:grid;gap:26px;min-height:132px;transition:background-color 200ms ease}
+.trades li span{font:500 .6875rem/1 var(--f-mono);color:var(--s-k3)}
+.trades li b{font:600 1.125rem/1.1 var(--f-sage);letter-spacing:.06em;text-transform:uppercase;align-self:end}
+.trades li.is-roof{background:var(--r-navy);color:#fff}
+.trades li.is-roof span{color:var(--r-gold-2)}
+.trades li.is-roof a{position:absolute;inset:0;border-radius:0}
+.trades li.is-roof em{position:absolute;right:16px;top:18px;font:500 .6875rem/1 var(--f-mono);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:var(--r-gold-2);display:flex;gap:6px;align-items:center}
+@media (hover:hover) and (pointer:fine){.trades li:not(.is-roof):hover{background:#fff}.trades li.is-roof:hover{background:var(--r-navy-2)}}
+
+/* ===== Roofing division ===== */
+.roof{background:var(--r-navy);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.roof .head p{color:rgba(255,255,255,.66)}
+.roof-mark{position:absolute;right:-6vw;top:clamp(40px,6vw,80px);width:min(48vw,640px);z-index:-1;opacity:.06;color:#fff}
+.roof-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:start}
+.roof-browser{grid-column:1 / span 7;border-radius:14px;overflow:hidden;box-shadow:0 60px 120px -60px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.06)}
+.roof-browser .browser-bar{background:#0A1322}
+.rmini{position:relative;aspect-ratio:16 / 10;overflow:hidden;font-family:var(--f-sage);color:#fff;isolation:isolate;container-type:inline-size}
+.rmini > img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.rmini::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,24,41,.9) 0%,rgba(12,24,41,.55) 52%,rgba(12,24,41,.05) 100%)}
+.rmini .mini-nav .lg{width:17cqi}
+.rmini .mini-nav .lg svg{width:100%;height:auto;display:block}
+.rmini .mini-nav b{background:var(--r-gold)}
+.rmini .mini-copy small{color:var(--r-gold-2)}
+.rmini .mini-copy h4{font-size:7.6cqi}
+.rmini .mini-copy h4 span{color:var(--r-gold-2)}
+.rmini .mini-copy .cta span:first-child{background:var(--r-gold)}
+.roof-side{grid-column:9 / span 4;display:grid;gap:28px}
+.roof-side h3{font:700 clamp(1.5rem,2.2vw,2rem)/1.1 var(--f-display);font-stretch:95%;letter-spacing:-.02em}
+.roof-side p{color:rgba(255,255,255,.7)}
+.why{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.12)}
+.why li{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:10px;padding-block:16px;border-bottom:1px solid rgba(255,255,255,.12)}
+.why span{font:500 var(--t-label)/1.7 var(--f-mono);color:var(--r-gold-2)}
+.why b{display:block;font-weight:600;margin-bottom:3px}
+.why p{font-size:.9375rem}
+/* Climate strip */
+.climate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(48px,6vw,88px)}
+.cl{position:relative;border-radius:18px;padding:clamp(18px,2vw,26px);background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);display:grid;gap:10px;overflow:hidden;min-height:180px;align-content:space-between}
+.cl b{font:700 clamp(2.25rem,4vw,3.75rem)/.9 var(--f-sage);color:#fff;font-variant-numeric:tabular-nums}
+.cl b small{font-size:.42em;font-weight:600;letter-spacing:.08em;margin-left:4px;color:var(--r-gold-2)}
+.cl > span{font:600 .75rem/1.35 var(--f-sage);letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.cl i{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--r-gold);transform-origin:left;transform:scaleX(var(--fill,0));transition:transform 1400ms var(--ease-out)}
+.cl-note{margin-top:16px;font:500 var(--t-label)/1.5 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+/* Family */
+.family{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:clamp(48px,6vw,88px)}
+.fam{border-radius:18px;padding:clamp(22px,3vw,40px);display:grid;gap:26px;align-content:space-between;min-height:260px}
+.fam-b{background:var(--s-black);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.fam-r{background:var(--r-cream);color:var(--r-navy)}
+.fam .lg{width:min(240px,70%);color:#fff}
+.fam-r .lg{color:var(--r-navy)}
+.fam .lg svg{width:100%;height:auto;display:block}
+.sw{display:flex;gap:8px;flex-wrap:wrap}
+.sw span{display:inline-flex;align-items:center;gap:8px;font:500 .75rem/1 var(--f-mono);padding:6px 10px 6px 6px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(127,127,127,.25)}
+.sw i{width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(127,127,127,.3)}
+.fam p{font-size:.9375rem;opacity:.75;max-width:40ch}
+
+/* Delivered */
+.shipped{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.shipped h2{grid-column:1 / span 5;font-size:var(--t-display);font-weight:800;font-stretch:90%;letter-spacing:-.03em;line-height:.94}
+.shipped ul{grid-column:7 / span 6;list-style:none;margin:0;padding:0;border-top:1px solid var(--night-line)}
+.shipped li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:16px;padding-block:22px;border-bottom:1px solid var(--night-line)}
+.shipped li span{font:500 var(--t-label)/1.7 var(--f-mono);color:var(--signal)}
+.shipped li b{display:block;font:700 1.25rem/1.2 var(--f-display);font-stretch:95%;letter-spacing:-.01em;margin-bottom:4px}
+.shipped li p{color:var(--on-night-2);font-size:var(--t-ui)}
+
+/* Next */
+.next{background:var(--signal);color:var(--night);padding-block:clamp(64px,9vw,128px)}
+.next .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:end}
+.next .label{grid-column:1 / -1;color:rgba(7,29,35,.7)}
+.next .label::before{background:var(--night)}
+.next h2{grid-column:1 / span 8;font-size:clamp(3rem,7.4vw,7.5rem);font-weight:800;font-stretch:88%;letter-spacing:-.035em;line-height:.9}
+.next-side{grid-column:9 / span 4;display:grid;gap:20px;justify-items:start}
+.next-side p{color:rgba(7,29,35,.78);font-size:var(--t-lede)}
+.next-link{display:inline-flex;gap:10px;align-items:center;font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--night);text-decoration:none;border-bottom:1px solid rgba(7,29,35,.4);padding-bottom:4px}
+
+/* Footer */
+.foot{position:relative;overflow:hidden;isolation:isolate;background:var(--night);color:var(--on-night);padding-block:clamp(56px,7vw,96px) calc(env(safe-area-inset-bottom,0px) + 28px)}
+.foot > .wrap{position:relative;z-index:1}
+.wm-waves{position:absolute;z-index:0;left:0;right:0;width:100%;top:0;height:200px;pointer-events:none}
+.wm-stage{position:relative}
+.wordmark{position:relative;width:100%;height:auto;color:var(--on-night);overflow:visible}
+.wordmark .ltr{fill:currentColor}
+.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;padding-top:20px;border-top:1px solid var(--night-line);font:500 var(--t-label)/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--on-night-3)}
+.foot-bottom a{color:var(--on-night-2);text-decoration:none}
+
+
+
+/* Responsive */
+@media (max-width:1080px){
+  .hero h1,.meta{grid-column:1 / -1}
+  .hero .icon-btn{grid-column:1 / -1;justify-self:center}
+  .brief-q{grid-column:1 / -1}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .browser,.site-notes{grid-column:1 / -1}
+  .trades{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .roof-browser,.roof-side{grid-column:1 / -1}
+  .climate{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .head h2,.head p{grid-column:1 / -1}
+  .shipped h2,.shipped ul{grid-column:1 / -1}
+  .next h2,.next-side{grid-column:1 / -1}
+}
+@media (max-width:760px){
+  :root{--hdr:64px}
+  .crumb{display:none}
+  .brand svg{height:31px}
+  .nav .btn{padding-block:11px;padding-inline:16px 14px}
+  .hero-in{text-align:center}
+  .hero-logo{margin-inline:auto}
+  .hero h1{margin-inline:auto}
+  .meta{text-align:left}
+  .brief-cols{grid-template-columns:minmax(0,1fr)}
+  .reel{height:360vh}
+  .reel-head p{display:none}
+  .frame{height:48vh}
+  .family{grid-template-columns:minmax(0,1fr)}
+  .mini-nav ul{display:none}
+}
+</style>
+<link rel="stylesheet" href="navigation.css">
+<script defer src="navigation.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="mark" viewBox="0 0 429 472">
+      <path fill="currentColor" d="M180.783 135.8C161.958 135.8 146.737 151.024 146.686 169.851V235.163C146.585 249.372 134.356 261.906 120.099 261.957L14.1561 262.262C5.78423 262.262 0 269.468 0 277.486V457.892C0.0507388 465.2 6.95122 471.848 14.0039 471.848L79.3556 472C87.8289 472 94.8309 466.672 94.8309 457.892V365.735C94.8309 350.41 105.74 336.962 121.773 336.911L239.893 336.353C262.726 336.251 280.687 316.815 281.905 294.283L282.412 236.584C282.514 223.085 294.082 210.094 308.289 210.043L414.181 209.738C423.466 209.738 430.113 202.075 428.845 192.738C418.494 116.668 370.799 51.2547 300.526 20.1974C296.061 18.2183 290.937 20.0959 287.588 22.6333C284.391 25.0691 282.209 29.2812 282.209 33.8484L282.362 105.96C282.362 122.91 269.931 135.8 252.933 135.8H180.833H180.783Z"/>
+      <path fill="currentColor" d="M95.1861 148.08L94.7802 196.087C94.7294 203.192 88.3363 209.738 80.9285 209.738H14.968C5.63201 209.738 0 202.38 0 193.601L0.152217 13.245C0.152217 6.14041 7.25566 0 14.2069 0H216.756C225.686 0 230.405 5.73444 230.354 13.245V67.7476C230.253 75.8164 224.722 83.2762 216.046 83.327L162.314 83.5807C126.441 83.7837 97.0634 111.898 95.1353 148.08H95.1861Z"/>
+      <path fill="currentColor" d="M146.99 458.298L146.838 403.339C146.838 395.778 153.181 388.876 160.791 388.825L242.684 388.318C291.596 386.339 330.817 346.248 333.963 297.835L334.268 278.907C334.42 269.163 340.965 262.008 350.504 262.008H413.369C423.314 262.059 429.91 269.214 428.642 278.907C418.545 355.129 369.633 421.608 299.511 453.224C274.7 464.388 248.113 471.645 220.663 471.746L160.69 472C153.028 472 146.889 467.433 146.889 458.247L146.99 458.298Z"/>
+    </symbol>
+    <symbol id="word" viewBox="251 0 594 142">
+      <path fill="currentColor" d="M251.85 138.806V5.99481H297.144C318.159 5.99481 334.301 11.7692 345.569 23.296C356.86 34.8228 362.483 51.2644 362.483 72.5768C362.483 93.8892 356.926 110.11 345.834 121.593C334.742 133.076 318.865 138.806 298.203 138.806H251.828H251.85ZM283.009 112.226H297.144C308.611 112.226 317.013 108.986 322.393 102.507C327.774 96.027 330.442 85.9769 330.442 72.4005C330.442 58.824 327.752 48.7739 322.393 42.2942C317.013 35.8145 308.611 32.5747 297.144 32.5747H283.009V112.27V112.226Z"/>
+      <path fill="currentColor" d="M413.466 141.032C403.433 141.032 394.656 138.85 387.137 134.486C379.617 130.122 373.773 124.017 369.584 116.149C365.394 108.303 363.321 99.0685 363.321 88.4674C363.321 77.8663 365.416 68.6758 369.584 60.8737C373.751 53.0716 379.573 46.9666 387.048 42.5367C394.502 38.1067 403.256 35.9027 413.268 35.9027C423.279 35.9027 431.989 38.1067 439.31 42.5367C446.654 46.9666 452.299 53.292 456.224 61.5129C460.171 69.7337 462.134 79.5413 462.134 90.8697V96.8646H395.163C395.516 103.851 397.391 109.053 400.809 112.491C404.204 115.929 408.593 117.626 413.973 117.626C418.031 117.626 421.427 116.788 424.183 115.091C426.918 113.416 428.902 110.639 430.093 106.76L460.877 108.634C458.253 119.103 452.696 127.125 444.228 132.679C435.76 138.233 425.484 141.01 413.444 141.01L413.466 141.032ZM395.207 78.5716H431.019C430.777 71.9597 429.057 67.0007 425.837 63.6948C422.617 60.3888 418.428 58.7358 413.312 58.7358C408.196 58.7358 404.337 60.477 401.051 63.9813C397.765 67.4636 395.825 72.3344 395.229 78.5716H395.207Z"/>
+      <path fill="currentColor" d="M515.035 141.032C504.759 141.032 495.873 138.85 488.353 134.486C480.833 130.122 474.946 124.017 470.712 116.149C466.478 108.303 464.361 99.0685 464.361 88.4674C464.361 77.8663 466.478 68.6758 470.712 60.8737C474.946 53.0716 480.833 46.9666 488.353 42.5367C495.873 38.1067 504.759 35.9027 515.035 35.9027C523.856 35.9027 531.795 37.5557 538.851 40.8616C545.885 44.1676 551.619 48.84 556.029 54.9009C560.439 60.9398 563.064 68.2129 563.902 76.6982L532.39 78.1969C531.552 72.0919 529.589 67.5077 526.48 64.4441C523.371 61.3806 519.556 59.8599 515.013 59.8599C508.927 59.8599 504.23 62.3504 500.966 67.3534C497.681 72.3344 496.049 79.3871 496.049 88.4895C496.049 97.5919 497.681 104.821 500.966 109.824C504.252 114.805 508.927 117.295 515.013 117.295C519.666 117.295 523.569 115.731 526.745 112.623C529.898 109.515 531.794 104.645 532.39 98.0327L563.902 99.1567C563.174 107.752 560.682 115.224 556.382 121.505C552.082 127.808 546.415 132.635 539.38 136.007C532.346 139.379 524.231 141.054 515.035 141.054V141.032Z"/>
+      <path fill="currentColor" d="M569.348 138.806V38.1507H600.132V138.784H569.348V138.806ZM584.74 29.5552C580.198 29.5552 576.537 28.2108 573.736 25.544C570.936 22.8552 569.525 19.2847 569.525 14.7886C569.525 10.2925 570.936 6.56783 573.736 3.9451C576.537 1.32238 580.22 0.0220337 584.74 0.0220337C589.261 0.0220337 592.943 1.32238 595.744 3.9451C598.544 6.56783 599.956 10.1823 599.956 14.7886C599.956 19.3949 598.544 22.8552 595.744 25.544C592.943 28.2329 589.261 29.5552 584.74 29.5552Z"/>
+      <path fill="currentColor" d="M666.331 141.032C659.539 141.032 653.717 139.555 648.866 136.646C644.037 133.715 640.244 129.571 637.487 124.216L636.958 138.806H607.233V5.99481H638.017V52.5647C640.641 47.694 644.368 43.7048 649.197 40.5972C654.026 37.4896 659.737 35.9247 666.287 35.9247C674.402 35.9247 681.414 38.1067 687.324 42.4705C693.234 46.8344 697.82 52.9394 701.106 60.8076C704.392 68.6537 706.024 77.8884 706.024 88.4895C706.024 99.0906 704.37 108.325 701.106 116.171C697.82 124.017 693.234 130.145 687.324 134.508C681.414 138.872 674.402 141.054 666.287 141.054L666.331 141.032ZM656.672 117.273C661.921 117.273 666.199 114.739 669.462 109.692C672.748 104.645 674.38 97.5698 674.38 88.4674C674.38 79.365 672.792 72.136 669.639 67.133C666.463 62.152 662.207 59.6615 656.827 59.6615C652.879 59.6615 649.484 60.7855 646.617 63.0336C643.75 65.2816 641.611 68.5435 640.178 72.8633C638.744 77.1611 638.039 82.3624 638.039 88.4895C638.039 94.6165 638.766 99.6195 640.178 103.917C641.611 108.215 643.728 111.521 646.529 113.835C649.329 116.149 652.703 117.295 656.65 117.295L656.672 117.273Z"/>
+      <path fill="currentColor" d="M760.623 141.032C750.59 141.032 739.608 138.85 732.088 134.486C724.569 130.122 718.725 124.017 714.535 116.149C710.346 108.303 708.273 99.0685 708.273 88.4674C708.273 77.8663 710.368 68.6758 714.535 60.8737C718.703 53.0716 724.525 46.9666 732 42.5367C739.454 38.1067 750.413 35.9027 760.425 35.9027C770.436 35.9027 779.146 38.1067 786.468 42.5367C793.811 46.9666 799.456 53.292 803.381 61.5129C807.328 69.7337 809.291 79.5413 809.291 90.8697V96.8646H742.32C742.673 103.851 744.548 109.053 747.966 112.491C751.362 115.929 755.75 117.626 761.13 117.626C765.188 117.626 768.584 116.788 771.34 115.091C774.075 113.416 776.059 110.639 777.25 106.76L808.034 108.634C805.41 119.103 799.853 127.125 791.385 132.679C782.917 138.233 772.641 141.01 760.601 141.01L760.623 141.032ZM742.364 78.5716H778.176C777.934 71.9597 776.214 67.0007 772.994 63.6948C769.775 60.3888 765.585 58.7358 760.469 58.7358C755.353 58.7358 751.494 60.477 748.208 63.9813C744.922 67.4636 742.982 72.3344 742.387 78.5716H742.364Z"/>
+      <path fill="currentColor" d="M813.194 138.806L810.989 5.99481H841.773L843.978 138.806H813.194Z"/>
+    </symbol>
+    <symbol id="sub" viewBox="251 166 594 47">
+      <path fill="currentColor" d="M251.85 211.03V167.7H268.345C276.394 167.7 282.59 169.574 286.934 173.342C291.279 177.111 293.44 182.467 293.44 189.431C293.44 196.396 291.301 201.685 287.045 205.41C282.789 209.157 276.703 211.03 268.786 211.03H251.873H251.85ZM259.657 204.969H268.323C274.012 204.969 278.268 203.669 281.091 201.09C283.913 198.512 285.325 194.611 285.325 189.409C285.325 184.208 283.913 180.175 281.091 177.596C278.268 175.017 274.012 173.717 268.323 173.717H259.657V204.969Z"/>
+      <path fill="currentColor" d="M310.485 211.03V167.7H343.894V173.739H318.292V186.368H343.011V192.23H318.292V204.991H344.467V211.03H310.485Z"/>
+      <path fill="currentColor" d="M376.42 211.03L357.918 167.7H366.232L381.337 203.713L396.442 167.7H404.756L386.166 211.03H376.398H376.42Z"/>
+      <path fill="currentColor" d="M417.921 211.03V167.7H451.329V173.739H425.727V186.368H450.447V192.23H425.727V204.991H451.902V211.03H417.921Z"/>
+      <path fill="currentColor" d="M469.19 211.03V167.7H476.997V208.584L472.873 204.991H502.003V211.03H469.168H469.19Z"/>
+      <path fill="currentColor" d="M535.984 212C531.023 212 526.745 211.096 523.194 209.289C519.622 207.482 516.888 204.881 514.947 201.509C513.029 198.137 512.058 194.104 512.058 189.431C512.058 184.759 513.029 180.726 514.947 177.309C516.866 173.915 519.622 171.293 523.194 169.463C526.767 167.634 531.023 166.708 535.984 166.708C540.946 166.708 545.29 167.634 548.885 169.463C552.479 171.293 555.213 173.915 557.132 177.309C559.028 180.704 559.976 184.737 559.976 189.431C559.976 194.126 559.028 198.137 557.132 201.509C555.235 204.881 552.501 207.482 548.929 209.289C545.356 211.096 541.056 212 535.984 212ZM535.984 205.961C539.314 205.961 542.159 205.322 544.518 204C546.878 202.699 548.708 200.826 549.965 198.357C551.244 195.889 551.884 192.914 551.884 189.409C551.884 185.905 551.266 182.93 550.009 180.439C548.752 177.949 546.944 176.053 544.54 174.731C542.159 173.408 539.292 172.747 535.962 172.747C532.633 172.747 529.854 173.408 527.495 174.731C525.135 176.053 523.305 177.949 522.026 180.439C520.747 182.93 520.107 185.905 520.107 189.409C520.107 192.914 520.725 195.889 521.982 198.357C523.239 200.826 525.047 202.699 527.428 204C529.81 205.3 532.655 205.961 535.918 205.961H535.984Z"/>
+      <path fill="currentColor" d="M577.353 211.03V167.7H596.516C602.404 167.7 606.968 168.89 610.254 171.271C613.54 173.651 615.171 176.957 615.171 181.188C615.171 183.987 614.422 186.434 612.922 188.484C611.423 190.533 609.306 192.098 606.527 193.178C603.749 194.258 600.419 194.787 596.516 194.787H585.159V211.03H577.353ZM585.159 188.814H596.295C599.824 188.814 602.492 188.175 604.322 186.897C606.152 185.618 607.078 183.723 607.078 181.188C607.078 178.654 606.152 176.847 604.322 175.612C602.492 174.378 599.824 173.761 596.295 173.761H585.159V188.836V188.814Z"/>
+      <path fill="currentColor" d="M630.63 211.03V167.7H641.324L656.584 203.272L671.844 167.7H682.539V211.03H674.733V179.293L660.928 210.964H652.262L638.458 179.293V211.03H630.652H630.63Z"/>
+      <path fill="currentColor" d="M700.908 211.03V167.7H734.316V173.739H708.714V186.368H733.434V192.23H708.714V204.991H734.889V211.03H700.908Z"/>
+      <path fill="currentColor" d="M751.516 211.03V167.7H761.417L785.122 203.03V167.7H792.929V211.03H782.653L759.3 176.494V211.03H751.494H751.516Z"/>
+      <path fill="currentColor" d="M820.427 211.03V173.739H804.66V167.7H844V173.739H828.233V211.03H820.427Z"/>
+    </symbol>
+    <symbol id="logo" viewBox="0 0 844 212">
+      <use href="#mark" x="0" y="6" width="186.5" height="205"/>
+      <use href="#word" x="251" y="0" width="594" height="142"/>
+      <use href="#sub" x="251" y="166" width="594" height="47"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 20 20"><path d="M4 10h11.5M10.5 4.5 16 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="arrow-ne" viewBox="0 0 20 20"><path d="M6 14 14.5 5.5M7 5.5h7.5V13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head hdr" data-scrolled="false">
+  <div class="hdr-progress" aria-hidden="true"><i data-scrollbar></i></div>
+  <div class="wrap site-bar">
+    <a class="site-brand" href="./" aria-label="Decibel Development home"><svg viewBox="0 0 844 212" width="144" height="36" aria-hidden="true"><use href="#logo"/></svg></a>
+    <button type="button" class="site-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-links"></button>
+    <nav class="site-links" id="site-links" aria-label="Main">
+      <details>
+        <summary>Services</summary>
+        <div class="site-pop">
+          <a href="pocatello-web-design.html">Web design<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="pocatello-marketing.html">Marketing<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="pocatello-local-seo.html">Local SEO<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="idaho-google-ads.html">Google Ads<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="pocatello-social-media.html">Social media<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="ai-consulting.html">AI consulting<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="./#services">All services<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </details>
+      <a href="./#work">Work</a>
+      <a href="./#process">Process</a>
+      <a href="./#studio">Studio</a>
+    </nav>
+    <a class="btn btn-paper site-cta" href="index.html#contact">Get in touch<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ Hero ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-img" src="sage/hiram.webp" width="1400" height="1050" alt="A new two-story farmhouse with white board-and-batten siding and a stone base, built by Sage Builders." fetchpriority="high">
+    <video class="hero-vid" muted loop playsinline autoplay preload="auto" aria-hidden="true" data-hero-vid><source src="https://andrewnickell.com/files/sage.mp4" type="video/mp4"></video>
+    <div class="wrap hero-in">
+      <div class="hero-logo enter" style="--d:0ms" role="img" aria-label="Sage Builders LLC logo"><svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M0 125.8c15.94-3.74 31.88-7.49 49.63-11.65 1.01-7.78 1.89-16.26 3.25-24.66 2.41-14.92 4.65-29.89 8.02-44.62.85-3.71 5.1-8.44 8.86-9.6 48.46-14.86 97.72-26.55 148.37-32.93 66.39-8.36 129.33 7.1 192.22 23.42 8.62 2.24 17.03 5.25 25.72 7.16 8.2 1.81 11.74 6.48 12.73 13.94 2.36 17.86 4.95 35.69 7.53 53.52.4 2.79 1.28 5.51 2.01 8.56 20.47 4.49 40.43 8.86 60.38 13.23-.13.55-.27 1.1-.4 1.65-42.69-5-85.27-11.4-128.11-14.61-43.34-3.25-86.96-4.84-130.43-4.38-43.46.46-87 3.23-130.29 7.07-43.13 3.82-86.01 10.23-129 15.5-.16-.54-.32-1.07-.48-1.61Zm227.44-35.89c.48.59.95 1.18 1.43 1.76 55.8 2.05 111.6 4.1 166.88 6.13-.03-.03-.87-1.22-2.02-2-20.51-13.95-41.12-27.79-61.58-41.8-6.17-4.22-12.24-4.29-19.14-1.7-12.87 4.83-25.94 9.18-39.71 14.01-7.5-5.71-15.45-10.8-22.14-17.07-9.18-8.62-18.05-8.76-28.97-2.97-33.61 17.82-67.55 35.1-101.33 52.64-1.92 1-3.53 2.54-6.74 4.89 20.06-2.1 38.1-5.14 56.21-5.61 23.23-.6 44.24-6.15 63.56-18.16 3.18-1.98 7.25-2.69 10.9-3.98.26.57.52 1.13.78 1.7-6.04 4.06-12.08 8.11-18.13 12.17Zm216.45 15.25 1.92-.24c-2.56-17.98-4.67-36.03-8.07-53.86-.66-3.44-5.81-7.53-9.78-8.76-14.93-4.61-30.17-8.4-45.41-12.06-44.32-10.62-88.84-20.34-135.04-18.62-58.22 2.16-113.59 17.78-169.03 32.76-2.8.76-6.53 3.7-6.99 6.11-3.72 19.52-6.76 39.15-10.01 58.75.85.12 1.71.24 2.56.35 2.51-16 5.51-31.95 7.34-48.02 1.16-10.19 6.05-15.29 16.67-17.67 30.29-6.77 60.25-14.91 90.61-21.39 43.69-9.32 87.92-13.28 132.23-4.31 36.14 7.32 72.03 15.81 107.91 24.19 16.84 3.93 16.73 4.47 18.91 20.14 1.97 14.21 4.12 28.4 6.19 42.6ZM82.92 329.26c117.13-21.59 234.66-24.39 352.87-4.93-1.5.33-3.02 1.01-4.51.95-25.93-.98-51.84-2.35-77.78-2.86-5.38-.11-11.65 1.78-16.11 4.67-23.69 15.3-47.06 31.03-70.26 46.99-9.55 6.57-18.48 6.75-28.12.62-22.26-14.15-44.78-27.95-66.89-42.32-7.02-4.56-13.77-6.45-22.43-5.51-19.01 2.07-38.14 3.09-57.23 4.45-3.17.23-6.37.03-9.55.03v-2.08Zm242-5.49c-.49-.77-.99-1.53-1.48-2.3-23.07 15.3-46.15 30.59-69.92 46.35-23.72-14.43-46.39-28.23-69.07-42.03-.42.63-.83 1.26-1.25 1.88 23.15 14.21 46.3 28.43 69.76 42.83 24.89-16.16 48.43-31.44 71.96-46.73Z" fill="currentColor"></path><path d="M394.9 241.8c-20.46 6.22-40.79 12.19-63.12 9.91-37.68-3.85-61.72-22.24-73.38-55.99-1.82-5.27-6.3-9.72-9.4-14.32 2.62-3.21 7.84-7.23 9.75-12.34 17.11-45.95 55.18-54.08 99.3-38.71 10.51 3.66 19.8 10.4 31.08 16.5-6.88 5.55-12.86 10.37-20.77 16.75-1.29-1.82-2.72-4.86-5.08-7.01-13.69-12.42-30.07-17.37-48.44-12.33-22.05 6.05-33.05 29.43-25.82 53.69 8.91 29.93 38.14 40.06 68.34 33.69 6.87-1.45 10.32-5.64 9.76-12.72-.45-5.73-.09-11.51-.09-19.11-11.93-1.03-23.3-2.02-35.63-3.09v-18.24c22 3 42.78 5.83 63.51 8.65v54.66ZM40.47 185.32c5.6 1.29 11.38 3.33 17.3 3.83 12.6 1.06 25.3 1.07 37.92 1.96 13.39.94 25.33 4.59 32.98 16.36 2.08 3.21 6.13 5.29 8.22 7.02-3.18 5.2-6.96 9.96-9.21 15.3-8.99 21.33-28.08 28.96-49.72 33.18-19.15 3.74-38.05 2.62-56.62-3.31-5.5-1.76-11.14-3.15-18.6-5.23 5.7-8.37 11.06-16.23 16.65-24.42 19.76 16.98 41.88 18.55 65.48 11.02 3.68-1.17 8.22-2.99 9.96-5.82 2.73-4.45 5.16-10.29 4.33-15.02-.53-2.99-6.97-6.67-11.17-7.2-15.57-1.94-31.4-2.04-46.95-4.11-12.67-1.68-25.44-4.23-31.57-17.51-1.35-2.94-5.78-4.62-8.12-6.38 25.58-46.83 69.02-50.88 119.87-42.21-5.81 9.72-10.8 18.07-16.19 27.08-17.68-13.75-35.83-12.26-54.17-5.32-9.97 3.77-12 8.03-10.39 20.77Z" fill="currentColor"></path><path d="M393.1 254.55c16.42-6.89 16.56-7.13 17-24.29.5-19.76.81-39.54 1.7-59.29.61-13.71.58-26.71-16.73-32.53 39.38 4.23 78.76 8.46 118.95 12.77v20.91c-23.3-10.83-48.34-6-73.25-11.1v33.01c16.63.71 33.05 1.42 50.33 2.16v18.61c-13.88-1.32-27.49-2.67-41.12-3.9-6.82-.61-10.79 2.72-11.21 8.86-.5 7.19-.12 14.43-.12 22.9 8.9.81 17.37 1.84 25.88 2.29 8.01.42 16.06.21 24.09.31 10.31.13 20.88.94 26.16-11.37.86.6 1.72 1.2 2.57 1.79-.38 8.08-.77 16.15-1.26 26.57-41.7 1.46-82.33-2.73-123-7.7ZM199.72 117.26c3.52 5.36 5.85 8.31 7.53 11.55 14.51 27.92 28.94 55.87 43.3 83.85 6.18 12.05 11.52 24.7 27.85 28.52-.33.63-.66 1.26-.99 1.9h-41.65c-3.53-6.72-7.32-13.91-11.79-22.42-16.25 1.31-32.68 2.63-46.91 3.77-8.13 9.93-13.28 20.69-22.12 25.72-8.41 4.78-20.67 3.55-31.33 4.98-.09-1.86-.38-2.72-.11-2.91 13.25-9.6 19.77-23.38 26.45-37.15 13.98-28.79 28.19-57.49 42.42-86.17 1.62-3.28 3.92-6.25 7.34-11.62Zm.44 50.97c-.73.11-1.45.22-2.18.33-4.81 11.8-9.62 23.59-15.16 37.17 11.61-.94 21.43-1.73 32.54-2.63-5.49-12.61-10.34-23.73-15.19-34.86ZM148.63 284.04c.89.61 1.62 1.39 2.18 2.34s.88 1.99.95 3.1c.09 1.41-.18 2.71-.83 3.88s-1.63 2.14-2.96 2.89-2.92 1.19-4.79 1.32c-4.16.3-6.23.46-10.39.78-.88-11.12-1.31-16.68-2.19-27.79 4.06-.32 6.1-.47 10.16-.77 1.92-.14 3.59.06 4.98.59 1.4.53 2.47 1.31 3.22 2.33s1.17 2.19 1.25 3.52c.11 1.65-.25 3.04-1.08 4.18-.83 1.14-1.97 2-3.41 2.58 1.03.09 2 .44 2.89 1.04Zm-13.4-1.76c2.47-.19 3.7-.28 6.17-.46 1.72-.13 3.02-.62 3.91-1.48.89-.86 1.28-2 1.18-3.41-.1-1.41-.65-2.48-1.65-3.21-1-.73-2.4-1.03-4.18-.9-2.45.18-3.68.27-6.13.46.28 3.61.41 5.41.69 9.01Zm11.58 10.74c.96-.92 1.38-2.14 1.28-3.66-.11-1.54-.73-2.72-1.86-3.54-1.14-.82-2.6-1.16-4.4-1.03-2.55.18-3.82.28-6.36.47.3 3.92.45 5.89.75 9.81 2.58-.2 3.87-.29 6.44-.48 1.81-.13 3.2-.66 4.15-1.58ZM171.36 267.86c.38 7.05.57 10.57.95 17.61.13 2.48.84 4.28 2.12 5.41 1.28 1.13 3 1.65 5.16 1.54 2.14-.11 3.78-.78 4.95-2.04 1.16-1.25 1.69-3.12 1.58-5.6l-.8-17.62c1.48-.07 2.22-.1 3.7-.16.3 7.03.45 10.55.76 17.58.1 2.32-.29 4.29-1.15 5.92-.87 1.63-2.08 2.86-3.63 3.71-1.55.85-3.31 1.32-5.29 1.41-1.97.1-3.77-.2-5.4-.89-1.63-.69-2.95-1.8-3.96-3.33-1.01-1.53-1.58-3.46-1.71-5.77-.39-7.03-.59-10.54-.98-17.57l3.7-.2ZM211.12 266.21c.33 11.15.49 16.72.82 27.87-1.46.04-2.19.07-3.64.11-.35-11.15-.53-16.72-.89-27.87 1.48-.05 2.22-.07 3.71-.11ZM233.76 290.62c3.91-.06 5.87-.09 9.79-.13.01 1.18.02 1.78.03 2.96-5.36.05-8.05.09-13.41.19-.2-11.15-.31-16.73-.51-27.88 1.48-.03 2.22-.04 3.71-.06l.4 24.92ZM276.32 267.27c2.25 1.16 3.97 2.8 5.14 4.92 1.18 2.12 1.74 4.61 1.7 7.46-.04 2.85-.68 5.32-1.9 7.39-1.22 2.08-2.95 3.66-5.19 4.74s-4.88 1.62-7.92 1.6c-3.48-.02-5.21-.02-8.69-.02v-27.88c3.54 0 5.3 0 8.84.02 3.1.02 5.77.61 8.03 1.76Zm.14 20.32c1.92-1.89 2.91-4.55 2.95-7.99.04-3.47-.89-6.19-2.8-8.15-1.91-1.97-4.69-2.97-8.32-2.98-2.05-.01-3.07-.01-5.12-.02l-.05 21.92c2.02 0 3.03 0 5.05.02 3.61.02 6.37-.91 8.29-2.8ZM304.09 269.05l-.25 9.32c4.11.11 6.16.17 10.26.31l-.1 3c-4.1-.14-6.15-.2-10.24-.31-.1 3.84-.16 5.76-.26 9.6 4.56.12 6.83.19 11.39.35l-.1 3c-6-.2-9.01-.29-15.01-.44.28-11.16.41-16.75.69-27.91 6.11.15 9.16.24 15.27.45l-.1 3c-4.62-.16-6.92-.23-11.54-.35ZM347 295.72c-2.41-4.7-3.62-7.04-6.07-11.73-1.77-.09-2.66-.13-4.43-.21-.21 4.56-.32 6.83-.54 11.39-1.46-.07-2.18-.1-3.64-.17l1.25-27.85c3.66.16 5.49.25 9.16.44 2.14.11 3.93.56 5.37 1.36s2.49 1.83 3.15 3.1c.66 1.27.95 2.68.86 4.25-.11 1.92-.76 3.58-1.96 4.98-1.2 1.4-2.92 2.28-5.18 2.65 2.58 4.81 3.85 7.22 6.39 12.05-1.74-.1-2.62-.15-4.36-.24Zm-10.37-14.86c2.16.1 3.24.15 5.41.26 1.99.1 3.51-.31 4.56-1.23 1.05-.92 1.62-2.19 1.7-3.81.09-1.65-.33-2.96-1.27-3.91-.94-.96-2.43-1.49-4.46-1.59-2.18-.11-3.27-.16-5.44-.27l-.5 10.55ZM372.57 296.6c-1.41-.75-2.49-1.73-3.23-2.95-.75-1.21-1.09-2.58-1.01-4.1 1.56.1 2.34.16 3.9.27.04 1.31.51 2.45 1.39 3.41.89.96 2.23 1.5 4.05 1.63 1.73.13 3.13-.2 4.2-.99 1.07-.79 1.65-1.86 1.76-3.22.08-1.06-.15-1.95-.69-2.66-.54-.71-1.24-1.27-2.1-1.68-.86-.41-2.03-.88-3.5-1.38-1.81-.62-3.27-1.2-4.35-1.75-1.08-.56-1.99-1.37-2.71-2.45-.73-1.08-1.03-2.48-.91-4.21.1-1.52.58-2.83 1.45-3.95.86-1.12 2.03-1.95 3.5-2.49 1.47-.54 3.12-.74 4.97-.61 2.66.19 4.78 1.01 6.37 2.44 1.59 1.43 2.41 3.24 2.45 5.41-1.62-.13-2.43-.19-4.05-.31-.05-1.07-.55-2.05-1.49-2.94-.94-.89-2.24-1.39-3.89-1.51-1.54-.11-2.83.19-3.86.91-1.03.72-1.59 1.78-1.69 3.19-.07 1.01.16 1.86.7 2.53.53.68 1.21 1.21 2.04 1.61.82.39 1.99.86 3.49 1.4 1.81.64 3.27 1.25 4.36 1.83 1.09.58 2 1.41 2.72 2.5.72 1.09 1.02 2.51.88 4.26-.11 1.36-.57 2.6-1.38 3.74-.81 1.14-1.96 2.03-3.43 2.66-1.47.64-3.16.88-5.08.74-1.84-.13-3.46-.58-4.87-1.33Z" fill="currentColor"></path></svg></div>
+      <p class="masthead" aria-label="Built to last."><span class="ln" aria-hidden="true"><span style="--d:200ms">Built</span></span><span class="ln" aria-hidden="true"><span style="--d:380ms">to last.</span></span></p>
+      <div class="hero-grid">
+        <h1 id="hero-title" class="enter" style="--d:800ms">Web design for a Pocatello builder and its roofing division.</h1>
+        <dl class="meta enter" style="--d:900ms">
+          <div><dt>Client</dt><dd>Sage Builders LLC</dd></div>
+          <div><dt>Sector</dt><dd>General contracting · Custom homes</dd></div>
+          <div><dt>Scope</dt><dd>Website · Roofing sub-brand site</dd></div>
+          <div><dt>Region</dt><dd>Pocatello and southeastern Idaho</dd></div>
+        </dl>
+        <button class="icon-btn enter" style="--d:1000ms" type="button" aria-pressed="false" aria-label="Pause video" data-vid-btn hidden><span class="swap" aria-hidden="true"><svg class="a" viewBox="0 0 24 24"><path d="M8.5 6v12M15.5 6v12" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/></svg><svg class="b is-off" viewBox="0 0 24 24"><path d="M8.5 6.2v11.6a.8.8 0 0 0 1.2.7l9.4-5.8a.8.8 0 0 0 0-1.4L9.7 5.5a.8.8 0 0 0-1.2.7z" fill="currentColor"/></svg></span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Brief ============ -->
+  <section class="sec bone" aria-labelledby="brief-title">
+    <div class="wrap brief">
+      <h2 class="vh" id="brief-title">Contractor web design</h2>
+      <p class="brief-q" data-reveal="up">Custom homes, remodels, roofs and everything between. <span>The job was to make a 20-year local reputation as easy to see online as it is on Berkshire Road.</span></p>
+      <div class="brief-cols">
+        <div data-reveal="up"><h3>The client</h3><p>A locally owned, family-run general contractor serving Pocatello and southeastern Idaho for over twenty years.</p></div>
+        <div data-reveal="up"><h3>The goal</h3><p>Show the craftsmanship up close, make ten trades easy to scan and turn visits into quote requests and calls.</p></div>
+        <div data-reveal="up"><h3>What we built</h3><p>A dark, editorial site for Sage Builders, then a separate site for the roofing division, Sage Roofers of Idaho.</p></div>
+      </div>
+      <div class="stats" data-stats>
+        <div class="stat" data-reveal="up"><b data-count="20" data-suffix="+">20+</b><span>Years building Idaho</span></div>
+        <div class="stat" data-reveal="up"><b data-count="500" data-suffix="+">500+</b><span>Projects completed</span></div>
+        <div class="stat" data-reveal="up"><b data-count="10">10</b><span>Trades under one roof</span></div>
+        <div class="stat" data-reveal="up"><b data-count="1">1</b><span>Call to start it all</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Filmstrip ============ -->
+  <section class="reel" aria-labelledby="reel-title" data-reel>
+    <div class="reel-stage">
+      <div class="wrap reel-head">
+        <h2 id="reel-title">Berkshire Road<span>Parade Home 2023</span></h2>
+        <p>The featured build on the new site: custom framing, roofing, finish work and carpentry, photographed room by room.</p>
+      </div>
+      <div class="track-wrap">
+        <div class="track" data-track>
+          <figure class="frame title-card"><b>The featured build</b><dl><div><dt>Type</dt><dd>Custom home</dd></div><div><dt>Location</dt><dd>Pocatello, ID</dd></div><div><dt>Year</dt><dd>2023</dd></div></dl></figure>
+          <figure class="frame"><img src="sage/b10.webp" width="1400" height="1051" alt="A bright entry with double glass front doors and a crystal chandelier." loading="lazy"><figcaption>Entry</figcaption></figure>
+          <figure class="frame"><img src="sage/b14.webp" width="1400" height="1051" alt="An open kitchen with walnut cabinets, a large island and black pendant lights." loading="lazy"><figcaption>Kitchen</figcaption></figure>
+          <figure class="frame"><img src="sage/b17.webp" width="1400" height="1051" alt="A quartz island with a black faucet and pendant lights, looking toward the windows." loading="lazy"><figcaption>Island</figcaption></figure>
+          <figure class="frame"><img src="sage/great.webp" width="1400" height="1051" alt="A great room with exposed wood beams, a stone fireplace and built-in shelves." loading="lazy"><figcaption>Great room</figcaption></figure>
+          <figure class="frame"><img src="sage/b21.webp" width="1400" height="1051" alt="Walnut cabinets, open shelving and a quartz counter in a second kitchen space." loading="lazy"><figcaption>Pantry</figcaption></figure>
+          <figure class="frame"><img src="sage/b23.webp" width="1400" height="1051" alt="A hallway with built-in walnut cabinetry and a wall oven." loading="lazy"><figcaption>Built-ins</figcaption></figure>
+          <figure class="frame"><img src="sage/b32.webp" width="1400" height="1051" alt="A bathroom with a walnut vanity, white quartz top and black fixtures." loading="lazy"><figcaption>Bath</figcaption></figure>
+          <figure class="frame"><img src="sage/b36.webp" width="1400" height="1051" alt="An upstairs bedroom with carpet, a window and a walk-in closet." loading="lazy"><figcaption>Upstairs</figcaption></figure>
+        </div>
+      </div>
+      <div class="wrap reel-foot" aria-hidden="true"><span>Scroll the build</span><span class="reel-bar"><i data-reel-bar></i></span><span data-reel-count>01 / 09</span></div>
+    </div>
+  </section>
+
+  <!-- ============ The site ============ -->
+  <section class="sec bone" aria-labelledby="site-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="site-title" data-reveal="words">Dark, warm and built like the homes.</h2>
+        <p data-reveal="up">Near-black and a deep gold, set in Josefin Sans: geometric, steady and a little architectural. The work is the hero; the type stays out of its way.</p>
+      </div>
+      <div class="site">
+        <div class="browser" data-reveal="up">
+          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>sagebuildersofidaho.com</span></div>
+          <div class="mini" role="img" aria-label="Rebuilt hero of sagebuildersofidaho.com: 'We Build Your Dreams' over a finished kitchen, with Get a Free Quote and View Our Work buttons.">
+            <img src="sage/b14.webp" width="1400" height="1051" alt="" loading="lazy">
+            <div class="mini-nav" aria-hidden="true"><span class="lg"><svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M0 125.8c15.94-3.74 31.88-7.49 49.63-11.65 1.01-7.78 1.89-16.26 3.25-24.66 2.41-14.92 4.65-29.89 8.02-44.62.85-3.71 5.1-8.44 8.86-9.6 48.46-14.86 97.72-26.55 148.37-32.93 66.39-8.36 129.33 7.1 192.22 23.42 8.62 2.24 17.03 5.25 25.72 7.16 8.2 1.81 11.74 6.48 12.73 13.94 2.36 17.86 4.95 35.69 7.53 53.52.4 2.79 1.28 5.51 2.01 8.56 20.47 4.49 40.43 8.86 60.38 13.23-.13.55-.27 1.1-.4 1.65-42.69-5-85.27-11.4-128.11-14.61-43.34-3.25-86.96-4.84-130.43-4.38-43.46.46-87 3.23-130.29 7.07-43.13 3.82-86.01 10.23-129 15.5-.16-.54-.32-1.07-.48-1.61Zm227.44-35.89c.48.59.95 1.18 1.43 1.76 55.8 2.05 111.6 4.1 166.88 6.13-.03-.03-.87-1.22-2.02-2-20.51-13.95-41.12-27.79-61.58-41.8-6.17-4.22-12.24-4.29-19.14-1.7-12.87 4.83-25.94 9.18-39.71 14.01-7.5-5.71-15.45-10.8-22.14-17.07-9.18-8.62-18.05-8.76-28.97-2.97-33.61 17.82-67.55 35.1-101.33 52.64-1.92 1-3.53 2.54-6.74 4.89 20.06-2.1 38.1-5.14 56.21-5.61 23.23-.6 44.24-6.15 63.56-18.16 3.18-1.98 7.25-2.69 10.9-3.98.26.57.52 1.13.78 1.7-6.04 4.06-12.08 8.11-18.13 12.17Zm216.45 15.25 1.92-.24c-2.56-17.98-4.67-36.03-8.07-53.86-.66-3.44-5.81-7.53-9.78-8.76-14.93-4.61-30.17-8.4-45.41-12.06-44.32-10.62-88.84-20.34-135.04-18.62-58.22 2.16-113.59 17.78-169.03 32.76-2.8.76-6.53 3.7-6.99 6.11-3.72 19.52-6.76 39.15-10.01 58.75.85.12 1.71.24 2.56.35 2.51-16 5.51-31.95 7.34-48.02 1.16-10.19 6.05-15.29 16.67-17.67 30.29-6.77 60.25-14.91 90.61-21.39 43.69-9.32 87.92-13.28 132.23-4.31 36.14 7.32 72.03 15.81 107.91 24.19 16.84 3.93 16.73 4.47 18.91 20.14 1.97 14.21 4.12 28.4 6.19 42.6ZM82.92 329.26c117.13-21.59 234.66-24.39 352.87-4.93-1.5.33-3.02 1.01-4.51.95-25.93-.98-51.84-2.35-77.78-2.86-5.38-.11-11.65 1.78-16.11 4.67-23.69 15.3-47.06 31.03-70.26 46.99-9.55 6.57-18.48 6.75-28.12.62-22.26-14.15-44.78-27.95-66.89-42.32-7.02-4.56-13.77-6.45-22.43-5.51-19.01 2.07-38.14 3.09-57.23 4.45-3.17.23-6.37.03-9.55.03v-2.08Zm242-5.49c-.49-.77-.99-1.53-1.48-2.3-23.07 15.3-46.15 30.59-69.92 46.35-23.72-14.43-46.39-28.23-69.07-42.03-.42.63-.83 1.26-1.25 1.88 23.15 14.21 46.3 28.43 69.76 42.83 24.89-16.16 48.43-31.44 71.96-46.73Z" fill="currentColor"></path><path d="M394.9 241.8c-20.46 6.22-40.79 12.19-63.12 9.91-37.68-3.85-61.72-22.24-73.38-55.99-1.82-5.27-6.3-9.72-9.4-14.32 2.62-3.21 7.84-7.23 9.75-12.34 17.11-45.95 55.18-54.08 99.3-38.71 10.51 3.66 19.8 10.4 31.08 16.5-6.88 5.55-12.86 10.37-20.77 16.75-1.29-1.82-2.72-4.86-5.08-7.01-13.69-12.42-30.07-17.37-48.44-12.33-22.05 6.05-33.05 29.43-25.82 53.69 8.91 29.93 38.14 40.06 68.34 33.69 6.87-1.45 10.32-5.64 9.76-12.72-.45-5.73-.09-11.51-.09-19.11-11.93-1.03-23.3-2.02-35.63-3.09v-18.24c22 3 42.78 5.83 63.51 8.65v54.66ZM40.47 185.32c5.6 1.29 11.38 3.33 17.3 3.83 12.6 1.06 25.3 1.07 37.92 1.96 13.39.94 25.33 4.59 32.98 16.36 2.08 3.21 6.13 5.29 8.22 7.02-3.18 5.2-6.96 9.96-9.21 15.3-8.99 21.33-28.08 28.96-49.72 33.18-19.15 3.74-38.05 2.62-56.62-3.31-5.5-1.76-11.14-3.15-18.6-5.23 5.7-8.37 11.06-16.23 16.65-24.42 19.76 16.98 41.88 18.55 65.48 11.02 3.68-1.17 8.22-2.99 9.96-5.82 2.73-4.45 5.16-10.29 4.33-15.02-.53-2.99-6.97-6.67-11.17-7.2-15.57-1.94-31.4-2.04-46.95-4.11-12.67-1.68-25.44-4.23-31.57-17.51-1.35-2.94-5.78-4.62-8.12-6.38 25.58-46.83 69.02-50.88 119.87-42.21-5.81 9.72-10.8 18.07-16.19 27.08-17.68-13.75-35.83-12.26-54.17-5.32-9.97 3.77-12 8.03-10.39 20.77Z" fill="currentColor"></path><path d="M393.1 254.55c16.42-6.89 16.56-7.13 17-24.29.5-19.76.81-39.54 1.7-59.29.61-13.71.58-26.71-16.73-32.53 39.38 4.23 78.76 8.46 118.95 12.77v20.91c-23.3-10.83-48.34-6-73.25-11.1v33.01c16.63.71 33.05 1.42 50.33 2.16v18.61c-13.88-1.32-27.49-2.67-41.12-3.9-6.82-.61-10.79 2.72-11.21 8.86-.5 7.19-.12 14.43-.12 22.9 8.9.81 17.37 1.84 25.88 2.29 8.01.42 16.06.21 24.09.31 10.31.13 20.88.94 26.16-11.37.86.6 1.72 1.2 2.57 1.79-.38 8.08-.77 16.15-1.26 26.57-41.7 1.46-82.33-2.73-123-7.7ZM199.72 117.26c3.52 5.36 5.85 8.31 7.53 11.55 14.51 27.92 28.94 55.87 43.3 83.85 6.18 12.05 11.52 24.7 27.85 28.52-.33.63-.66 1.26-.99 1.9h-41.65c-3.53-6.72-7.32-13.91-11.79-22.42-16.25 1.31-32.68 2.63-46.91 3.77-8.13 9.93-13.28 20.69-22.12 25.72-8.41 4.78-20.67 3.55-31.33 4.98-.09-1.86-.38-2.72-.11-2.91 13.25-9.6 19.77-23.38 26.45-37.15 13.98-28.79 28.19-57.49 42.42-86.17 1.62-3.28 3.92-6.25 7.34-11.62Zm.44 50.97c-.73.11-1.45.22-2.18.33-4.81 11.8-9.62 23.59-15.16 37.17 11.61-.94 21.43-1.73 32.54-2.63-5.49-12.61-10.34-23.73-15.19-34.86ZM148.63 284.04c.89.61 1.62 1.39 2.18 2.34s.88 1.99.95 3.1c.09 1.41-.18 2.71-.83 3.88s-1.63 2.14-2.96 2.89-2.92 1.19-4.79 1.32c-4.16.3-6.23.46-10.39.78-.88-11.12-1.31-16.68-2.19-27.79 4.06-.32 6.1-.47 10.16-.77 1.92-.14 3.59.06 4.98.59 1.4.53 2.47 1.31 3.22 2.33s1.17 2.19 1.25 3.52c.11 1.65-.25 3.04-1.08 4.18-.83 1.14-1.97 2-3.41 2.58 1.03.09 2 .44 2.89 1.04Zm-13.4-1.76c2.47-.19 3.7-.28 6.17-.46 1.72-.13 3.02-.62 3.91-1.48.89-.86 1.28-2 1.18-3.41-.1-1.41-.65-2.48-1.65-3.21-1-.73-2.4-1.03-4.18-.9-2.45.18-3.68.27-6.13.46.28 3.61.41 5.41.69 9.01Zm11.58 10.74c.96-.92 1.38-2.14 1.28-3.66-.11-1.54-.73-2.72-1.86-3.54-1.14-.82-2.6-1.16-4.4-1.03-2.55.18-3.82.28-6.36.47.3 3.92.45 5.89.75 9.81 2.58-.2 3.87-.29 6.44-.48 1.81-.13 3.2-.66 4.15-1.58ZM171.36 267.86c.38 7.05.57 10.57.95 17.61.13 2.48.84 4.28 2.12 5.41 1.28 1.13 3 1.65 5.16 1.54 2.14-.11 3.78-.78 4.95-2.04 1.16-1.25 1.69-3.12 1.58-5.6l-.8-17.62c1.48-.07 2.22-.1 3.7-.16.3 7.03.45 10.55.76 17.58.1 2.32-.29 4.29-1.15 5.92-.87 1.63-2.08 2.86-3.63 3.71-1.55.85-3.31 1.32-5.29 1.41-1.97.1-3.77-.2-5.4-.89-1.63-.69-2.95-1.8-3.96-3.33-1.01-1.53-1.58-3.46-1.71-5.77-.39-7.03-.59-10.54-.98-17.57l3.7-.2ZM211.12 266.21c.33 11.15.49 16.72.82 27.87-1.46.04-2.19.07-3.64.11-.35-11.15-.53-16.72-.89-27.87 1.48-.05 2.22-.07 3.71-.11ZM233.76 290.62c3.91-.06 5.87-.09 9.79-.13.01 1.18.02 1.78.03 2.96-5.36.05-8.05.09-13.41.19-.2-11.15-.31-16.73-.51-27.88 1.48-.03 2.22-.04 3.71-.06l.4 24.92ZM276.32 267.27c2.25 1.16 3.97 2.8 5.14 4.92 1.18 2.12 1.74 4.61 1.7 7.46-.04 2.85-.68 5.32-1.9 7.39-1.22 2.08-2.95 3.66-5.19 4.74s-4.88 1.62-7.92 1.6c-3.48-.02-5.21-.02-8.69-.02v-27.88c3.54 0 5.3 0 8.84.02 3.1.02 5.77.61 8.03 1.76Zm.14 20.32c1.92-1.89 2.91-4.55 2.95-7.99.04-3.47-.89-6.19-2.8-8.15-1.91-1.97-4.69-2.97-8.32-2.98-2.05-.01-3.07-.01-5.12-.02l-.05 21.92c2.02 0 3.03 0 5.05.02 3.61.02 6.37-.91 8.29-2.8ZM304.09 269.05l-.25 9.32c4.11.11 6.16.17 10.26.31l-.1 3c-4.1-.14-6.15-.2-10.24-.31-.1 3.84-.16 5.76-.26 9.6 4.56.12 6.83.19 11.39.35l-.1 3c-6-.2-9.01-.29-15.01-.44.28-11.16.41-16.75.69-27.91 6.11.15 9.16.24 15.27.45l-.1 3c-4.62-.16-6.92-.23-11.54-.35ZM347 295.72c-2.41-4.7-3.62-7.04-6.07-11.73-1.77-.09-2.66-.13-4.43-.21-.21 4.56-.32 6.83-.54 11.39-1.46-.07-2.18-.1-3.64-.17l1.25-27.85c3.66.16 5.49.25 9.16.44 2.14.11 3.93.56 5.37 1.36s2.49 1.83 3.15 3.1c.66 1.27.95 2.68.86 4.25-.11 1.92-.76 3.58-1.96 4.98-1.2 1.4-2.92 2.28-5.18 2.65 2.58 4.81 3.85 7.22 6.39 12.05-1.74-.1-2.62-.15-4.36-.24Zm-10.37-14.86c2.16.1 3.24.15 5.41.26 1.99.1 3.51-.31 4.56-1.23 1.05-.92 1.62-2.19 1.7-3.81.09-1.65-.33-2.96-1.27-3.91-.94-.96-2.43-1.49-4.46-1.59-2.18-.11-3.27-.16-5.44-.27l-.5 10.55ZM372.57 296.6c-1.41-.75-2.49-1.73-3.23-2.95-.75-1.21-1.09-2.58-1.01-4.1 1.56.1 2.34.16 3.9.27.04 1.31.51 2.45 1.39 3.41.89.96 2.23 1.5 4.05 1.63 1.73.13 3.13-.2 4.2-.99 1.07-.79 1.65-1.86 1.76-3.22.08-1.06-.15-1.95-.69-2.66-.54-.71-1.24-1.27-2.1-1.68-.86-.41-2.03-.88-3.5-1.38-1.81-.62-3.27-1.2-4.35-1.75-1.08-.56-1.99-1.37-2.71-2.45-.73-1.08-1.03-2.48-.91-4.21.1-1.52.58-2.83 1.45-3.95.86-1.12 2.03-1.95 3.5-2.49 1.47-.54 3.12-.74 4.97-.61 2.66.19 4.78 1.01 6.37 2.44 1.59 1.43 2.41 3.24 2.45 5.41-1.62-.13-2.43-.19-4.05-.31-.05-1.07-.55-2.05-1.49-2.94-.94-.89-2.24-1.39-3.89-1.51-1.54-.11-2.83.19-3.86.91-1.03.72-1.59 1.78-1.69 3.19-.07 1.01.16 1.86.7 2.53.53.68 1.21 1.21 2.04 1.61.82.39 1.99.86 3.49 1.4 1.81.64 3.27 1.25 4.36 1.83 1.09.58 2 1.41 2.72 2.5.72 1.09 1.02 2.51.88 4.26-.11 1.36-.57 2.6-1.38 3.74-.81 1.14-1.96 2.03-3.43 2.66-1.47.64-3.16.88-5.08.74-1.84-.13-3.46-.58-4.87-1.33Z" fill="currentColor"></path></svg></span><ul><li>About</li><li>Services</li><li>Projects</li><li>Gallery</li><li>Contact</li></ul><b>GET A QUOTE</b></div>
+            <div class="mini-copy" aria-hidden="true">
+              <small>POCATELLO, IDAHO · EST. 20+ YEARS</small>
+              <h4>We build<span>your dreams</span></h4>
+              <p>Southeastern Idaho's trusted general contractor for custom homes, remodeling and commercial construction.</p>
+              <div class="cta"><span>GET A FREE QUOTE</span><span>VIEW OUR WORK</span></div>
+            </div>
+          </div>
+        </div>
+        <ol class="site-notes">
+          <li data-reveal="up"><span>01</span><div><b>Proof in the first screen</b><p>Twenty years, 500 projects and a quote button before the first scroll.</p></div></li>
+          <li data-reveal="up"><span>02</span><div><b>A four-step promise</b><p>Quote, schedule, build, final walkthrough. No surprises, written down.</p></div></li>
+          <li data-reveal="up"><span>03</span><div><b>One featured build</b><p>Berkshire Road gets its own story instead of a crowded gallery.</p></div></li>
+        </ol>
+      </div>
+      <ul class="trades" aria-label="Sage Builders services">
+        <li data-reveal="up"><span>01</span><b>Custom homes</b></li>
+        <li data-reveal="up"><span>02</span><b>Remodeling</b></li>
+        <li data-reveal="up"><span>03</span><b>Construction</b></li>
+        <li data-reveal="up" class="is-roof"><span>04</span><b>Roofing</b><em>Own site ↓</em><a href="#roof" aria-label="Roofing: see the Sage Roofers of Idaho site below"></a></li>
+        <li data-reveal="up"><span>05</span><b>Painting</b></li>
+        <li data-reveal="up"><span>06</span><b>Flooring</b></li>
+        <li data-reveal="up"><span>07</span><b>Windows</b></li>
+        <li data-reveal="up"><span>08</span><b>Concrete</b></li>
+        <li data-reveal="up"><span>09</span><b>Doors</b></li>
+        <li data-reveal="up"><span>10</span><b>Carpentry</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Roofing division ============ -->
+  <section class="sec roof" id="roof" aria-labelledby="roof-title">
+    <svg class="roof-mark" viewBox="0 0 144 168" aria-hidden="true"><polygon points="0,160 72,68 144,160" fill="currentColor"/><rect x="22" y="160" width="100" height="8" fill="currentColor"/></svg>
+    <div class="wrap">
+      <div class="head">
+        <h2 id="roof-title" data-reveal="words">Then roofing got its own front door.</h2>
+        <p data-reveal="up">Roofing was one of ten tiles on the main site, but it's searched for on its own: "roofer Pocatello", "roof replacement", "hail damage". So the division got its own brand and site, with the parent company's track record behind it.</p>
+      </div>
+      <div class="roof-grid">
+        <div class="roof-browser" data-reveal="up">
+          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>sageroofingofidaho.com</span></div>
+          <div class="rmini" role="img" aria-label="Rebuilt hero of sageroofingofidaho.com: 'Idaho's Roof. Protected.' over a crew installing shingles, with Get a Free Inspection and a phone number.">
+            <img src="sage/rhero.webp" width="1600" height="893" alt="" loading="lazy">
+            <div class="mini-nav" aria-hidden="true"><span class="lg"><svg viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false">
+  <polygon points="0,160 72,68 144,160" fill="#b8970e"/>
+  <rect x="22" y="160" width="100" height="8" fill="#b8970e"/>
+  <g font-family="'Josefin Sans', 'Arial', sans-serif">
+    <text x="168" y="126" font-size="76" font-weight="700" letter-spacing="8">SAGE</text>
+    <text x="170" y="175" font-size="40" font-weight="300" letter-spacing="14">ROOFERS</text>
+    <text x="172" y="205" font-size="22" font-weight="400" letter-spacing="12" fill="#b8970e">OF IDAHO</text>
+  </g>
+</svg>
+</span><ul><li>Services</li><li>About</li><li>Blog</li><li>Contact</li></ul><b>FREE INSPECTION</b></div>
+            <div class="mini-copy" aria-hidden="true">
+              <small>POCATELLO · SOUTHEASTERN IDAHO</small>
+              <h4>Idaho's roof.<span>Protected.</span></h4>
+              <p>Roofs built for heavy snow, hard freezes, summer heat and hail.</p>
+              <div class="cta"><span>GET A FREE INSPECTION</span><span>CALL (208) 251-9725</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="roof-side">
+          <h3 data-reveal="up">One job, said plainly.</h3>
+          <ol class="why">
+            <li data-reveal="up"><span>01</span><div><b>A free inspection, not a contact form</b><p>The first action is the one homeowners actually want: someone on the roof, no charge.</p></div></li>
+            <li data-reveal="up"><span>02</span><div><b>Four services, not ten</b><p>Replacement, repair, gutters and storm damage. Nothing to wade through.</p></div></li>
+            <li data-reveal="up"><span>03</span><div><b>Borrowed trust</b><p>"Part of Sage Builders LLC" sits right under the hero, so a new name starts with 20 years behind it.</p></div></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="climate" data-climate>
+        <div class="cl" data-reveal="up" style="--to:.55"><b><span data-count="4400" data-sep>4,400</span><small>FT</small></b><span>Pocatello's elevation</span><i></i></div>
+        <div class="cl" data-reveal="up" style="--to:.8"><b><span data-count="60" data-suffix="+">60+</span><small>IN</small></b><span>Snow in a hard winter</span><i></i></div>
+        <div class="cl" data-reveal="up" style="--to:.95"><b><span data-count="100">100</span><small>°F</small></b><span>Summer roof days</span><i></i></div>
+        <div class="cl" data-reveal="up" style="--to:.7"><b>Dozens</b><span>Freeze-thaw cycles a year</span><i></i></div>
+      </div>
+      <p class="cl-note">The site's "Built for Idaho" story, in their own numbers. Local proof is what ranks and what convinces.</p>
+
+      <div class="family">
+        <div class="fam fam-b" data-reveal="up"><span class="lg" role="img" aria-label="Sage Builders LLC logo"><svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M0 125.8c15.94-3.74 31.88-7.49 49.63-11.65 1.01-7.78 1.89-16.26 3.25-24.66 2.41-14.92 4.65-29.89 8.02-44.62.85-3.71 5.1-8.44 8.86-9.6 48.46-14.86 97.72-26.55 148.37-32.93 66.39-8.36 129.33 7.1 192.22 23.42 8.62 2.24 17.03 5.25 25.72 7.16 8.2 1.81 11.74 6.48 12.73 13.94 2.36 17.86 4.95 35.69 7.53 53.52.4 2.79 1.28 5.51 2.01 8.56 20.47 4.49 40.43 8.86 60.38 13.23-.13.55-.27 1.1-.4 1.65-42.69-5-85.27-11.4-128.11-14.61-43.34-3.25-86.96-4.84-130.43-4.38-43.46.46-87 3.23-130.29 7.07-43.13 3.82-86.01 10.23-129 15.5-.16-.54-.32-1.07-.48-1.61Zm227.44-35.89c.48.59.95 1.18 1.43 1.76 55.8 2.05 111.6 4.1 166.88 6.13-.03-.03-.87-1.22-2.02-2-20.51-13.95-41.12-27.79-61.58-41.8-6.17-4.22-12.24-4.29-19.14-1.7-12.87 4.83-25.94 9.18-39.71 14.01-7.5-5.71-15.45-10.8-22.14-17.07-9.18-8.62-18.05-8.76-28.97-2.97-33.61 17.82-67.55 35.1-101.33 52.64-1.92 1-3.53 2.54-6.74 4.89 20.06-2.1 38.1-5.14 56.21-5.61 23.23-.6 44.24-6.15 63.56-18.16 3.18-1.98 7.25-2.69 10.9-3.98.26.57.52 1.13.78 1.7-6.04 4.06-12.08 8.11-18.13 12.17Zm216.45 15.25 1.92-.24c-2.56-17.98-4.67-36.03-8.07-53.86-.66-3.44-5.81-7.53-9.78-8.76-14.93-4.61-30.17-8.4-45.41-12.06-44.32-10.62-88.84-20.34-135.04-18.62-58.22 2.16-113.59 17.78-169.03 32.76-2.8.76-6.53 3.7-6.99 6.11-3.72 19.52-6.76 39.15-10.01 58.75.85.12 1.71.24 2.56.35 2.51-16 5.51-31.95 7.34-48.02 1.16-10.19 6.05-15.29 16.67-17.67 30.29-6.77 60.25-14.91 90.61-21.39 43.69-9.32 87.92-13.28 132.23-4.31 36.14 7.32 72.03 15.81 107.91 24.19 16.84 3.93 16.73 4.47 18.91 20.14 1.97 14.21 4.12 28.4 6.19 42.6ZM82.92 329.26c117.13-21.59 234.66-24.39 352.87-4.93-1.5.33-3.02 1.01-4.51.95-25.93-.98-51.84-2.35-77.78-2.86-5.38-.11-11.65 1.78-16.11 4.67-23.69 15.3-47.06 31.03-70.26 46.99-9.55 6.57-18.48 6.75-28.12.62-22.26-14.15-44.78-27.95-66.89-42.32-7.02-4.56-13.77-6.45-22.43-5.51-19.01 2.07-38.14 3.09-57.23 4.45-3.17.23-6.37.03-9.55.03v-2.08Zm242-5.49c-.49-.77-.99-1.53-1.48-2.3-23.07 15.3-46.15 30.59-69.92 46.35-23.72-14.43-46.39-28.23-69.07-42.03-.42.63-.83 1.26-1.25 1.88 23.15 14.21 46.3 28.43 69.76 42.83 24.89-16.16 48.43-31.44 71.96-46.73Z" fill="currentColor"></path><path d="M394.9 241.8c-20.46 6.22-40.79 12.19-63.12 9.91-37.68-3.85-61.72-22.24-73.38-55.99-1.82-5.27-6.3-9.72-9.4-14.32 2.62-3.21 7.84-7.23 9.75-12.34 17.11-45.95 55.18-54.08 99.3-38.71 10.51 3.66 19.8 10.4 31.08 16.5-6.88 5.55-12.86 10.37-20.77 16.75-1.29-1.82-2.72-4.86-5.08-7.01-13.69-12.42-30.07-17.37-48.44-12.33-22.05 6.05-33.05 29.43-25.82 53.69 8.91 29.93 38.14 40.06 68.34 33.69 6.87-1.45 10.32-5.64 9.76-12.72-.45-5.73-.09-11.51-.09-19.11-11.93-1.03-23.3-2.02-35.63-3.09v-18.24c22 3 42.78 5.83 63.51 8.65v54.66ZM40.47 185.32c5.6 1.29 11.38 3.33 17.3 3.83 12.6 1.06 25.3 1.07 37.92 1.96 13.39.94 25.33 4.59 32.98 16.36 2.08 3.21 6.13 5.29 8.22 7.02-3.18 5.2-6.96 9.96-9.21 15.3-8.99 21.33-28.08 28.96-49.72 33.18-19.15 3.74-38.05 2.62-56.62-3.31-5.5-1.76-11.14-3.15-18.6-5.23 5.7-8.37 11.06-16.23 16.65-24.42 19.76 16.98 41.88 18.55 65.48 11.02 3.68-1.17 8.22-2.99 9.96-5.82 2.73-4.45 5.16-10.29 4.33-15.02-.53-2.99-6.97-6.67-11.17-7.2-15.57-1.94-31.4-2.04-46.95-4.11-12.67-1.68-25.44-4.23-31.57-17.51-1.35-2.94-5.78-4.62-8.12-6.38 25.58-46.83 69.02-50.88 119.87-42.21-5.81 9.72-10.8 18.07-16.19 27.08-17.68-13.75-35.83-12.26-54.17-5.32-9.97 3.77-12 8.03-10.39 20.77Z" fill="currentColor"></path><path d="M393.1 254.55c16.42-6.89 16.56-7.13 17-24.29.5-19.76.81-39.54 1.7-59.29.61-13.71.58-26.71-16.73-32.53 39.38 4.23 78.76 8.46 118.95 12.77v20.91c-23.3-10.83-48.34-6-73.25-11.1v33.01c16.63.71 33.05 1.42 50.33 2.16v18.61c-13.88-1.32-27.49-2.67-41.12-3.9-6.82-.61-10.79 2.72-11.21 8.86-.5 7.19-.12 14.43-.12 22.9 8.9.81 17.37 1.84 25.88 2.29 8.01.42 16.06.21 24.09.31 10.31.13 20.88.94 26.16-11.37.86.6 1.72 1.2 2.57 1.79-.38 8.08-.77 16.15-1.26 26.57-41.7 1.46-82.33-2.73-123-7.7ZM199.72 117.26c3.52 5.36 5.85 8.31 7.53 11.55 14.51 27.92 28.94 55.87 43.3 83.85 6.18 12.05 11.52 24.7 27.85 28.52-.33.63-.66 1.26-.99 1.9h-41.65c-3.53-6.72-7.32-13.91-11.79-22.42-16.25 1.31-32.68 2.63-46.91 3.77-8.13 9.93-13.28 20.69-22.12 25.72-8.41 4.78-20.67 3.55-31.33 4.98-.09-1.86-.38-2.72-.11-2.91 13.25-9.6 19.77-23.38 26.45-37.15 13.98-28.79 28.19-57.49 42.42-86.17 1.62-3.28 3.92-6.25 7.34-11.62Zm.44 50.97c-.73.11-1.45.22-2.18.33-4.81 11.8-9.62 23.59-15.16 37.17 11.61-.94 21.43-1.73 32.54-2.63-5.49-12.61-10.34-23.73-15.19-34.86ZM148.63 284.04c.89.61 1.62 1.39 2.18 2.34s.88 1.99.95 3.1c.09 1.41-.18 2.71-.83 3.88s-1.63 2.14-2.96 2.89-2.92 1.19-4.79 1.32c-4.16.3-6.23.46-10.39.78-.88-11.12-1.31-16.68-2.19-27.79 4.06-.32 6.1-.47 10.16-.77 1.92-.14 3.59.06 4.98.59 1.4.53 2.47 1.31 3.22 2.33s1.17 2.19 1.25 3.52c.11 1.65-.25 3.04-1.08 4.18-.83 1.14-1.97 2-3.41 2.58 1.03.09 2 .44 2.89 1.04Zm-13.4-1.76c2.47-.19 3.7-.28 6.17-.46 1.72-.13 3.02-.62 3.91-1.48.89-.86 1.28-2 1.18-3.41-.1-1.41-.65-2.48-1.65-3.21-1-.73-2.4-1.03-4.18-.9-2.45.18-3.68.27-6.13.46.28 3.61.41 5.41.69 9.01Zm11.58 10.74c.96-.92 1.38-2.14 1.28-3.66-.11-1.54-.73-2.72-1.86-3.54-1.14-.82-2.6-1.16-4.4-1.03-2.55.18-3.82.28-6.36.47.3 3.92.45 5.89.75 9.81 2.58-.2 3.87-.29 6.44-.48 1.81-.13 3.2-.66 4.15-1.58ZM171.36 267.86c.38 7.05.57 10.57.95 17.61.13 2.48.84 4.28 2.12 5.41 1.28 1.13 3 1.65 5.16 1.54 2.14-.11 3.78-.78 4.95-2.04 1.16-1.25 1.69-3.12 1.58-5.6l-.8-17.62c1.48-.07 2.22-.1 3.7-.16.3 7.03.45 10.55.76 17.58.1 2.32-.29 4.29-1.15 5.92-.87 1.63-2.08 2.86-3.63 3.71-1.55.85-3.31 1.32-5.29 1.41-1.97.1-3.77-.2-5.4-.89-1.63-.69-2.95-1.8-3.96-3.33-1.01-1.53-1.58-3.46-1.71-5.77-.39-7.03-.59-10.54-.98-17.57l3.7-.2ZM211.12 266.21c.33 11.15.49 16.72.82 27.87-1.46.04-2.19.07-3.64.11-.35-11.15-.53-16.72-.89-27.87 1.48-.05 2.22-.07 3.71-.11ZM233.76 290.62c3.91-.06 5.87-.09 9.79-.13.01 1.18.02 1.78.03 2.96-5.36.05-8.05.09-13.41.19-.2-11.15-.31-16.73-.51-27.88 1.48-.03 2.22-.04 3.71-.06l.4 24.92ZM276.32 267.27c2.25 1.16 3.97 2.8 5.14 4.92 1.18 2.12 1.74 4.61 1.7 7.46-.04 2.85-.68 5.32-1.9 7.39-1.22 2.08-2.95 3.66-5.19 4.74s-4.88 1.62-7.92 1.6c-3.48-.02-5.21-.02-8.69-.02v-27.88c3.54 0 5.3 0 8.84.02 3.1.02 5.77.61 8.03 1.76Zm.14 20.32c1.92-1.89 2.91-4.55 2.95-7.99.04-3.47-.89-6.19-2.8-8.15-1.91-1.97-4.69-2.97-8.32-2.98-2.05-.01-3.07-.01-5.12-.02l-.05 21.92c2.02 0 3.03 0 5.05.02 3.61.02 6.37-.91 8.29-2.8ZM304.09 269.05l-.25 9.32c4.11.11 6.16.17 10.26.31l-.1 3c-4.1-.14-6.15-.2-10.24-.31-.1 3.84-.16 5.76-.26 9.6 4.56.12 6.83.19 11.39.35l-.1 3c-6-.2-9.01-.29-15.01-.44.28-11.16.41-16.75.69-27.91 6.11.15 9.16.24 15.27.45l-.1 3c-4.62-.16-6.92-.23-11.54-.35ZM347 295.72c-2.41-4.7-3.62-7.04-6.07-11.73-1.77-.09-2.66-.13-4.43-.21-.21 4.56-.32 6.83-.54 11.39-1.46-.07-2.18-.1-3.64-.17l1.25-27.85c3.66.16 5.49.25 9.16.44 2.14.11 3.93.56 5.37 1.36s2.49 1.83 3.15 3.1c.66 1.27.95 2.68.86 4.25-.11 1.92-.76 3.58-1.96 4.98-1.2 1.4-2.92 2.28-5.18 2.65 2.58 4.81 3.85 7.22 6.39 12.05-1.74-.1-2.62-.15-4.36-.24Zm-10.37-14.86c2.16.1 3.24.15 5.41.26 1.99.1 3.51-.31 4.56-1.23 1.05-.92 1.62-2.19 1.7-3.81.09-1.65-.33-2.96-1.27-3.91-.94-.96-2.43-1.49-4.46-1.59-2.18-.11-3.27-.16-5.44-.27l-.5 10.55ZM372.57 296.6c-1.41-.75-2.49-1.73-3.23-2.95-.75-1.21-1.09-2.58-1.01-4.1 1.56.1 2.34.16 3.9.27.04 1.31.51 2.45 1.39 3.41.89.96 2.23 1.5 4.05 1.63 1.73.13 3.13-.2 4.2-.99 1.07-.79 1.65-1.86 1.76-3.22.08-1.06-.15-1.95-.69-2.66-.54-.71-1.24-1.27-2.1-1.68-.86-.41-2.03-.88-3.5-1.38-1.81-.62-3.27-1.2-4.35-1.75-1.08-.56-1.99-1.37-2.71-2.45-.73-1.08-1.03-2.48-.91-4.21.1-1.52.58-2.83 1.45-3.95.86-1.12 2.03-1.95 3.5-2.49 1.47-.54 3.12-.74 4.97-.61 2.66.19 4.78 1.01 6.37 2.44 1.59 1.43 2.41 3.24 2.45 5.41-1.62-.13-2.43-.19-4.05-.31-.05-1.07-.55-2.05-1.49-2.94-.94-.89-2.24-1.39-3.89-1.51-1.54-.11-2.83.19-3.86.91-1.03.72-1.59 1.78-1.69 3.19-.07 1.01.16 1.86.7 2.53.53.68 1.21 1.21 2.04 1.61.82.39 1.99.86 3.49 1.4 1.81.64 3.27 1.25 4.36 1.83 1.09.58 2 1.41 2.72 2.5.72 1.09 1.02 2.51.88 4.26-.11 1.36-.57 2.6-1.38 3.74-.81 1.14-1.96 2.03-3.43 2.66-1.47.64-3.16.88-5.08.74-1.84-.13-3.46-.58-4.87-1.33Z" fill="currentColor"></path></svg></span><div class="sw"><span><i style="background:#0D0D0D"></i>#0D0D0D</span><span><i style="background:#C4A92E"></i>#C4A92E</span><span><i style="background:#fff"></i>#FFFFFF</span></div><p>The parent: black and gold for custom homes and big builds.</p></div>
+        <div class="fam fam-r" data-reveal="up"><span class="lg" role="img" aria-label="Sage Roofers of Idaho logo"><svg viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false">
+  <polygon points="0,160 72,68 144,160" fill="#b8970e"/>
+  <rect x="22" y="160" width="100" height="8" fill="#b8970e"/>
+  <g font-family="'Josefin Sans', 'Arial', sans-serif">
+    <text x="168" y="126" font-size="76" font-weight="700" letter-spacing="8">SAGE</text>
+    <text x="170" y="175" font-size="40" font-weight="300" letter-spacing="14">ROOFERS</text>
+    <text x="172" y="205" font-size="22" font-weight="400" letter-spacing="12" fill="#b8970e">OF IDAHO</text>
+  </g>
+</svg>
+</span><div class="sw"><span><i style="background:#0C1829"></i>#0C1829</span><span><i style="background:#B8970E"></i>#B8970E</span><span><i style="background:#F5F4EF"></i>#F5F4EF</span></div><p>The division: navy for weather and trust, the same gold and type so the family resemblance is obvious.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Delivered ============ -->
+  <section class="sec night" aria-labelledby="shipped-title">
+    <div class="wrap shipped">
+      <h2 id="shipped-title" data-reveal="words">What we handed over.</h2>
+      <ul>
+        <li data-reveal="up"><span>01</span><div><b>The Sage Builders site</b><p>Home, about, projects, gallery, blog, contact and a page for each of the ten trades.</p></div></li>
+        <li data-reveal="up"><span>02</span><div><b>Sage Roofers of Idaho</b><p>A sub-brand and a focused site for roof replacement, repair, gutters and storm damage.</p></div></li>
+        <li data-reveal="up"><span>03</span><div><b>Local search structure</b><p>Service pages and service areas for Pocatello, Chubbuck, American Falls, Blackfoot and Idaho Falls.</p></div></li>
+        <li data-reveal="up"><span>04</span><div><b>Quote and inspection paths</b><p>Free quotes on one site, free roof inspections on the other, with one tap to call on both.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Next ============ -->
+  <section class="next" aria-labelledby="next-title">
+    <div class="wrap">
+      <h2 id="next-title">Built something worth showing?</h2>
+      <div class="next-side">
+        <p>We'll make the website look as good as the work, and give each part of the business its own way to be found.</p>
+        <a class="btn btn-night btn-lg" href="index.html#contact">Start a project<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="next-link" href="pocatello-web-design.html">Custom web design in Pocatello →</a>
+        <a class="next-link" href="index.html#work">← Back to all work</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <canvas class="wm-waves" aria-hidden="true" data-wm-waves></canvas>
+  <div class="wrap">
+    <nav class="directory" aria-label="Footer">
+      <div class="directory-contact"><a href="./#contact">Make your business louder &nearr;</a><a href="tel:+12084171767">(208) 417-1767</a></div>
+      <div>
+        <a class="directory-title" href="./">Studio</a>
+        <a href="./">Home</a>
+        <a href="./#studio">About Andrew</a>
+        <a href="./#process">Process</a>
+        <a href="./#contact">Get in touch</a>
+      </div>
+      <div>
+        <a class="directory-title" href="./#services">Services</a>
+        <a href="pocatello-web-design.html">Pocatello web design</a>
+        <a href="idaho-falls-web-design.html">Idaho Falls web design</a>
+        <a href="contractor-websites.html">Contractor websites</a>
+        <a href="pocatello-marketing.html">Pocatello marketing</a>
+        <a href="pocatello-local-seo.html">Local SEO</a>
+        <a href="idaho-google-ads.html">Google Ads</a>
+        <a href="pocatello-social-media.html">Social media</a>
+        <a href="ai-consulting.html">AI consulting</a>
+      </div>
+      <div>
+        <a class="directory-title" href="./#work">Work</a>
+        <a href="feel30.html">FEEL30</a>
+        <a href="pawfect.html">Pawfect Shine</a>
+        <a href="kendell.html">Kendell Landscaping</a>
+        <a href="sage.html">Sage Builders</a>
+      </div>
+      <div>
+        <a class="directory-title" href="field-notes.html">Field notes</a>
+        <a href="website-or-marketing.html">Website or marketing?</a>
+        <a href="local-search-check.html">Local search checklist</a>
+        <a href="idaho-website-cost.html">Idaho website costs</a>
+        <a href="contractor-website-photos.html">Contractor project photos</a>
+        <a href="google-ads-cost-per-job.html">Ad cost per booked job</a>
+        <a href="social-media-bookings.html">Posts that lead to bookings</a>
+        <a href="google-reviews.html">Asking for Google reviews</a>
+      </div>
+    </nav>
+    <div class="wm-stage" data-wm-stage>
+      <svg class="wordmark" viewBox="251 -8 594 152" role="img" aria-label="Decibel">
+<path class="ltr" d="M251.85 138.806V5.99481H297.144C318.159 5.99481 334.301 11.7692 345.569 23.296C356.86 34.8228 362.483 51.2644 362.483 72.5768C362.483 93.8892 356.926 110.11 345.834 121.593C334.742 133.076 318.865 138.806 298.203 138.806H251.828H251.85ZM283.009 112.226H297.144C308.611 112.226 317.013 108.986 322.393 102.507C327.774 96.027 330.442 85.9769 330.442 72.4005C330.442 58.824 327.752 48.7739 322.393 42.2942C317.013 35.8145 308.611 32.5747 297.144 32.5747H283.009V112.27V112.226Z"/>
+<path class="ltr" d="M413.466 141.032C403.433 141.032 394.656 138.85 387.137 134.486C379.617 130.122 373.773 124.017 369.584 116.149C365.394 108.303 363.321 99.0685 363.321 88.4674C363.321 77.8663 365.416 68.6758 369.584 60.8737C373.751 53.0716 379.573 46.9666 387.048 42.5367C394.502 38.1067 403.256 35.9027 413.268 35.9027C423.279 35.9027 431.989 38.1067 439.31 42.5367C446.654 46.9666 452.299 53.292 456.224 61.5129C460.171 69.7337 462.134 79.5413 462.134 90.8697V96.8646H395.163C395.516 103.851 397.391 109.053 400.809 112.491C404.204 115.929 408.593 117.626 413.973 117.626C418.031 117.626 421.427 116.788 424.183 115.091C426.918 113.416 428.902 110.639 430.093 106.76L460.877 108.634C458.253 119.103 452.696 127.125 444.228 132.679C435.76 138.233 425.484 141.01 413.444 141.01L413.466 141.032ZM395.207 78.5716H431.019C430.777 71.9597 429.057 67.0007 425.837 63.6948C422.617 60.3888 418.428 58.7358 413.312 58.7358C408.196 58.7358 404.337 60.477 401.051 63.9813C397.765 67.4636 395.825 72.3344 395.229 78.5716H395.207Z"/>
+<path class="ltr" d="M515.035 141.032C504.759 141.032 495.873 138.85 488.353 134.486C480.833 130.122 474.946 124.017 470.712 116.149C466.478 108.303 464.361 99.0685 464.361 88.4674C464.361 77.8663 466.478 68.6758 470.712 60.8737C474.946 53.0716 480.833 46.9666 488.353 42.5367C495.873 38.1067 504.759 35.9027 515.035 35.9027C523.856 35.9027 531.795 37.5557 538.851 40.8616C545.885 44.1676 551.619 48.84 556.029 54.9009C560.439 60.9398 563.064 68.2129 563.902 76.6982L532.39 78.1969C531.552 72.0919 529.589 67.5077 526.48 64.4441C523.371 61.3806 519.556 59.8599 515.013 59.8599C508.927 59.8599 504.23 62.3504 500.966 67.3534C497.681 72.3344 496.049 79.3871 496.049 88.4895C496.049 97.5919 497.681 104.821 500.966 109.824C504.252 114.805 508.927 117.295 515.013 117.295C519.666 117.295 523.569 115.731 526.745 112.623C529.898 109.515 531.794 104.645 532.39 98.0327L563.902 99.1567C563.174 107.752 560.682 115.224 556.382 121.505C552.082 127.808 546.415 132.635 539.38 136.007C532.346 139.379 524.231 141.054 515.035 141.054V141.032Z"/>
+<path class="ltr" d="M569.348 138.806V38.1507H600.132V138.784H569.348V138.806ZM584.74 29.5552C580.198 29.5552 576.537 28.2108 573.736 25.544C570.936 22.8552 569.525 19.2847 569.525 14.7886C569.525 10.2925 570.936 6.56783 573.736 3.9451C576.537 1.32238 580.22 0.0220337 584.74 0.0220337C589.261 0.0220337 592.943 1.32238 595.744 3.9451C598.544 6.56783 599.956 10.1823 599.956 14.7886C599.956 19.3949 598.544 22.8552 595.744 25.544C592.943 28.2329 589.261 29.5552 584.74 29.5552Z"/>
+<path class="ltr" d="M666.331 141.032C659.539 141.032 653.717 139.555 648.866 136.646C644.037 133.715 640.244 129.571 637.487 124.216L636.958 138.806H607.233V5.99481H638.017V52.5647C640.641 47.694 644.368 43.7048 649.197 40.5972C654.026 37.4896 659.737 35.9247 666.287 35.9247C674.402 35.9247 681.414 38.1067 687.324 42.4705C693.234 46.8344 697.82 52.9394 701.106 60.8076C704.392 68.6537 706.024 77.8884 706.024 88.4895C706.024 99.0906 704.37 108.325 701.106 116.171C697.82 124.017 693.234 130.145 687.324 134.508C681.414 138.872 674.402 141.054 666.287 141.054L666.331 141.032ZM656.672 117.273C661.921 117.273 666.199 114.739 669.462 109.692C672.748 104.645 674.38 97.5698 674.38 88.4674C674.38 79.365 672.792 72.136 669.639 67.133C666.463 62.152 662.207 59.6615 656.827 59.6615C652.879 59.6615 649.484 60.7855 646.617 63.0336C643.75 65.2816 641.611 68.5435 640.178 72.8633C638.744 77.1611 638.039 82.3624 638.039 88.4895C638.039 94.6165 638.766 99.6195 640.178 103.917C641.611 108.215 643.728 111.521 646.529 113.835C649.329 116.149 652.703 117.295 656.65 117.295L656.672 117.273Z"/>
+<path class="ltr" d="M760.623 141.032C750.59 141.032 739.608 138.85 732.088 134.486C724.569 130.122 718.725 124.017 714.535 116.149C710.346 108.303 708.273 99.0685 708.273 88.4674C708.273 77.8663 710.368 68.6758 714.535 60.8737C718.703 53.0716 724.525 46.9666 732 42.5367C739.454 38.1067 750.413 35.9027 760.425 35.9027C770.436 35.9027 779.146 38.1067 786.468 42.5367C793.811 46.9666 799.456 53.292 803.381 61.5129C807.328 69.7337 809.291 79.5413 809.291 90.8697V96.8646H742.32C742.673 103.851 744.548 109.053 747.966 112.491C751.362 115.929 755.75 117.626 761.13 117.626C765.188 117.626 768.584 116.788 771.34 115.091C774.075 113.416 776.059 110.639 777.25 106.76L808.034 108.634C805.41 119.103 799.853 127.125 791.385 132.679C782.917 138.233 772.641 141.01 760.601 141.01L760.623 141.032ZM742.364 78.5716H778.176C777.934 71.9597 776.214 67.0007 772.994 63.6948C769.775 60.3888 765.585 58.7358 760.469 58.7358C755.353 58.7358 751.494 60.477 748.208 63.9813C744.922 67.4636 742.982 72.3344 742.387 78.5716H742.364Z"/>
+<path class="ltr" d="M813.194 138.806L810.989 5.99481H841.773L843.978 138.806H813.194Z"/>
+      </svg>
+    </div>
+    <div class="foot-bottom"><span>© <span data-year>2026</span> Decibel Development</span><span>Sage Builders case study</span><a href="index.html">Home ↑</a></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+'use strict';
+const reduceMQ = matchMedia('(prefers-reduced-motion: reduce)');
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
+
+/* ---------- Reveals ---------- */
+document.querySelectorAll('[data-reveal="words"]').forEach(h => {
+  let wi = 0;
+  const walk = node => [...node.childNodes].forEach(n => {
+    if (n.nodeType === 3) {
+      const frag = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(part => {
+        if (!part) return; if (/^\s+$/.test(part)) { frag.append(part); return; }
+        const o = document.createElement('span'); o.className = 'wm';
+        const i = document.createElement('span'); i.className = 'wm-i'; i.style.setProperty('--wi', wi++); i.textContent = part;
+        o.append(i); frag.append(o);
+      });
+      n.replaceWith(frag);
+    } else if (n.nodeType === 1) walk(n);
+  });
+  walk(h);
+});
+const groups = new Map();
+document.querySelectorAll('[data-reveal="up"],[data-reveal="clip"]').forEach(el => { const k = el.parentElement; const n = groups.get(k) || 0; el.style.setProperty('--ri', Math.min(n, 5)); groups.set(k, n + 1); });
+const onReveal = new Map();
+const rio = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('rv-in'); e.target.classList.remove('rv-wait'); rio.unobserve(e.target);
+  const cb = onReveal.get(e.target); if (cb) cb();
+}), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+document.querySelectorAll('[data-reveal]').forEach(el => {
+  if (el.getBoundingClientRect().top > innerHeight * .95) { el.classList.add('rv-wait'); rio.observe(el); }
+});
+
+
+
+/* ---------- Count-ups (stats + climate), once each, when they come into view ---------- */
+const fmt = (n, sep) => sep ? Math.round(n).toLocaleString('en-US') : String(Math.round(n));
+const countUp = el => {
+  const to = +el.dataset.count, suf = el.dataset.suffix || '', sep = el.hasAttribute('data-sep');
+  if (reduceMQ.matches) { el.textContent = fmt(to, sep) + suf; return; }
+  const t0 = performance.now(), dur = 1500;
+  const tick = now => { const p = clamp((now - t0) / dur), e = 1 - Math.pow(1 - p, 4); el.textContent = fmt(to * e, sep) + (p === 1 ? suf : ''); if (p < 1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+};
+const cio = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return; cio.unobserve(e.target);
+  e.target.querySelectorAll('[data-count]').forEach(countUp);
+  e.target.querySelectorAll('.cl').forEach(c => c.style.setProperty('--fill', getComputedStyle(c).getPropertyValue('--to')));
+}), { threshold: .35 });
+document.querySelectorAll('[data-stats],[data-climate]').forEach(el => cio.observe(el));
+
+/* ---------- Filmstrip: vertical scroll drives the strip sideways ---------- */
+const reel = document.querySelector('[data-reel]'), track = document.querySelector('[data-track]');
+const frames = [...track.children], rBar = document.querySelector('[data-reel-bar]'), rCount = document.querySelector('[data-reel-count]');
+let lastIdx = -1;
+const drawReel = () => {
+  if (reduceMQ.matches) return;
+  const r = reel.getBoundingClientRect(), span = r.height - innerHeight;
+  const p = clamp(-r.top / Math.max(1, span));
+  const max = Math.max(0, track.scrollWidth - innerWidth);
+  track.style.setProperty('--tx', (-max * p).toFixed(1) + 'px');
+  rBar.style.setProperty('--rp', p.toFixed(3));
+  frames.forEach(f => { const fr = f.getBoundingClientRect(); const img = f.querySelector('img'); if (img && fr.right > -200 && fr.left < innerWidth + 200) img.style.setProperty('--px', (((fr.left + fr.width / 2) - innerWidth / 2) * -.06).toFixed(1) + 'px'); });
+  const idx = Math.min(frames.length, Math.max(1, Math.round(p * (frames.length - 1)) + 1));
+  if (idx !== lastIdx) { rCount.textContent = String(idx).padStart(2, '0') + ' / ' + String(frames.length).padStart(2, '0'); lastIdx = idx; }
+};
+
+/* ---------- Hero video: always autoplay (muted), fade in over the photo once frames are flowing ---------- */
+const vid = document.querySelector('[data-hero-vid]'), vidBtn = document.querySelector('[data-vid-btn]');
+let vidPaused = false;
+vid.muted = true; vid.defaultMuted = true; vid.playsInline = true;
+const startVid = () => { if (!vidPaused && vid.paused) vid.play().catch(() => {}); };
+vid.addEventListener('playing', () => { vid.classList.add('is-on'); vidBtn.hidden = false; syncVidBtn(); });
+vid.addEventListener('pause', () => syncVidBtn());
+const syncVidBtn = () => { const p = vid.paused; vidBtn.setAttribute('aria-pressed', String(p)); vidBtn.setAttribute('aria-label', p ? 'Play video' : 'Pause video'); const [a, b] = vidBtn.querySelectorAll('svg'); a.classList.toggle('is-off', p); b.classList.toggle('is-off', !p); };
+vidBtn.addEventListener('click', () => { if (vid.paused) { vidPaused = false; vid.play().catch(() => {}); } else { vidPaused = true; vid.pause(); } });
+startVid(); vid.addEventListener('canplay', startVid, { once: true });
+['pointerdown', 'touchstart', 'keydown', 'scroll'].forEach(ev => addEventListener(ev, startVid, { once: true, passive: true }));
+new IntersectionObserver(([e]) => { if (!e.isIntersecting) vid.pause(); else startVid(); }, { threshold: .05 }).observe(document.querySelector('.hero'));
+
+/* ---------- Scroll-linked: header, hero settle ---------- */
+const hdr = document.querySelector('.hdr'), bar = document.querySelector('[data-scrollbar]'), heroImg = document.querySelector('.hero-img');
+const fx = () => {
+  const y = scrollY, vh = innerHeight, doc = document.documentElement.scrollHeight - vh;
+  hdr.dataset.scrolled = String(y > 24);
+  bar.style.setProperty('--sp', doc > 0 ? (y / doc).toFixed(4) : 0);
+  if (!reduceMQ.matches) { const hz = clamp(y / vh * .08, 0, .08).toFixed(4); heroImg.style.setProperty('--hz', hz); vid.style.setProperty('--hz', hz); }
+  drawReel();
+};
+addEventListener('scroll', () => requestAnimationFrame(fx), { passive: true });
+addEventListener('resize', fx); fx();
+
+/* ---------- Footer waves (same as the home page) ---------- */
+const footEl = document.querySelector('.foot'), wmStage = document.querySelector('[data-wm-stage]'), wmCv = document.querySelector('[data-wm-waves]'), wmCtx = wmCv.getContext('2d');
+const wm = { w: 0, h: 0, cx: .5, tx: .5, cy: 0, ty: 0, energy: .45, te: .45, t: 0, lastX: null, active: false, vis: false };
+const sizeWm = () => {
+  const fr = footEl.getBoundingClientRect(), sr = wmStage.getBoundingClientRect(), bandH = Math.max(sr.height * 2.2, 220);
+  wmCv.style.top = (sr.top - fr.top + sr.height / 2 - bandH / 2).toFixed(1) + 'px'; wmCv.style.height = bandH.toFixed(1) + 'px';
+  const d = Math.min(devicePixelRatio || 1, 2), w = wmCv.clientWidth, h = wmCv.clientHeight;
+  if (!w || !h) return; wm.w = w; wm.h = h; wmCv.width = Math.round(w * d); wmCv.height = Math.round(h * d); wmCtx.setTransform(d, 0, 0, d, 0, 0);
+};
+const ro = new ResizeObserver(sizeWm); ro.observe(footEl); ro.observe(wmStage); sizeWm();
+new IntersectionObserver(([e]) => { wm.vis = e.isIntersecting; }).observe(footEl);
+const aimWm = e => { const r = wmCv.getBoundingClientRect(); wm.tx = clamp((e.clientX - r.left) / r.width, -.1, 1.1); wm.ty = clamp(((e.clientY - r.top) / r.height - .5) * 2, -1, 1); if (wm.lastX !== null) wm.te = Math.min(1.6, wm.te + Math.abs(e.clientX - wm.lastX) / 160); wm.lastX = e.clientX; wm.active = true; };
+footEl.addEventListener('pointermove', aimWm); footEl.addEventListener('pointerdown', e => { aimWm(e); wm.te = 1.6; });
+footEl.addEventListener('pointerleave', () => { wm.active = false; wm.lastX = null; });
+const LINES = [{ a: 1, f: 1, s: 1, w: 2.25, o: .95 }, { a: .72, f: 1.35, s: -1.3, w: 1.5, o: .6 }, { a: .5, f: 1.8, s: 1.7, w: 1.25, o: .42 }, { a: .86, f: .7, s: -.8, w: 1.5, o: .5 }, { a: .32, f: 2.4, s: 2.2, w: 1, o: .3 }];
+let last = performance.now();
+const loop = now => {
+  const dt = Math.min(.05, (now - last) / 1000) * (reduceMQ.matches ? .4 : 1); last = now;
+  if (wm.vis && wm.w && !document.hidden) {
+    wm.t += dt;
+    if (!wm.active) { wm.tx = .5 + Math.sin(wm.t * .23) * .32; wm.ty = 0; }
+    const k = 1 - Math.exp(-dt * 6); wm.cx += (wm.tx - wm.cx) * k; wm.cy += (wm.ty - wm.cy) * k;
+    wm.te = Math.max(wm.active ? .7 : .45, wm.te * Math.exp(-dt * 1.2)); wm.energy += (wm.te - wm.energy) * (1 - Math.exp(-dt * 5));
+    const { w, h } = wm, mid = h / 2 + wm.cy * h * .08, cxp = wm.cx * w, spread = Math.max(180, w * .17), A = h * .19 * wm.energy;
+    wmCtx.clearRect(0, 0, w, h); wmCtx.globalCompositeOperation = 'lighter'; wmCtx.lineCap = 'round';
+    LINES.forEach((L, li) => {
+      wmCtx.beginPath();
+      for (let x = 0; x <= w; x += 4) { const dx = (x - cxp) / spread, env = Math.exp(-dx * dx) * .88 + .12, ph = x * .018 * L.f - wm.t * 3.2 * L.s; const yy = mid + Math.sin(ph) * A * L.a * env + Math.sin(ph * .43 + li) * A * .18 * env; x ? wmCtx.lineTo(x, yy) : wmCtx.moveTo(x, yy); }
+      wmCtx.strokeStyle = `rgba(0,198,230,${L.o})`; wmCtx.lineWidth = L.w; wmCtx.shadowColor = 'rgba(0,198,230,.6)'; wmCtx.shadowBlur = li ? 0 : 12; wmCtx.stroke();
+    });
+    wmCtx.shadowBlur = 0;
+  }
+  requestAnimationFrame(loop);
+};
+requestAnimationFrame(loop);
+
+})();
+</script>
+</body>
+</html>

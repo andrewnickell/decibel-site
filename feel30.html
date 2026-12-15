@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feel30 Case Study: Brand Identity &amp; Website | Decibel</title>
+<meta name="description" content="How Decibel Development designed the Feel30 logo, brand guidelines, website and TRT funnel for a men&#x27;s telehealth company.">
+<link rel="canonical" href="https://decibeldevelopment.com/feel30.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Decibel Development">
+<meta name="theme-color" content="#071D23">
+<meta name="geo.region" content="US-ID"><meta name="geo.placename" content="Pocatello">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Decibel Development"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Feel30 Case Study: Brand Identity &amp; Website | Decibel"><meta property="og:description" content="How Decibel Development designed the Feel30 logo, brand guidelines, website and TRT funnel for a men&#x27;s telehealth company."><meta property="og:url" content="https://decibeldevelopment.com/feel30.html">
+<meta property="og:image" content="https://decibeldevelopment.com/og/feel30.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Feel30 Case Study: Brand Identity &amp; Website">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Feel30 Case Study: Brand Identity &amp; Website | Decibel"><meta name="twitter:description" content="How Decibel Development designed the Feel30 logo, brand guidelines, website and TRT funnel for a men&#x27;s telehealth company."><meta name="twitter:image" content="https://decibeldevelopment.com/og/feel30.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "@id": "https://decibeldevelopment.com/feel30.html#work", "name": "Feel30 Case Study: Brand Identity & Website", "headline": "Feel30 Case Study: Brand Identity & Website", "description": "How Decibel Development designed the Feel30 logo, brand guidelines, website and TRT funnel for a men's telehealth company.", "url": "https://decibeldevelopment.com/feel30.html", "image": "https://decibeldevelopment.com/og/feel30.jpg", "keywords": "brand identity, logo design, telehealth website, conversion funnel", "creator": {"@id": "https://decibeldevelopment.com/#org"}, "publisher": {"@id": "https://decibeldevelopment.com/#org"}, "about": {"@type": "Organization", "name": "Feel30", "url": "https://feel30.com"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://decibeldevelopment.com/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://decibeldevelopment.com/#work"}, {"@type": "ListItem", "position": 3, "name": "Feel30", "item": "https://decibeldevelopment.com/feel30.html"}]}, {"@type": ["ProfessionalService", "Organization"], "@id": "https://decibeldevelopment.com/#org", "name": "Decibel Development", "url": "https://decibeldevelopment.com/"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@400..800&family=Geist+Mono:wght@400;500&family=Syne:wght@600..800&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400&display=swap">
+<style>
+/* Layout: the page takes on Feel30's own world (almost black, offwhite, navy, burnt orange) for the identity chapters,
+   then hands back to Decibel's night for the funnel. One 12-column grid, 1360px max. */
+:root{
+  --night:#071D23; --ink:#0F343C; --signal:#00C6E6; --coral:#F47F55; --paper:#F8F4EC; --paper-deep:#EFE8DA;
+  --on-night:#F8F4EC; --on-night-2:rgba(248,244,236,.66); --on-night-3:rgba(248,244,236,.42); --night-line:rgba(248,244,236,.12);
+  --on-paper:#0F343C; --on-paper-2:rgba(15,52,60,.7); --on-paper-3:rgba(15,52,60,.5); --paper-line:rgba(15,52,60,.14);
+  /* Feel30 brand palette, from its guidelines */
+  --f-black:#060606; --f-off:#EDEBDA; --f-orange:#CD5C40; --f-navy:#130F3D; --f-white:#FFFFFF;
+  --f-off-2:rgba(237,235,218,.66); --f-off-3:rgba(237,235,218,.4); --f-off-line:rgba(237,235,218,.14);
+  --f-blk-2:rgba(6,6,6,.66); --f-blk-3:rgba(6,6,6,.45); --f-blk-line:rgba(6,6,6,.14);
+  --f-cream:#F8F7F1; --f-midnight:#0E0C22; --f-terra:#CD5C40; --f-mint:#06DA8D; --f-amber:#E39B3C;
+
+  --f-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+
+  --t-display:clamp(2.5rem,5.8vw,6.25rem); --t-h3:clamp(1.5rem,2.2vw,2rem);
+  --t-lede:clamp(1.0625rem,1.35vw,1.3125rem); --t-body:1.0625rem; --t-ui:.9375rem; --t-label:.75rem;
+  --ease-out:cubic-bezier(0.23,1,0.32,1); --ease-in-out:cubic-bezier(0.77,0,0.175,1);
+  --hdr:72px; --gutter:clamp(16px,4vw,48px); --max:1360px;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:var(--hdr);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--f-black);color:var(--f-off);font:400 var(--t-body)/1.55 var(--f-body);overflow-x:clip}
+img,svg,canvas{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4,p,figure{margin:0}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance}
+p{text-wrap:pretty}
+::selection{background:var(--f-orange);color:var(--f-off)}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:6px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:200;background:var(--paper);color:var(--night);padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + 12px)}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.label{font:500 var(--t-label)/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--f-off-2);display:flex;align-items:center;gap:10px}
+.label::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--f-orange);flex:none}
+.on-off{background:var(--f-off);color:var(--f-black);color-scheme:light}
+.on-off .label{color:var(--f-blk-2)}
+.on-off :focus-visible{outline-color:var(--f-black)}
+.light{background:var(--paper);color:var(--on-paper);color-scheme:light}
+.light .label{color:var(--on-paper-2)}
+.light .label::before{background:var(--coral)}
+.night{background:var(--night);color:var(--on-night)}
+.night .label{color:var(--on-night-2)}
+.night .label::before{background:var(--signal)}
+
+/* Buttons */
+.btn{-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;gap:10px;padding-block:15px;padding-inline:24px 22px;border-radius:999px;border:1px solid transparent;font:600 var(--t-ui)/1 var(--f-body);text-decoration:none;cursor:pointer;white-space:nowrap;transition-property:scale,background-color,color,box-shadow;transition-duration:150ms;transition-timing-function:ease-out}
+.btn:not(:disabled):active{scale:.96}
+.btn svg{width:1.1em;height:1.1em;flex:none}
+.btn-coral{background:var(--coral);color:var(--night)}
+.btn-night{background:var(--night);color:var(--paper)}
+.btn-paper{background:var(--paper);color:var(--night)}
+.btn-lg{padding-block:19px;padding-inline:30px 26px;font-size:1.0625rem}
+@media (hover:hover) and (pointer:fine){.btn-paper:hover{background:#fff}.btn-coral:hover{background:#F66B3C}.btn-night:hover{background:#0C2C34}}
+.toggle{-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;gap:10px;height:40px;padding-inline:14px 16px;border-radius:999px;border:1px solid transparent;cursor:pointer;background:rgba(237,235,218,.08);box-shadow:inset 0 0 0 1px var(--f-off-line);color:var(--f-off);font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;transition-property:scale,background-color;transition-duration:150ms;transition-timing-function:ease-out}
+.toggle:active{scale:.96}
+.toggle i{width:26px;height:14px;border-radius:999px;background:rgba(237,235,218,.2);position:relative;transition:background-color 200ms ease}
+.toggle i::after{content:"";position:absolute;top:2px;left:2px;width:10px;height:10px;border-radius:50%;background:var(--f-off);transition:translate 200ms var(--ease-out)}
+.toggle[aria-pressed="true"] i{background:var(--f-orange)}
+.toggle[aria-pressed="true"] i::after{translate:12px 0}
+@media (hover:hover) and (pointer:fine){.toggle:hover{background:rgba(237,235,218,.12)}}
+
+/* Header */
+.hdr{position:fixed;inset:0 0 auto;z-index:60;padding-top:env(safe-area-inset-top,0px);color:var(--on-night);transition-property:background-color,box-shadow;transition-duration:200ms;transition-timing-function:ease-out}
+.hdr[data-scrolled="true"]{background:rgba(6,6,6,.78);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 rgba(237,235,218,.1)}
+.hdr-progress{position:absolute;left:0;right:0;bottom:0;height:2px;overflow:hidden;pointer-events:none}
+.hdr-progress i{display:block;height:100%;background:var(--signal);transform-origin:left;transform:scaleX(var(--sp,0))}
+.nav{height:var(--hdr);display:flex;align-items:center;gap:24px}
+.brand{display:flex;flex:none;text-decoration:none}
+.brand svg{height:36px;width:auto}
+.crumb{display:flex;align-items:center;gap:10px;font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--on-night-3)}
+.crumb a{color:var(--on-night-2);text-decoration:none;transition:color 120ms ease}
+@media (hover:hover) and (pointer:fine){.crumb a:hover{color:var(--on-night)}}
+.nav .btn{margin-left:auto;padding-block:12px;padding-inline:20px 18px}
+
+/* Entrance + reveals */
+@keyframes in-fade{from{opacity:0}}
+@keyframes in-up{from{opacity:0;transform:translateY(12px);filter:blur(4px)}}
+@keyframes rise{from{transform:translateY(105%)}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}}
+@keyframes unveil{from{clip-path:inset(100% 0 0 0 round 20px)}}
+.enter{animation:in-fade 300ms var(--ease-out) both;animation-delay:var(--d,0ms)}
+@media (prefers-reduced-motion:no-preference){.enter{animation-name:in-up}}
+.wm{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.wm-i{display:inline-block}
+@media (prefers-reduced-motion:no-preference){
+  .rv-wait[data-reveal="words"] .wm-i{transform:translateY(108%)}
+  .rv-in[data-reveal="words"] .wm-i{transition:transform 650ms var(--ease-out);transition-delay:calc(var(--wi) * 80ms)}
+  .rv-wait[data-reveal="up"]{opacity:0;transform:translateY(12px);filter:blur(4px)}
+  .rv-in[data-reveal="up"]{transition-property:opacity,transform,filter;transition-duration:300ms;transition-timing-function:var(--ease-out);transition-delay:calc(var(--ri,0) * 100ms)}
+  .rv-wait[data-reveal="clip"] > *{clip-path:inset(100% 0 0 0)}
+  .rv-in[data-reveal="clip"] > *{transition:clip-path 1100ms var(--ease-in-out);transition-delay:calc(var(--ri,0) * 120ms + var(--ci,0) * 70ms)}
+}
+@media (prefers-reduced-motion:reduce){.rv-wait[data-reveal]{opacity:0}.rv-in[data-reveal]{transition:opacity 300ms ease-out}}
+
+.sec{padding-block:clamp(88px,11vw,160px)}
+.head{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px 24px;margin-bottom:clamp(40px,6vw,80px);align-items:end}
+.head .label{grid-column:1 / -1}
+.head h2{grid-column:1 / span 7;font-size:var(--t-display);font-weight:800;font-stretch:90%;line-height:.94;letter-spacing:-.03em}
+.head p{grid-column:9 / span 4;max-width:42ch;color:var(--f-off-2)}
+.on-off .head p{color:var(--f-blk-2)}
+.light .head p{color:var(--on-paper-2)}
+.night .head p{color:var(--on-night-2)}
+
+/* ===== Hero ===== */
+.hero{position:relative;padding-top:calc(var(--hdr) + env(safe-area-inset-top,0px) + clamp(28px,4vw,56px));padding-bottom:clamp(64px,8vw,120px);overflow:hidden;background:radial-gradient(70% 60% at 85% 70%,#16130F 0%,var(--f-black) 70%)}
+.hero-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:clamp(20px,3vw,36px)}
+.masthead{color:var(--f-off);width:100%;height:auto;overflow:visible}
+.masthead .mh-l{animation:rise 900ms var(--ease-out) both;animation-delay:calc(200ms + var(--i) * 70ms)}
+.masthead .mh-s{animation:wipe 1400ms var(--ease-in-out) both;animation-delay:700ms}
+@media (prefers-reduced-motion:reduce){.masthead .mh-l,.masthead .mh-s{animation-name:in-fade;animation-duration:400ms}}
+.hero-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;margin-top:clamp(40px,6vw,88px);align-items:start}
+.hero-copy{grid-column:1 / span 5;display:grid;gap:24px;align-content:start;padding-top:clamp(0px,2vw,24px)}
+.hero h1{font-size:clamp(2.1rem,3.6vw,3.6rem);font-weight:800;font-stretch:92%;line-height:1;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--f-orange)}
+.hero-lede{color:var(--f-off-2);max-width:44ch;font-size:var(--t-lede)}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin:12px 0 0;padding-top:20px;border-top:1px solid var(--f-off-line)}
+.meta div{display:grid;gap:5px;min-width:0}
+.meta dt{font:500 var(--t-label)/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--f-off-3)}
+.meta dd{margin:0;font-weight:500;line-height:1.4}
+.collage{grid-column:7 / span 6;position:relative;aspect-ratio:1 / .98;max-width:100%}
+.collage figure{position:absolute;overflow:hidden;border-radius:20px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);transform:translateY(var(--py,0px));animation:unveil 1200ms var(--ease-in-out) both;animation-delay:var(--d,0ms)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.c-tee{right:0;top:0;width:66%;aspect-ratio:1 / 1}
+.c-cap{left:0;top:30%;width:38%;aspect-ratio:2 / 3}
+.c-bottle{right:6%;bottom:0;width:27%;aspect-ratio:2 / 3}
+.c-bottle img{object-position:50% 60%}
+@media (prefers-reduced-motion:reduce){.collage figure{animation-name:in-fade;animation-duration:400ms}}
+
+/* ===== Brief ===== */
+.brief{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.brief .label{grid-column:1 / -1}
+.brief-q{grid-column:1 / span 8;font:600 clamp(1.75rem,3.5vw,3.25rem)/1.12 var(--f-display);font-stretch:96%;letter-spacing:-.02em}
+.brief-q span{color:var(--f-blk-3)}
+.brief-cols{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(40px,5vw,72px);padding-top:24px;border-top:1px solid var(--f-blk-line)}
+.brief-cols h3{font:500 var(--t-label)/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--f-blk-3);margin-bottom:10px}
+.brief-cols p{color:var(--f-blk-2)}
+
+/* ===== The mark ===== */
+.mark-sec{background:var(--f-navy)}
+.mark-sec .label{color:var(--f-off-2)}
+.construct{position:relative;border-radius:32px;background:#0C0A2A;box-shadow:inset 0 0 0 1px rgba(237,235,218,.08);padding:clamp(24px,5vw,72px) clamp(16px,4vw,56px);overflow:hidden}
+.construct-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:clamp(16px,3vw,32px);flex-wrap:wrap}
+.construct-top span{font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--f-off-3)}
+.cx{width:100%;height:auto;overflow:visible;color:var(--f-off)}
+.cx .g{fill:none;stroke:rgba(237,235,218,.32);stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1100ms var(--ease-in-out);transition-delay:calc(var(--k,0) * 90ms)}
+.cx .bar{fill:rgba(205,92,64,.22);transform-box:fill-box;transform-origin:50% 0;scale:1 0;transition:scale 900ms var(--ease-out);transition-delay:calc(300ms + var(--k,0) * 90ms)}
+.cx .note{fill:rgba(237,235,218,.62);font:500 10.5px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;opacity:0;transition:opacity 400ms ease-out;transition-delay:calc(700ms + var(--k,0) * 90ms)}
+.cx .lead{fill:none;stroke:rgba(237,235,218,.45);stroke-width:1;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 700ms var(--ease-out);transition-delay:calc(600ms + var(--k,0) * 90ms)}
+.construct[data-on="true"] .g,.construct[data-on="true"] .lead{stroke-dashoffset:0}
+.construct[data-on="true"] .bar{scale:1 1}
+.construct[data-on="true"] .note{opacity:1}
+.construct[data-on="false"] .g,.construct[data-on="false"] .lead,.construct[data-on="false"] .bar,.construct[data-on="false"] .note{transition-delay:0ms;transition-duration:250ms}
+@media (prefers-reduced-motion:reduce){.cx .g,.cx .lead,.cx .bar,.cx .note{transition:opacity 300ms ease-out!important}.cx .g,.cx .lead{stroke-dashoffset:0}.cx .bar{scale:1 1}.construct[data-on="false"] .g,.construct[data-on="false"] .lead,.construct[data-on="false"] .bar{opacity:0}}
+.idea{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px;margin-top:16px}
+.idea-tile{position:relative;border-radius:32px;background:var(--f-orange);display:grid;place-items:center;aspect-ratio:16 / 10;max-width:100%;overflow:hidden}
+.idea-tile svg{width:62%;height:auto;color:var(--f-off)}
+.idea-tile .sym{clip-path:inset(0 100% 0 0);transition:clip-path 1500ms var(--ease-in-out)}
+.idea-tile[data-on="true"] .sym{clip-path:inset(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){.idea-tile .sym{clip-path:none}}
+.idea-tile small{position:absolute;left:24px;bottom:22px;font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:rgba(237,235,218,.75)}
+.idea-copy{border-radius:32px;background:#0C0A2A;box-shadow:inset 0 0 0 1px rgba(237,235,218,.08);padding:clamp(24px,3vw,40px);display:grid;gap:18px;align-content:end}
+.idea-copy h3{font-size:clamp(1.75rem,2.8vw,2.6rem);font-weight:800;font-stretch:90%;letter-spacing:-.03em;line-height:1}
+.idea-copy p{color:var(--f-off-2)}
+.idea-copy b{color:var(--f-off);font-weight:600}
+
+/* Lockups */
+.lockups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.lock{border-radius:28px;aspect-ratio:4 / 3.2;max-width:100%;display:grid;place-items:center;position:relative;overflow:hidden}
+.lock svg{height:auto}
+.lock small{position:absolute;left:20px;bottom:18px;font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase}
+.lock-1{background:#111;box-shadow:inset 0 0 0 1px rgba(237,235,218,.08);color:var(--f-off)}.lock-1 svg{width:70%}.lock-1 small{color:var(--f-off-3)}
+.lock-2{background:var(--f-off);color:var(--f-black)}.lock-2 svg{width:42%}.lock-2 small{color:var(--f-blk-3)}
+.lock-3{background:var(--f-navy);color:var(--f-off)}.lock-3 svg{width:46%}.lock-3 small{color:var(--f-off-3)}
+@media (hover:hover) and (pointer:fine){.lock svg{transition:scale 500ms var(--ease-out)}.lock:hover svg{scale:1.04}}
+
+/* Color + type */
+.palette{display:flex;height:clamp(260px,32vw,420px);border-radius:28px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--f-blk-line)}
+.chip{position:relative;flex:var(--use) 1 0;min-width:0;padding:clamp(14px,1.8vw,24px);display:flex;flex-direction:column;justify-content:space-between;transition:flex-grow 500ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.palette:hover .chip{flex-grow:calc(var(--use) * .7)}.palette .chip:hover{flex-grow:calc(var(--use) * 1.9)}}
+.chip b{font:600 .9375rem/1.2 var(--f-body)}
+.chip span{font:500 .6875rem/1.5 var(--f-mono);letter-spacing:.04em;opacity:.75;display:block}
+.chip .use{font:800 clamp(2rem,4vw,3.75rem)/1 var(--f-display);font-stretch:85%;letter-spacing:-.03em;opacity:1}
+.types{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:16px}
+.tcard{border-radius:28px;background:#fff;box-shadow:0 0 0 1px var(--f-blk-line);padding:clamp(20px,2.6vw,32px);display:grid;gap:14px;align-content:space-between;min-width:0;color:var(--f-black)}
+.tcard small{font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--f-blk-3)}
+.t-syne{grid-column:span 6;background:var(--f-black);color:var(--f-off);box-shadow:none}
+.t-syne small{color:var(--f-off-3)}
+.t-syne .spec{font:800 clamp(4rem,9vw,8rem)/.9 "Syne",var(--f-display);letter-spacing:-.04em}
+.t-syne p{font:700 clamp(1.4rem,2.2vw,2rem)/1.05 "Syne",var(--f-display);letter-spacing:-.03em}
+.t-dm{grid-column:span 3}
+.t-dm .spec{font:500 clamp(3rem,5vw,4.5rem)/1 "DM Sans",var(--f-body);letter-spacing:-.04em}
+.t-dm p{font:400 1rem/1.45 "DM Sans",var(--f-body);color:var(--f-blk-2)}
+.t-mono .spec{font:400 clamp(2.6rem,4.4vw,4rem)/1 "DM Mono",var(--f-mono);letter-spacing:-.04em}
+.t-mono p{font:400 .875rem/1.5 "DM Mono",var(--f-mono);color:var(--f-blk-2);text-transform:uppercase;letter-spacing:.02em}
+
+/* Applications */
+.apps{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.apps figure{position:relative;border-radius:24px;overflow:hidden;background:#141414;min-width:0}
+.apps img{width:100%;height:100%;object-fit:cover;transition:scale 900ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.apps figure:hover img{scale:1.035}}
+.apps figcaption{position:absolute;left:16px;bottom:14px;font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#fff;padding:8px 10px;border-radius:999px;background:rgba(6,6,6,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.a-1{grid-column:span 7;aspect-ratio:1 / 1}
+.a-2{grid-column:span 5}
+.a-2 img{object-position:50% 20%}
+.a-3{grid-column:span 5}
+.a-3 img{object-position:50% 55%}
+.a-4{grid-column:span 7;aspect-ratio:1 / 1}
+.a-5{grid-column:1 / -1;background:#050505!important;aspect-ratio:1528 / 500}
+.a-5 img{object-fit:contain}
+
+/* ===== Funnel ===== */
+.browser{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px oklch(1 0 0 / .06),0 50px 100px -40px rgba(0,0,0,.75)}
+.browser-bar{display:flex;align-items:center;gap:6px;padding:11px 14px;background:#ECEAE3}
+.browser-bar i{width:10px;height:10px;border-radius:50%;background:#D3D0C6}
+.browser-bar span{margin-inline:auto;font:500 .6875rem/1 var(--f-mono);color:#6F6C66;background:#F8F7F1;padding:6px 40px;border-radius:999px}
+.browser img{width:100%;height:auto}
+.phone{position:relative;aspect-ratio:390 / 844;width:100%;max-width:100%;border-radius:clamp(30px,4.4vw,48px);padding:clamp(7px,.9vw,10px);background:#0B0B10;box-shadow:inset 0 0 0 1.5px #2A2A33,0 50px 90px -40px rgba(0,0,0,.75)}
+.phone-screen{position:relative;height:100%;border-radius:clamp(24px,3.6vw,39px);overflow:hidden;background:var(--f-cream)}
+.phone-screen > img{position:absolute;left:0;top:0;width:100%;height:auto;transform:translateY(var(--sy,0px));will-change:transform}
+.phone-notch{position:absolute;z-index:2;left:50%;top:clamp(12px,1.4vw,16px);translate:-50% 0;width:31%;height:clamp(18px,2.2vw,26px);border-radius:999px;background:#0B0B10}
+.show{position:relative;max-width:1180px;margin-inline:auto;padding-bottom:6%}
+.show .phone{position:absolute;right:-3%;bottom:0;width:clamp(120px,20vw,270px);transform:translateY(var(--pp,0px))}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:clamp(56px,7vw,112px);align-items:start}
+.duo figure:nth-child(2){margin-top:clamp(40px,8vw,140px)}
+.duo figcaption{margin-top:16px;color:var(--on-night-2);font-size:var(--t-ui);max-width:44ch}
+.duo figcaption b{color:var(--on-night);font-weight:600}
+
+/* Collection pages */
+.tabs{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:rgba(248,244,236,.06);box-shadow:inset 0 0 0 1px var(--night-line);margin-bottom:20px;max-width:100%;overflow-x:auto}
+.tab{-webkit-tap-highlight-color:transparent;border:0;cursor:pointer;white-space:nowrap;height:40px;padding-inline:16px;border-radius:999px;background:transparent;color:var(--on-night-2);font:500 var(--t-ui)/1 var(--f-body);transition-property:background-color,color,scale;transition-duration:150ms;transition-timing-function:ease-out}
+.tab:active{scale:.96}
+.tab[aria-selected="true"]{background:var(--f-cream);color:var(--f-midnight)}
+@media (hover:hover) and (pointer:fine){.tab[aria-selected="false"]:hover{color:var(--on-night)}}
+.cp-stack{display:grid;background:var(--f-cream)}
+.cp-stack img{grid-area:1 / 1;width:100%;height:auto;opacity:0;transition:opacity 300ms var(--ease-out)}
+.cp-stack img[data-on="true"]{opacity:1}
+@media (prefers-reduced-motion:no-preference){.cp-stack img{transform:scale(1.015);transition-property:opacity,transform;transition-duration:300ms,700ms}.cp-stack img[data-on="true"]{transform:none}}
+.ui-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:clamp(56px,7vw,112px);align-items:start}
+.ui-wide{grid-column:1 / -1}
+.ui-grid figure:nth-child(3){margin-top:clamp(0px,6vw,96px)}
+.ui-grid figcaption,.compare-side p{margin-top:16px;color:var(--on-night-2);font-size:var(--t-ui);max-width:48ch}
+.ui-grid b,.compare-side b{color:var(--on-night);font-weight:600}
+.compare{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,3fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:clamp(56px,7vw,112px)}
+.compare-side{display:grid;justify-items:start}
+.compare-side .phone{width:min(100%,280px)}
+
+/* Assessment demo */
+.demo-sec{background:var(--ink);color:var(--on-night)}
+.demo-sec .label{color:var(--on-night-2)}
+.demo-sec .label::before{background:var(--signal)}
+.demo{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:center}
+.demo-copy{display:grid;gap:28px}
+.demo-copy h2{font-size:var(--t-display);font-weight:800;font-stretch:90%;line-height:.94;letter-spacing:-.03em}
+.demo-copy > p{color:var(--on-night-2);max-width:48ch;font-size:var(--t-lede)}
+.rules{list-style:none;margin:0;padding:0;border-top:1px solid var(--night-line)}
+.rules li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:16px;padding-block:18px;border-bottom:1px solid var(--night-line)}
+.rules span{font:500 var(--t-label)/1.6 var(--f-mono);color:var(--signal)}
+.rules b{display:block;font-weight:600;margin-bottom:2px}
+.rules p{color:var(--on-night-2);font-size:var(--t-ui)}
+.demo-device{justify-self:center;width:min(100%,360px);display:grid;gap:14px;justify-items:center}
+.app{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;background:var(--f-cream);color:var(--f-midnight);font-family:var(--f-body)}
+.app::-webkit-scrollbar{display:none}
+.app-bar{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;padding:44px 18px 12px;background:#0B0A0F;color:#fff}
+.app-bar svg{height:11px;width:auto}
+.app-bar span{font-size:.625rem;opacity:.8}
+.app-body{padding:18px 16px 140px;display:grid;gap:12px}
+.app h4{margin:0;font:600 1.375rem/1.1 var(--f-body);letter-spacing:-.02em;color:var(--f-midnight)}
+.app h4 em{font-style:normal;color:var(--f-terra);display:block}
+.app .legend{font-size:.6875rem;line-height:1.4;color:#5b5a63;margin-bottom:4px}
+.app .legend b{color:var(--f-midnight)}
+.q{background:#fff;border-radius:12px;padding:12px;display:grid;gap:10px;box-shadow:inset 0 0 0 1px rgba(14,12,34,.06);opacity:.35;transition-property:opacity,box-shadow;transition-duration:300ms;transition-timing-function:var(--ease-out)}
+.q[data-state="active"]{opacity:1;box-shadow:inset 0 0 0 1.5px var(--f-mint)}
+.q[data-state="done"]{opacity:1}
+.q p{margin:0;font-size:.8125rem;font-weight:500}
+.scores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.scores button{-webkit-tap-highlight-color:transparent;height:34px;border-radius:8px;border:0;background:#F1F0EA;box-shadow:inset 0 0 0 1px rgba(14,12,34,.08);font:500 .8125rem/1 var(--f-body);color:var(--f-midnight);cursor:pointer;transition-property:background-color,color,scale;transition-duration:150ms;transition-timing-function:ease-out}
+.scores button:not(:disabled):active{scale:.96}
+.scores button:disabled{cursor:default}
+.scores button[aria-pressed="true"]{background:var(--f-midnight);color:#fff;box-shadow:0 6px 12px -6px rgba(14,12,34,.6)}
+.app-cta{margin-top:6px;height:46px;border:0;border-radius:999px;background:#DDDBD4;color:#8B8A85;font:600 .875rem/1 var(--f-body);transition-property:background-color,color,scale;transition-duration:200ms;transition-timing-function:ease-out}
+.app-cta[data-ready="true"]{background:var(--f-terra);color:#fff;cursor:pointer;box-shadow:0 12px 24px -12px rgba(205,92,64,.8)}
+.app-cta[data-ready="true"]:active{scale:.96}
+.demo-hint{font:500 var(--t-label)/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--on-night-3);text-align:center}
+.demo-hint b{color:var(--on-night-2);font-weight:500}
+.reset{-webkit-tap-highlight-color:transparent;border:0;background:transparent;color:var(--on-night-2);font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;padding:10px 12px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--night-line);transition:scale 150ms ease-out}
+.reset:active{scale:.96}
+
+/* Gauges */
+.gauges{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:16px}
+.gauge{background:#fff;border-radius:24px;padding:clamp(20px,2.4vw,32px);display:grid;gap:18px;box-shadow:0 0 0 1px rgba(14,12,34,.06),0 30px 60px -40px rgba(14,12,34,.35);color:var(--f-midnight);font-family:var(--f-body);min-width:0}
+.g-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.g-top h3{font:600 clamp(1.125rem,1.6vw,1.5rem)/1.15 var(--f-body);letter-spacing:-.01em}
+.g-top small{display:block;margin-top:4px;color:#8E8E8E;font-size:.8125rem}
+.g-score{display:grid;justify-items:center;gap:6px;padding:10px 12px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(14,12,34,.1);min-width:76px}
+.g-score b{font:500 1.5rem/1 var(--f-body);font-variant-numeric:tabular-nums}
+.g-score b small{display:inline;font-size:.8125rem;color:#8E8E8E;margin:0}
+.badge{font:700 .5625rem/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--f-terra);padding:4px 7px;border-radius:999px}
+.badge.mod{background:var(--f-amber)}
+.g-bar{position:relative;height:5px;border-radius:3px;background:linear-gradient(90deg,#3DBE8B 0%,#C9A38A 45%,#CD5C40 70%,#7A2E2E 100%)}
+.g-bar i{position:absolute;top:50%;left:0;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 0 0 2.5px var(--f-midnight),0 4px 8px -2px rgba(14,12,34,.4);translate:-50% -50%;transition:left 1400ms var(--ease-out)}
+.g-scale{display:flex;justify-content:space-between;font:500 .625rem/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:#8E8E8E;margin-top:-6px}
+.g-note{font-size:.8125rem;color:#5b5a63;line-height:1.45;padding:10px 12px;border-radius:10px;background:#FBF0EC;box-shadow:inset 0 0 0 1px rgba(205,92,64,.25)}
+
+/* Delivered */
+.shipped{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.shipped h2{grid-column:1 / span 5;font-size:var(--t-display);font-weight:800;font-stretch:90%;letter-spacing:-.03em;line-height:.94}
+.shipped ul{grid-column:7 / span 6;list-style:none;margin:0;padding:0;border-top:1px solid var(--night-line)}
+.shipped li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:16px;padding-block:22px;border-bottom:1px solid var(--night-line)}
+.shipped li span{font:500 var(--t-label)/1.7 var(--f-mono);color:var(--signal)}
+.shipped li b{display:block;font:700 1.25rem/1.2 var(--f-display);font-stretch:95%;letter-spacing:-.01em;margin-bottom:4px}
+.shipped li p{color:var(--on-night-2);font-size:var(--t-ui)}
+
+/* Next */
+.next{background:var(--signal);color:var(--night);padding-block:clamp(64px,9vw,128px)}
+.next .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:end}
+.next .label{grid-column:1 / -1;color:rgba(7,29,35,.7)}
+.next .label::before{background:var(--night)}
+.next h2{grid-column:1 / span 8;font-size:clamp(3rem,7.4vw,7.5rem);font-weight:800;font-stretch:88%;letter-spacing:-.035em;line-height:.9}
+.next-side{grid-column:9 / span 4;display:grid;gap:20px;justify-items:start}
+.next-side p{color:rgba(7,29,35,.78);font-size:var(--t-lede)}
+.next-link{display:inline-flex;gap:10px;align-items:center;font:500 var(--t-label)/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--night);text-decoration:none;border-bottom:1px solid rgba(7,29,35,.4);padding-bottom:4px}
+
+/* Footer */
+.foot{position:relative;overflow:hidden;isolation:isolate;background:var(--night);color:var(--on-night);padding-block:clamp(56px,7vw,96px) calc(env(safe-area-inset-bottom,0px) + 28px)}
+.foot > .wrap{position:relative;z-index:1}
+.wm-waves{position:absolute;z-index:0;left:0;right:0;width:100%;top:0;height:200px;pointer-events:none}
+.wm-stage{position:relative}
+.wordmark{position:relative;width:100%;height:auto;color:var(--on-night);overflow:visible}
+.wordmark .ltr{fill:currentColor}
+.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;padding-top:20px;border-top:1px solid var(--night-line);font:500 var(--t-label)/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--on-night-3)}
+.foot-bottom a{color:var(--on-night-2);text-decoration:none}
+
+/* Responsive */
+@media (max-width:1080px){
+  .hero-copy,.collage{grid-column:1 / -1}
+  .collage{margin-top:16px}
+  .head h2,.head p{grid-column:1 / -1}
+  .brief-q{grid-column:1 / -1}
+  .brief-cols{grid-template-columns:minmax(0,1fr)}
+  .idea{grid-template-columns:minmax(0,1fr)}
+  .t-syne{grid-column:1 / -1}.t-dm{grid-column:span 6}
+  .demo{grid-template-columns:minmax(0,1fr)}
+  .compare{grid-template-columns:minmax(0,1fr)}
+  .compare-side{grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:20px;align-items:center}
+  .compare-side p{margin-top:0}
+  .gauges{grid-template-columns:minmax(0,1fr)}
+  .shipped h2,.shipped ul{grid-column:1 / -1}
+  .next h2,.next-side{grid-column:1 / -1}
+}
+@media (max-width:760px){
+  :root{--hdr:64px}
+  .crumb{display:none}
+  .brand svg{height:31px}
+  .nav .btn{padding-block:11px;padding-inline:16px 14px}
+  .meta{grid-template-columns:minmax(0,1fr)}
+  .lockups{grid-template-columns:minmax(0,1fr)}
+  .palette{flex-direction:column;height:auto}
+  .chip{min-height:calc(var(--use) * 9px + 64px);flex-direction:row;align-items:flex-end}
+  .types .tcard{grid-column:1 / -1}
+  .apps figure{grid-column:1 / -1!important}
+  .a-2,.a-3{aspect-ratio:4 / 5}
+  .a-5 figcaption{display:none}
+  .ui-grid{grid-template-columns:minmax(0,1fr)}
+  .ui-grid figure:nth-child(3){margin-top:0}
+  .cx .note,.cx .lead{display:none}
+}
+</style>
+<link rel="stylesheet" href="navigation.css">
+<script defer src="navigation.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="mark" viewBox="0 0 429 472">
+      <path fill="currentColor" d="M180.783 135.8C161.958 135.8 146.737 151.024 146.686 169.851V235.163C146.585 249.372 134.356 261.906 120.099 261.957L14.1561 262.262C5.78423 262.262 0 269.468 0 277.486V457.892C0.0507388 465.2 6.95122 471.848 14.0039 471.848L79.3556 472C87.8289 472 94.8309 466.672 94.8309 457.892V365.735C94.8309 350.41 105.74 336.962 121.773 336.911L239.893 336.353C262.726 336.251 280.687 316.815 281.905 294.283L282.412 236.584C282.514 223.085 294.082 210.094 308.289 210.043L414.181 209.738C423.466 209.738 430.113 202.075 428.845 192.738C418.494 116.668 370.799 51.2547 300.526 20.1974C296.061 18.2183 290.937 20.0959 287.588 22.6333C284.391 25.0691 282.209 29.2812 282.209 33.8484L282.362 105.96C282.362 122.91 269.931 135.8 252.933 135.8H180.833H180.783Z"/>
+      <path fill="currentColor" d="M95.1861 148.08L94.7802 196.087C94.7294 203.192 88.3363 209.738 80.9285 209.738H14.968C5.63201 209.738 0 202.38 0 193.601L0.152217 13.245C0.152217 6.14041 7.25566 0 14.2069 0H216.756C225.686 0 230.405 5.73444 230.354 13.245V67.7476C230.253 75.8164 224.722 83.2762 216.046 83.327L162.314 83.5807C126.441 83.7837 97.0634 111.898 95.1353 148.08H95.1861Z"/>
+      <path fill="currentColor" d="M146.99 458.298L146.838 403.339C146.838 395.778 153.181 388.876 160.791 388.825L242.684 388.318C291.596 386.339 330.817 346.248 333.963 297.835L334.268 278.907C334.42 269.163 340.965 262.008 350.504 262.008H413.369C423.314 262.059 429.91 269.214 428.642 278.907C418.545 355.129 369.633 421.608 299.511 453.224C274.7 464.388 248.113 471.645 220.663 471.746L160.69 472C153.028 472 146.889 467.433 146.889 458.247L146.99 458.298Z"/>
+    </symbol>
+    <symbol id="word" viewBox="251 0 594 142">
+      <path fill="currentColor" d="M251.85 138.806V5.99481H297.144C318.159 5.99481 334.301 11.7692 345.569 23.296C356.86 34.8228 362.483 51.2644 362.483 72.5768C362.483 93.8892 356.926 110.11 345.834 121.593C334.742 133.076 318.865 138.806 298.203 138.806H251.828H251.85ZM283.009 112.226H297.144C308.611 112.226 317.013 108.986 322.393 102.507C327.774 96.027 330.442 85.9769 330.442 72.4005C330.442 58.824 327.752 48.7739 322.393 42.2942C317.013 35.8145 308.611 32.5747 297.144 32.5747H283.009V112.27V112.226Z"/>
+      <path fill="currentColor" d="M413.466 141.032C403.433 141.032 394.656 138.85 387.137 134.486C379.617 130.122 373.773 124.017 369.584 116.149C365.394 108.303 363.321 99.0685 363.321 88.4674C363.321 77.8663 365.416 68.6758 369.584 60.8737C373.751 53.0716 379.573 46.9666 387.048 42.5367C394.502 38.1067 403.256 35.9027 413.268 35.9027C423.279 35.9027 431.989 38.1067 439.31 42.5367C446.654 46.9666 452.299 53.292 456.224 61.5129C460.171 69.7337 462.134 79.5413 462.134 90.8697V96.8646H395.163C395.516 103.851 397.391 109.053 400.809 112.491C404.204 115.929 408.593 117.626 413.973 117.626C418.031 117.626 421.427 116.788 424.183 115.091C426.918 113.416 428.902 110.639 430.093 106.76L460.877 108.634C458.253 119.103 452.696 127.125 444.228 132.679C435.76 138.233 425.484 141.01 413.444 141.01L413.466 141.032ZM395.207 78.5716H431.019C430.777 71.9597 429.057 67.0007 425.837 63.6948C422.617 60.3888 418.428 58.7358 413.312 58.7358C408.196 58.7358 404.337 60.477 401.051 63.9813C397.765 67.4636 395.825 72.3344 395.229 78.5716H395.207Z"/>
+      <path fill="currentColor" d="M515.035 141.032C504.759 141.032 495.873 138.85 488.353 134.486C480.833 130.122 474.946 124.017 470.712 116.149C466.478 108.303 464.361 99.0685 464.361 88.4674C464.361 77.8663 466.478 68.6758 470.712 60.8737C474.946 53.0716 480.833 46.9666 488.353 42.5367C495.873 38.1067 504.759 35.9027 515.035 35.9027C523.856 35.9027 531.795 37.5557 538.851 40.8616C545.885 44.1676 551.619 48.84 556.029 54.9009C560.439 60.9398 563.064 68.2129 563.902 76.6982L532.39 78.1969C531.552 72.0919 529.589 67.5077 526.48 64.4441C523.371 61.3806 519.556 59.8599 515.013 59.8599C508.927 59.8599 504.23 62.3504 500.966 67.3534C497.681 72.3344 496.049 79.3871 496.049 88.4895C496.049 97.5919 497.681 104.821 500.966 109.824C504.252 114.805 508.927 117.295 515.013 117.295C519.666 117.295 523.569 115.731 526.745 112.623C529.898 109.515 531.794 104.645 532.39 98.0327L563.902 99.1567C563.174 107.752 560.682 115.224 556.382 121.505C552.082 127.808 546.415 132.635 539.38 136.007C532.346 139.379 524.231 141.054 515.035 141.054V141.032Z"/>
+      <path fill="currentColor" d="M569.348 138.806V38.1507H600.132V138.784H569.348V138.806ZM584.74 29.5552C580.198 29.5552 576.537 28.2108 573.736 25.544C570.936 22.8552 569.525 19.2847 569.525 14.7886C569.525 10.2925 570.936 6.56783 573.736 3.9451C576.537 1.32238 580.22 0.0220337 584.74 0.0220337C589.261 0.0220337 592.943 1.32238 595.744 3.9451C598.544 6.56783 599.956 10.1823 599.956 14.7886C599.956 19.3949 598.544 22.8552 595.744 25.544C592.943 28.2329 589.261 29.5552 584.74 29.5552Z"/>
+      <path fill="currentColor" d="M666.331 141.032C659.539 141.032 653.717 139.555 648.866 136.646C644.037 133.715 640.244 129.571 637.487 124.216L636.958 138.806H607.233V5.99481H638.017V52.5647C640.641 47.694 644.368 43.7048 649.197 40.5972C654.026 37.4896 659.737 35.9247 666.287 35.9247C674.402 35.9247 681.414 38.1067 687.324 42.4705C693.234 46.8344 697.82 52.9394 701.106 60.8076C704.392 68.6537 706.024 77.8884 706.024 88.4895C706.024 99.0906 704.37 108.325 701.106 116.171C697.82 124.017 693.234 130.145 687.324 134.508C681.414 138.872 674.402 141.054 666.287 141.054L666.331 141.032ZM656.672 117.273C661.921 117.273 666.199 114.739 669.462 109.692C672.748 104.645 674.38 97.5698 674.38 88.4674C674.38 79.365 672.792 72.136 669.639 67.133C666.463 62.152 662.207 59.6615 656.827 59.6615C652.879 59.6615 649.484 60.7855 646.617 63.0336C643.75 65.2816 641.611 68.5435 640.178 72.8633C638.744 77.1611 638.039 82.3624 638.039 88.4895C638.039 94.6165 638.766 99.6195 640.178 103.917C641.611 108.215 643.728 111.521 646.529 113.835C649.329 116.149 652.703 117.295 656.65 117.295L656.672 117.273Z"/>
+      <path fill="currentColor" d="M760.623 141.032C750.59 141.032 739.608 138.85 732.088 134.486C724.569 130.122 718.725 124.017 714.535 116.149C710.346 108.303 708.273 99.0685 708.273 88.4674C708.273 77.8663 710.368 68.6758 714.535 60.8737C718.703 53.0716 724.525 46.9666 732 42.5367C739.454 38.1067 750.413 35.9027 760.425 35.9027C770.436 35.9027 779.146 38.1067 786.468 42.5367C793.811 46.9666 799.456 53.292 803.381 61.5129C807.328 69.7337 809.291 79.5413 809.291 90.8697V96.8646H742.32C742.673 103.851 744.548 109.053 747.966 112.491C751.362 115.929 755.75 117.626 761.13 117.626C765.188 117.626 768.584 116.788 771.34 115.091C774.075 113.416 776.059 110.639 777.25 106.76L808.034 108.634C805.41 119.103 799.853 127.125 791.385 132.679C782.917 138.233 772.641 141.01 760.601 141.01L760.623 141.032ZM742.364 78.5716H778.176C777.934 71.9597 776.214 67.0007 772.994 63.6948C769.775 60.3888 765.585 58.7358 760.469 58.7358C755.353 58.7358 751.494 60.477 748.208 63.9813C744.922 67.4636 742.982 72.3344 742.387 78.5716H742.364Z"/>
+      <path fill="currentColor" d="M813.194 138.806L810.989 5.99481H841.773L843.978 138.806H813.194Z"/>
+    </symbol>
+    <symbol id="sub" viewBox="251 166 594 47">
+      <path fill="currentColor" d="M251.85 211.03V167.7H268.345C276.394 167.7 282.59 169.574 286.934 173.342C291.279 177.111 293.44 182.467 293.44 189.431C293.44 196.396 291.301 201.685 287.045 205.41C282.789 209.157 276.703 211.03 268.786 211.03H251.873H251.85ZM259.657 204.969H268.323C274.012 204.969 278.268 203.669 281.091 201.09C283.913 198.512 285.325 194.611 285.325 189.409C285.325 184.208 283.913 180.175 281.091 177.596C278.268 175.017 274.012 173.717 268.323 173.717H259.657V204.969Z"/>
+      <path fill="currentColor" d="M310.485 211.03V167.7H343.894V173.739H318.292V186.368H343.011V192.23H318.292V204.991H344.467V211.03H310.485Z"/>
+      <path fill="currentColor" d="M376.42 211.03L357.918 167.7H366.232L381.337 203.713L396.442 167.7H404.756L386.166 211.03H376.398H376.42Z"/>
+      <path fill="currentColor" d="M417.921 211.03V167.7H451.329V173.739H425.727V186.368H450.447V192.23H425.727V204.991H451.902V211.03H417.921Z"/>
+      <path fill="currentColor" d="M469.19 211.03V167.7H476.997V208.584L472.873 204.991H502.003V211.03H469.168H469.19Z"/>
+      <path fill="currentColor" d="M535.984 212C531.023 212 526.745 211.096 523.194 209.289C519.622 207.482 516.888 204.881 514.947 201.509C513.029 198.137 512.058 194.104 512.058 189.431C512.058 184.759 513.029 180.726 514.947 177.309C516.866 173.915 519.622 171.293 523.194 169.463C526.767 167.634 531.023 166.708 535.984 166.708C540.946 166.708 545.29 167.634 548.885 169.463C552.479 171.293 555.213 173.915 557.132 177.309C559.028 180.704 559.976 184.737 559.976 189.431C559.976 194.126 559.028 198.137 557.132 201.509C555.235 204.881 552.501 207.482 548.929 209.289C545.356 211.096 541.056 212 535.984 212ZM535.984 205.961C539.314 205.961 542.159 205.322 544.518 204C546.878 202.699 548.708 200.826 549.965 198.357C551.244 195.889 551.884 192.914 551.884 189.409C551.884 185.905 551.266 182.93 550.009 180.439C548.752 177.949 546.944 176.053 544.54 174.731C542.159 173.408 539.292 172.747 535.962 172.747C532.633 172.747 529.854 173.408 527.495 174.731C525.135 176.053 523.305 177.949 522.026 180.439C520.747 182.93 520.107 185.905 520.107 189.409C520.107 192.914 520.725 195.889 521.982 198.357C523.239 200.826 525.047 202.699 527.428 204C529.81 205.3 532.655 205.961 535.918 205.961H535.984Z"/>
+      <path fill="currentColor" d="M577.353 211.03V167.7H596.516C602.404 167.7 606.968 168.89 610.254 171.271C613.54 173.651 615.171 176.957 615.171 181.188C615.171 183.987 614.422 186.434 612.922 188.484C611.423 190.533 609.306 192.098 606.527 193.178C603.749 194.258 600.419 194.787 596.516 194.787H585.159V211.03H577.353ZM585.159 188.814H596.295C599.824 188.814 602.492 188.175 604.322 186.897C606.152 185.618 607.078 183.723 607.078 181.188C607.078 178.654 606.152 176.847 604.322 175.612C602.492 174.378 599.824 173.761 596.295 173.761H585.159V188.836V188.814Z"/>
+      <path fill="currentColor" d="M630.63 211.03V167.7H641.324L656.584 203.272L671.844 167.7H682.539V211.03H674.733V179.293L660.928 210.964H652.262L638.458 179.293V211.03H630.652H630.63Z"/>
+      <path fill="currentColor" d="M700.908 211.03V167.7H734.316V173.739H708.714V186.368H733.434V192.23H708.714V204.991H734.889V211.03H700.908Z"/>
+      <path fill="currentColor" d="M751.516 211.03V167.7H761.417L785.122 203.03V167.7H792.929V211.03H782.653L759.3 176.494V211.03H751.494H751.516Z"/>
+      <path fill="currentColor" d="M820.427 211.03V173.739H804.66V167.7H844V173.739H828.233V211.03H820.427Z"/>
+    </symbol>
+    <symbol id="logo" viewBox="0 0 844 212">
+      <use href="#mark" x="0" y="6" width="186.5" height="205"/>
+      <use href="#word" x="251" y="0" width="594" height="142"/>
+      <use href="#sub" x="251" y="166" width="594" height="47"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 20 20"><path d="M4 10h11.5M10.5 4.5 16 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="arrow-ne" viewBox="0 0 20 20"><path d="M6 14 14.5 5.5M7 5.5h7.5V13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="f30-word" viewBox="0 0 769 100">
+      <path fill="currentColor" d="M98.011 0H0V99.4814H20.2166V64.8932H89.7243V47.4027H20.2166V17.4548H98.011V0Z"/>
+      <path fill="currentColor" d="M231.026 0H132.979V99.4814H231.026V83.3831H153.231V57.1474H223.882V42.1913H153.231V15.9556H231.026V0Z"/>
+      <path fill="currentColor" d="M369.755 0H271.744V99.4814H369.755V83.3831H291.961V57.1474H362.612V42.1913H291.961V15.9556H369.755V0Z"/>
+      <path fill="currentColor" d="M504.2 82.0267H430.692V0H410.475V99.4814H504.2V82.0267Z"/>
+      <path fill="currentColor" d="M552.241 70.2471C557.313 78.0286 564.313 80.7057 573.207 81.3125C590.745 82.5261 601.889 83.0258 615.248 70.961C634.357 53.649 652.18 29.6621 671.826 13.3853C702.115 -11.6725 765.193 1.42749 768.586 45.7605C772.873 101.766 694.042 115.58 661.61 76.0653C660.253 74.4234 655.252 68.034 656.288 66.2136L669.361 52.1498C678.362 71.8891 699.614 84.882 720.652 81.0983C766.229 72.8528 757.978 14.2776 705.222 18.4896C685.22 20.0959 667.075 42.0125 653.073 55.755C641.715 66.8918 625.428 87.4877 611.676 93.6272C597.924 99.7667 580.03 99.4098 565.242 96.9825C549.919 94.4482 535.989 85.7386 530.845 70.2828H552.169L552.241 70.2471Z"/>
+      <path fill="currentColor" d="M574.279 41.013V58.2536H605.782C618.998 58.2536 633.607 44.2612 633.821 30.5187C634.321 -1.46386 594.245 -0.143141 572.564 1.24896C552.812 2.49828 535.203 13.4209 530.274 33.6955H548.883C551.883 26.5923 555.491 20.7026 563.42 18.8465C570.528 17.1688 599.353 16.8476 605.818 19.1677C613.604 21.9876 616.426 33.1601 609.747 38.8356C608.211 40.2991 606.175 41.013 605.782 41.013H574.279Z"/>
+    </symbol>
+    <symbol id="f30-sym" viewBox="0 0 646 265">
+      <path fill="currentColor" d="M59.4139 188.136C73.132 209.182 92.0671 216.423 116.122 218.064C163.556 221.347 193.698 222.698 229.829 190.067C281.513 143.243 329.72 78.366 382.854 34.3422C464.777 -33.4314 635.385 2.0001 644.562 121.907C656.155 273.384 442.944 310.746 355.224 203.872C351.553 199.431 338.028 182.15 340.83 177.226L376.188 139.188C400.533 192.577 458.014 227.719 514.916 217.485C638.186 195.184 615.87 36.7558 473.181 48.1479C419.082 52.4923 370.005 111.77 332.135 148.939C301.414 179.061 257.362 234.766 220.168 251.372C182.974 267.977 134.574 267.012 94.5789 260.447C53.1346 253.592 15.4578 230.036 1.54639 188.232H59.2208L59.4139 188.136Z"/>
+      <path fill="currentColor" d="M119.02 109.067V155.697H204.227C239.972 155.697 279.484 117.852 280.064 80.6829C281.416 -5.82009 173.023 -2.24795 114.383 1.51725C60.959 4.89627 13.3318 34.4385 0 89.2752H50.3323C58.4473 70.0631 68.2045 54.1335 89.6512 49.1132C108.876 44.5756 186.838 43.7067 204.324 49.982C225.384 57.609 233.016 87.8271 214.95 103.178C210.796 107.136 205.29 109.067 204.227 109.067H119.02Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head hdr" data-scrolled="false">
+  <div class="hdr-progress" aria-hidden="true"><i data-scrollbar></i></div>
+  <div class="wrap site-bar">
+    <a class="site-brand" href="./" aria-label="Decibel Development home"><svg viewBox="0 0 844 212" width="144" height="36" aria-hidden="true"><use href="#logo"/></svg></a>
+    <button type="button" class="site-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-links"></button>
+    <nav class="site-links" id="site-links" aria-label="Main">
+      <details>
+        <summary>Services</summary>
+        <div class="site-pop">
+          <a href="pocatello-web-design.html">Web design<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="pocatello-marketing.html">Marketing<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="pocatello-local-seo.html">Local SEO<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="idaho-google-ads.html">Google Ads<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="pocatello-social-media.html">Social media<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="ai-consulting.html">AI consulting<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="./#services">All services<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </details>
+      <a href="./#work">Work</a>
+      <a href="./#process">Process</a>
+      <a href="./#studio">Studio</a>
+    </nav>
+    <a class="btn btn-paper site-cta" href="index.html#contact">Get in touch<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ Hero ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-top enter" style="--d:0ms"><p class="label">Case study · Men's telehealth</p><p class="label">Identity · Guidelines · Web</p></div>
+      <svg class="masthead" viewBox="0 -2 769 104" role="img" aria-label="Feel30">
+        <defs>
+          <clipPath id="cF"><rect x="-2" y="-4" width="102" height="108"/></clipPath>
+          <clipPath id="cE1"><rect x="131" y="-4" width="102" height="108"/></clipPath>
+          <clipPath id="cE2"><rect x="270" y="-4" width="102" height="108"/></clipPath>
+          <clipPath id="cL"><rect x="408" y="-4" width="98" height="108"/></clipPath>
+          <clipPath id="cS"><rect x="528" y="-6" width="245" height="112"/></clipPath>
+          <clipPath id="cRow"><rect x="-4" y="-2" width="780" height="104"/></clipPath>
+        </defs>
+        <g clip-path="url(#cRow)">
+          <g class="mh-l" style="--i:0"><use href="#f30-word" width="769" height="100" clip-path="url(#cF)"/></g>
+          <g class="mh-l" style="--i:1"><use href="#f30-word" width="769" height="100" clip-path="url(#cE1)"/></g>
+          <g class="mh-l" style="--i:2"><use href="#f30-word" width="769" height="100" clip-path="url(#cE2)"/></g>
+          <g class="mh-l" style="--i:3"><use href="#f30-word" width="769" height="100" clip-path="url(#cL)"/></g>
+        </g>
+        <g class="mh-s"><use href="#f30-word" width="769" height="100" clip-path="url(#cS)"/></g>
+      </svg>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="enter" style="--d:900ms">A men's health brand, from the <em>mark</em> to the checkout.</h1>
+          <p class="hero-lede enter" style="--d:1000ms">Feel30 helps men test and treat low testosterone from home. We built the identity from a blank page: the logo, the guidelines, the main site and the funnel that turns a curious click into a booked lab test.</p>
+          <dl class="meta enter" style="--d:1100ms">
+            <div><dt>Client</dt><dd>Feel30</dd></div>
+            <div><dt>Sector</dt><dd>Men's health · Telehealth</dd></div>
+            <div><dt>Brand</dt><dd>Logo, identity, guidelines v1.0</dd></div>
+            <div><dt>Web</dt><dd>TRT funnel, desktop to mobile</dd></div>
+          </dl>
+        </div>
+        <div class="collage" aria-label="Feel30 brand applications">
+          <figure class="c-tee" style="--d:500ms" data-par="py" data-speed="-.05"><img src="feel30/m-tee-gym.webp" width="729" height="729" alt="A grey-haired man in a gym wearing a black Feel30 t-shirt."></figure>
+          <figure class="c-cap" style="--d:700ms" data-par="py" data-speed=".06"><img src="feel30/m-cap-cream.webp" width="486" height="729" alt="A man in a black hoodie adjusting a black cap with the Feel30 symbol."></figure>
+          <figure class="c-bottle" style="--d:900ms" data-par="py" data-speed=".12"><img src="feel30/m-bottle.webp" width="484" height="725" alt="A matte black water bottle with the Feel30 symbol."></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Brief ============ -->
+  <section class="sec on-off" aria-labelledby="brief-title">
+    <div class="wrap brief">
+      <h2 class="vh" id="brief-title">A new health brand</h2>
+      <p class="brief-q" data-reveal="up">Most men's health brands look like a pharmacy or a gym ad. <span>Feel30 needed to feel like neither: calm, premium and built to still look right in twenty years.</span></p>
+      <div class="brief-cols">
+        <div data-reveal="up"><h3>Who it's for</h3><p>Men in their forties and fifties who feel slower than they should and are skeptical of anything that sounds like a supplement ad.</p></div>
+        <div data-reveal="up"><h3>What it had to do</h3><p>Look trustworthy enough for a medical decision, confident enough to wear on a t-shirt and simple enough to stitch on a cap.</p></div>
+        <div data-reveal="up"><h3>What we made</h3><p>A custom wordmark and symbol, a full set of brand guidelines, the main website and the TRT funnel.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ The mark ============ -->
+  <section class="sec mark-sec" id="logo" aria-labelledby="logo-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="logo-title" data-reveal="words">A mark built for the long run.</h2>
+        <p data-reveal="up">A customised FF Monument Extended wordmark with balanced spacing, optical corrections and one custom symbol where the number should be.</p>
+      </div>
+      <div class="construct" data-construct data-on="false">
+        <div class="construct-top"><span>Construction</span><button class="toggle" type="button" aria-pressed="false" data-cx-toggle><i aria-hidden="true"></i>Show grid</button></div>
+        <svg class="cx" viewBox="-70 -70 909 250" role="img" aria-label="The Feel30 wordmark with its construction grid: cap-height and baseline guides, equal letter gaps and labelled details.">
+          <line class="g" pathLength="1" x1="-60" y1="0" x2="829" y2="0" style="--k:0"/>
+          <line class="g" pathLength="1" x1="-60" y1="99.5" x2="829" y2="99.5" style="--k:1"/>
+          <line class="g" pathLength="1" x1="0" y1="-40" x2="0" y2="140" style="--k:2"/>
+          <line class="g" pathLength="1" x1="769" y1="-40" x2="769" y2="140" style="--k:3"/>
+          <rect class="bar" x="98" y="-24" width="35" height="148" style="--k:0"/>
+          <rect class="bar" x="231" y="-24" width="40.7" height="148" style="--k:1"/>
+          <rect class="bar" x="369.8" y="-24" width="40.7" height="148" style="--k:2"/>
+          <rect class="bar" x="504.2" y="-24" width="26" height="148" style="--k:3"/>
+          <use href="#f30-word" width="769" height="100" fill="currentColor"/>
+          <polyline class="lead" pathLength="1" points="115,-24 115,-46" style="--k:0"/><text class="note" x="115" y="-54" text-anchor="middle" style="--k:0">Balanced kerning</text>
+          <polyline class="lead" pathLength="1" points="700,-6 700,-46" style="--k:1"/><text class="note" x="700" y="-54" text-anchor="middle" style="--k:1">Custom symbol</text>
+          <polyline class="lead" pathLength="1" points="-56,49.7 -10,49.7" style="--k:2"/><text class="note" x="-60" y="74" style="--k:2">FF Monument Extd</text>
+          <polyline class="lead" pathLength="1" points="616,72 616,150" style="--k:3"/><text class="note" x="624" y="158" style="--k:3">Optical adjustments</text>
+        </svg>
+      </div>
+      <div class="idea">
+        <div class="idea-tile" data-idea data-on="false">
+          <svg viewBox="0 0 646 265" role="img" aria-label="The Feel30 symbol: a 3 and a 0 joined into an infinity loop."><g class="sym"><use href="#f30-sym" width="646" height="265"/></g></svg>
+          <small>Symbol · Burnt orange</small>
+        </div>
+        <div class="idea-copy" data-reveal="up">
+          <h3>Thirty, for good.</h3>
+          <p>The 3 and the 0 share one continuous stroke, so the number reads as an <b>infinity loop</b>. It carries the whole promise in one shape: feel thirty, and keep feeling it.</p>
+          <p>Because it's a single closed form with no thin details, it holds up embroidered on a cap, etched on a bottle or shrunk to a favicon. That's what makes it last.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Lockups ============ -->
+  <section class="sec" aria-labelledby="lock-title" style="padding-top:0;background:var(--f-navy)">
+    <div class="wrap">
+      <h2 class="vh" id="lock-title">Logo lockups</h2>
+      <div class="lockups">
+        <div class="lock lock-1" data-reveal="up"><svg viewBox="0 0 769 100" role="img" aria-label="Horizontal lockup"><use href="#f30-word"/></svg><small>Horizontal</small></div>
+        <div class="lock lock-2" data-reveal="up"><svg viewBox="0 0 646 265" role="img" aria-label="Symbol only"><use href="#f30-sym"/></svg><small>Symbol</small></div>
+        <div class="lock lock-3" data-reveal="up"><svg viewBox="0 0 504 358" role="img" aria-label="Vertical lockup"><use href="#f30-word" x="0" y="0" width="504" height="65.5"/><use href="#f30-sym" x="0" y="151" width="504" height="207"/></svg><small>Vertical</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Color + type ============ -->
+  <section class="sec on-off" id="system" aria-labelledby="system-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="system-title" data-reveal="words">Mostly black. Rarely loud.</h2>
+        <p data-reveal="up">The guidelines set how much of each color to use, so the burnt orange stays special. Hover the palette to compare.</p>
+      </div>
+      <div class="palette" data-reveal="clip">
+        <div class="chip" style="--use:40;background:#060606;color:#EDEBDA"><span class="use">40%</span><div><b>Almost Black</b><span>#060606</span></div></div>
+        <div class="chip" style="--use:30;background:#EDEBDA;color:#060606;box-shadow:inset 1px 0 0 rgba(6,6,6,.08)"><span class="use">30%</span><div><b>Offwhite</b><span>#EDEBDA</span></div></div>
+        <div class="chip" style="--use:10;background:#CD5C40;color:#EDEBDA"><span class="use">10%</span><div><b>Burnt Orange</b><span>#CD5C40</span></div></div>
+        <div class="chip" style="--use:10;background:#130F3D;color:#EDEBDA"><span class="use">10%</span><div><b>Navy Obsidian</b><span>#130F3D</span></div></div>
+        <div class="chip" style="--use:10;background:#FFFFFF;color:#060606"><span class="use">10%</span><div><b>White</b><span>#FFFFFF</span></div></div>
+      </div>
+      <div class="types">
+        <div class="tcard t-syne" data-reveal="up"><small>Headlines · Syne Bold</small><p class="spec" aria-hidden="true">Aa</p><p>Feel thirty. Keep feeling it.</p></div>
+        <div class="tcard t-dm" data-reveal="up"><small>Body · DM Sans</small><p class="spec" aria-hidden="true">Aa</p><p>Friendly, clear and easy to read at small sizes on a lab report or a phone.</p></div>
+        <div class="tcard t-dm t-mono" data-reveal="up"><small>Labels · DM Mono</small><p class="spec" aria-hidden="true">Aa</p><p>Overlines, data and the fine print.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Website ============ -->
+  <section class="sec night" id="web" aria-labelledby="web-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="web-title" data-reveal="words">One brand, every treatment.</h2>
+        <p data-reveal="up">The identity carried straight into the site: warm photography, cream space and one orange call to action. Each treatment line gets its own page built from the same parts.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Collection pages" data-tabs>
+        <button class="tab" role="tab" type="button" aria-selected="true" aria-controls="cp-view" data-tab="0">Testosterone</button>
+        <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="cp-view" data-tab="1" tabindex="-1">Sexual health</button>
+        <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="cp-view" data-tab="2" tabindex="-1">Peptides</button>
+      </div>
+      <div class="browser cp" id="cp-view" role="tabpanel" data-reveal="clip">
+        <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span data-cp-url>feel30.com/testosterone</span></div>
+        <div class="cp-stack">
+          <img src="feel30/col-trt-hero.webp" width="1460" height="708" alt="Feel30 testosterone page: 'Increase Testosterone' over a photo of a father hiking with his family" data-on="true">
+          <img src="feel30/col-ed-hero.webp" width="1460" height="708" alt="Feel30 sexual health page: 'Sexual Health' over a photo of a couple at home" data-on="false" loading="lazy">
+          <img src="feel30/col-pep-hero.webp" width="1460" height="708" alt="Feel30 peptides page: 'Peptides' over a portrait of a man at sunset" data-on="false" loading="lazy">
+        </div>
+      </div>
+
+      <div class="ui-grid">
+        <figure class="ui-wide" data-reveal="up"><div class="browser"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>feel30.com/testosterone</span></div><img src="feel30/col-trt-how.webp" width="1460" height="870" alt="How it works: four portrait cards, we come to you, your doctor and protocol, medication at your door, care that continues." loading="lazy"></div><figcaption><b>How it works, in four faces.</b> Real people instead of icons, so the process feels like a care team, not a checkout.</figcaption></figure>
+        <figure data-reveal="up"><div class="browser"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>feel30.com/testosterone</span></div><img src="feel30/col-trt-unleash.webp" width="1460" height="1110" alt="Unleash Your Potential: a runner wearing a smartwatch surrounded by six benefits such as energy, clarity and sleep." loading="lazy"></div><figcaption><b>Benefits orbit the man.</b> Six outcomes arranged around one photograph.</figcaption></figure>
+        <figure data-reveal="up"><div class="browser"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>feel30.com/testosterone</span></div><img src="feel30/col-trt-online.webp" width="1460" height="1117" alt="100% Online and Super-Fast: cards showing a physician chat, a progress dashboard and express delivery." loading="lazy"></div><figcaption><b>The product, not just the promise.</b> Chat, a progress dashboard and delivery, shown in real UI.</figcaption></figure>
+      </div>
+
+      <div class="compare">
+        <div class="browser" data-reveal="clip"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>feel30.com/testosterone</span></div><img src="feel30/col-trt-compare.webp" width="1460" height="1327" alt="Compare Protocols: a table comparing injectable TRT, Enclomiphene and Sermorelin on support, administration, fertility, effectiveness, cost and onset." loading="lazy"></div>
+        <div class="compare-side">
+          <div class="phone" aria-hidden="true"><span class="phone-notch"></span><div class="phone-screen"><img src="feel30/home-m-full.webp" width="400" height="14857" alt="" loading="lazy" data-phone-scroll></div></div>
+          <p data-reveal="up"><b>Honest comparisons.</b> Three protocols side by side, including the trade-offs, so a man can pick with his doctor instead of being sold to. Every page was designed again for the phone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Assessment demo ============ -->
+  <section class="sec demo-sec" id="assessment" aria-labelledby="demo-title">
+    <div class="wrap demo">
+      <div class="demo-copy">
+        <h2 id="demo-title" data-reveal="words">An assessment that guides your thumb.</h2>
+        <p data-reveal="up">27 symptoms is a long list on a phone. Instead of a wall of buttons, the next question waits, faded, until you answer the one in front of you. Then it scrolls into the same spot under your thumb.</p>
+        <ul class="rules">
+          <li data-reveal="up"><span>01</span><div><b>Progressive reveal</b><p>Rows below the current one sit at low opacity, so the list never feels like homework.</p></div></li>
+          <li data-reveal="up"><span>02</span><div><b>Auto-scroll after each answer</b><p>A smooth scroll of roughly 300ms keeps the next row in the same thumb zone: tap, next question, tap again.</p></div></li>
+          <li data-reveal="up"><span>03</span><div><b>Only where thumbs matter</b><p>Specified for mobile and tablet. Desktop keeps normal scrolling.</p></div></li>
+        </ul>
+      </div>
+      <div class="demo-device" data-reveal="up">
+        <div class="phone">
+          <span class="phone-notch" aria-hidden="true"></span>
+          <div class="phone-screen">
+            <div class="app" data-app role="group" aria-label="Interactive recreation of the Feel30 symptom assessment">
+              <div class="app-bar"><svg viewBox="0 0 769 100" aria-label="Feel30"><use href="#f30-word"/></svg><span>Less than 5 minutes</span></div>
+              <div class="app-body" data-qs>
+                <h4>Start your <em>Personalized Assessment.</em></h4>
+                <p class="legend"><b>Score your symptoms:</b> 0 = none, 1 = mild, 2 = moderate, 3 = severe</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="demo-hint" data-demo-hint><b>Try it:</b> tap a score</p>
+        <button class="reset" type="button" data-reset>Start over</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Results ============ -->
+  <section class="sec light" id="results" aria-labelledby="results-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="results-title" data-reveal="words">Scores a man can actually read.</h2>
+        <p data-reveal="up">Every answer feeds three scores out of 30, each on a scale from optimal to severe with a plain-language note from the care team.</p>
+      </div>
+      <div class="gauges" data-gauges>
+        <article class="gauge" data-reveal="up" data-val="20">
+          <div class="g-top"><div><h3>Testosterone</h3><small>Deficiency</small></div><div class="g-score"><b><span data-num>0</span> <small>/ 30</small></b><span class="badge">Severe</span></div></div>
+          <div><div class="g-bar"><i></i></div></div>
+          <div class="g-scale" aria-hidden="true"><span>Optimal</span><span>Moderate</span><span>Severe</span></div>
+          <p class="g-note">Your results indicate moderate symptoms consistent with hormonal imbalance. Evaluation recommended.</p>
+        </article>
+        <article class="gauge" data-reveal="up" data-val="23">
+          <div class="g-top"><div><h3>Physical impact</h3></div><div class="g-score"><b><span data-num>0</span> <small>/ 30</small></b><span class="badge">Severe</span></div></div>
+          <div><div class="g-bar"><i></i></div></div>
+          <div class="g-scale" aria-hidden="true"><span>Optimal</span><span>Moderate</span><span>Severe</span></div>
+          <p class="g-note">Your results show significant symptoms. Our team recommends starting evaluation soon.</p>
+        </article>
+        <article class="gauge" data-reveal="up" data-val="17">
+          <div class="g-top"><div><h3>Quality of life</h3></div><div class="g-score"><b><span data-num>0</span> <small>/ 30</small></b><span class="badge mod">Moderate</span></div></div>
+          <div><div class="g-bar"><i></i></div></div>
+          <div class="g-scale" aria-hidden="true"><span>Optimal</span><span>Moderate</span><span>Severe</span></div>
+          <p class="g-note">Quality of life impacts every area of your day. Addressing hormonal health improves mood, clarity and confidence.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Delivered ============ -->
+  <section class="sec night" aria-labelledby="shipped-title">
+    <div class="wrap shipped">
+      <h2 id="shipped-title" data-reveal="words">What we handed over.</h2>
+      <ul>
+        <li data-reveal="up"><span>01</span><div><b>A logo suite</b><p>Horizontal wordmark, standalone symbol and vertical lockup, built on a construction grid.</p></div></li>
+        <li data-reveal="up"><span>02</span><div><b>Brand guidelines v1.0</b><p>Logo use, color values and proportions, type scale and real-world applications.</p></div></li>
+        <li data-reveal="up"><span>03</span><div><b>The main site</b><p>Home, collection pages for testosterone, sexual health and peptides, blog and contact, at desktop and mobile.</p></div></li>
+        <li data-reveal="up"><span>04</span><div><b>The TRT funnel</b><p>Lander to medical intake at desktop, tablet and mobile, with interaction specs for developers.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Next ============ -->
+  <section class="next" aria-labelledby="next-title">
+    <div class="wrap">
+      <h2 id="next-title">Ready for a brand that lasts?</h2>
+      <div class="next-side">
+        <p>From the first sketch of the logo to the page that takes payment, we'll build the whole thing.</p>
+        <a class="btn btn-night btn-lg" href="index.html#contact">Start a project<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="next-link" href="pocatello-web-design.html">Custom web design in Pocatello →</a>
+        <a class="next-link" href="index.html#work">← Back to all work</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <canvas class="wm-waves" aria-hidden="true" data-wm-waves></canvas>
+  <div class="wrap">
+    <nav class="directory" aria-label="Footer">
+      <div class="directory-contact"><a href="./#contact">Make your business louder &nearr;</a><a href="tel:+12084171767">(208) 417-1767</a></div>
+      <div>
+        <a class="directory-title" href="./">Studio</a>
+        <a href="./">Home</a>
+        <a href="./#studio">About Andrew</a>
+        <a href="./#process">Process</a>
+        <a href="./#contact">Get in touch</a>
+      </div>
+      <div>
+        <a class="directory-title" href="./#services">Services</a>
+        <a href="pocatello-web-design.html">Pocatello web design</a>
+        <a href="idaho-falls-web-design.html">Idaho Falls web design</a>
+        <a href="contractor-websites.html">Contractor websites</a>
+        <a href="pocatello-marketing.html">Pocatello marketing</a>
+        <a href="pocatello-local-seo.html">Local SEO</a>
+        <a href="idaho-google-ads.html">Google Ads</a>
+        <a href="pocatello-social-media.html">Social media</a>
+        <a href="ai-consulting.html">AI consulting</a>
+      </div>
+      <div>
+        <a class="directory-title" href="./#work">Work</a>
+        <a href="feel30.html">FEEL30</a>
+        <a href="pawfect.html">Pawfect Shine</a>
+        <a href="kendell.html">Kendell Landscaping</a>
+        <a href="sage.html">Sage Builders</a>
+      </div>
+      <div>
+        <a class="directory-title" href="field-notes.html">Field notes</a>
+        <a href="website-or-marketing.html">Website or marketing?</a>
+        <a href="local-search-check.html">Local search checklist</a>
+        <a href="idaho-website-cost.html">Idaho website costs</a>
+        <a href="contractor-website-photos.html">Contractor project photos</a>
+        <a href="google-ads-cost-per-job.html">Ad cost per booked job</a>
+        <a href="social-media-bookings.html">Posts that lead to bookings</a>
+        <a href="google-reviews.html">Asking for Google reviews</a>
+      </div>
+    </nav>
+    <div class="wm-stage" data-wm-stage>
+      <svg class="wordmark" viewBox="251 -8 594 152" role="img" aria-label="Decibel">
+<path class="ltr" d="M251.85 138.806V5.99481H297.144C318.159 5.99481 334.301 11.7692 345.569 23.296C356.86 34.8228 362.483 51.2644 362.483 72.5768C362.483 93.8892 356.926 110.11 345.834 121.593C334.742 133.076 318.865 138.806 298.203 138.806H251.828H251.85ZM283.009 112.226H297.144C308.611 112.226 317.013 108.986 322.393 102.507C327.774 96.027 330.442 85.9769 330.442 72.4005C330.442 58.824 327.752 48.7739 322.393 42.2942C317.013 35.8145 308.611 32.5747 297.144 32.5747H283.009V112.27V112.226Z"/>
+<path class="ltr" d="M413.466 141.032C403.433 141.032 394.656 138.85 387.137 134.486C379.617 130.122 373.773 124.017 369.584 116.149C365.394 108.303 363.321 99.0685 363.321 88.4674C363.321 77.8663 365.416 68.6758 369.584 60.8737C373.751 53.0716 379.573 46.9666 387.048 42.5367C394.502 38.1067 403.256 35.9027 413.268 35.9027C423.279 35.9027 431.989 38.1067 439.31 42.5367C446.654 46.9666 452.299 53.292 456.224 61.5129C460.171 69.7337 462.134 79.5413 462.134 90.8697V96.8646H395.163C395.516 103.851 397.391 109.053 400.809 112.491C404.204 115.929 408.593 117.626 413.973 117.626C418.031 117.626 421.427 116.788 424.183 115.091C426.918 113.416 428.902 110.639 430.093 106.76L460.877 108.634C458.253 119.103 452.696 127.125 444.228 132.679C435.76 138.233 425.484 141.01 413.444 141.01L413.466 141.032ZM395.207 78.5716H431.019C430.777 71.9597 429.057 67.0007 425.837 63.6948C422.617 60.3888 418.428 58.7358 413.312 58.7358C408.196 58.7358 404.337 60.477 401.051 63.9813C397.765 67.4636 395.825 72.3344 395.229 78.5716H395.207Z"/>
+<path class="ltr" d="M515.035 141.032C504.759 141.032 495.873 138.85 488.353 134.486C480.833 130.122 474.946 124.017 470.712 116.149C466.478 108.303 464.361 99.0685 464.361 88.4674C464.361 77.8663 466.478 68.6758 470.712 60.8737C474.946 53.0716 480.833 46.9666 488.353 42.5367C495.873 38.1067 504.759 35.9027 515.035 35.9027C523.856 35.9027 531.795 37.5557 538.851 40.8616C545.885 44.1676 551.619 48.84 556.029 54.9009C560.439 60.9398 563.064 68.2129 563.902 76.6982L532.39 78.1969C531.552 72.0919 529.589 67.5077 526.48 64.4441C523.371 61.3806 519.556 59.8599 515.013 59.8599C508.927 59.8599 504.23 62.3504 500.966 67.3534C497.681 72.3344 496.049 79.3871 496.049 88.4895C496.049 97.5919 497.681 104.821 500.966 109.824C504.252 114.805 508.927 117.295 515.013 117.295C519.666 117.295 523.569 115.731 526.745 112.623C529.898 109.515 531.794 104.645 532.39 98.0327L563.902 99.1567C563.174 107.752 560.682 115.224 556.382 121.505C552.082 127.808 546.415 132.635 539.38 136.007C532.346 139.379 524.231 141.054 515.035 141.054V141.032Z"/>
+<path class="ltr" d="M569.348 138.806V38.1507H600.132V138.784H569.348V138.806ZM584.74 29.5552C580.198 29.5552 576.537 28.2108 573.736 25.544C570.936 22.8552 569.525 19.2847 569.525 14.7886C569.525 10.2925 570.936 6.56783 573.736 3.9451C576.537 1.32238 580.22 0.0220337 584.74 0.0220337C589.261 0.0220337 592.943 1.32238 595.744 3.9451C598.544 6.56783 599.956 10.1823 599.956 14.7886C599.956 19.3949 598.544 22.8552 595.744 25.544C592.943 28.2329 589.261 29.5552 584.74 29.5552Z"/>
+<path class="ltr" d="M666.331 141.032C659.539 141.032 653.717 139.555 648.866 136.646C644.037 133.715 640.244 129.571 637.487 124.216L636.958 138.806H607.233V5.99481H638.017V52.5647C640.641 47.694 644.368 43.7048 649.197 40.5972C654.026 37.4896 659.737 35.9247 666.287 35.9247C674.402 35.9247 681.414 38.1067 687.324 42.4705C693.234 46.8344 697.82 52.9394 701.106 60.8076C704.392 68.6537 706.024 77.8884 706.024 88.4895C706.024 99.0906 704.37 108.325 701.106 116.171C697.82 124.017 693.234 130.145 687.324 134.508C681.414 138.872 674.402 141.054 666.287 141.054L666.331 141.032ZM656.672 117.273C661.921 117.273 666.199 114.739 669.462 109.692C672.748 104.645 674.38 97.5698 674.38 88.4674C674.38 79.365 672.792 72.136 669.639 67.133C666.463 62.152 662.207 59.6615 656.827 59.6615C652.879 59.6615 649.484 60.7855 646.617 63.0336C643.75 65.2816 641.611 68.5435 640.178 72.8633C638.744 77.1611 638.039 82.3624 638.039 88.4895C638.039 94.6165 638.766 99.6195 640.178 103.917C641.611 108.215 643.728 111.521 646.529 113.835C649.329 116.149 652.703 117.295 656.65 117.295L656.672 117.273Z"/>
+<path class="ltr" d="M760.623 141.032C750.59 141.032 739.608 138.85 732.088 134.486C724.569 130.122 718.725 124.017 714.535 116.149C710.346 108.303 708.273 99.0685 708.273 88.4674C708.273 77.8663 710.368 68.6758 714.535 60.8737C718.703 53.0716 724.525 46.9666 732 42.5367C739.454 38.1067 750.413 35.9027 760.425 35.9027C770.436 35.9027 779.146 38.1067 786.468 42.5367C793.811 46.9666 799.456 53.292 803.381 61.5129C807.328 69.7337 809.291 79.5413 809.291 90.8697V96.8646H742.32C742.673 103.851 744.548 109.053 747.966 112.491C751.362 115.929 755.75 117.626 761.13 117.626C765.188 117.626 768.584 116.788 771.34 115.091C774.075 113.416 776.059 110.639 777.25 106.76L808.034 108.634C805.41 119.103 799.853 127.125 791.385 132.679C782.917 138.233 772.641 141.01 760.601 141.01L760.623 141.032ZM742.364 78.5716H778.176C777.934 71.9597 776.214 67.0007 772.994 63.6948C769.775 60.3888 765.585 58.7358 760.469 58.7358C755.353 58.7358 751.494 60.477 748.208 63.9813C744.922 67.4636 742.982 72.3344 742.387 78.5716H742.364Z"/>
+<path class="ltr" d="M813.194 138.806L810.989 5.99481H841.773L843.978 138.806H813.194Z"/>
+      </svg>
+    </div>
+    <div class="foot-bottom"><span>© <span data-year>2026</span> Decibel Development</span><span>Feel30 case study</span><a href="index.html">Home ↑</a></div>
+  </div>
+</footer>
+
+<script>
+(() => {
+'use strict';
+const reduceMQ = matchMedia('(prefers-reduced-motion: reduce)');
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
+
+/* ---------- Reveals ---------- */
+document.querySelectorAll('[data-reveal="words"]').forEach(h => {
+  let wi = 0;
+  const walk = node => [...node.childNodes].forEach(n => {
+    if (n.nodeType === 3) {
+      const frag = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(part => {
+        if (!part) return; if (/^\s+$/.test(part)) { frag.append(part); return; }
+        const o = document.createElement('span'); o.className = 'wm';
+        const i = document.createElement('span'); i.className = 'wm-i'; i.style.setProperty('--wi', wi++); i.textContent = part;
+        o.append(i); frag.append(o);
+      });
+      n.replaceWith(frag);
+    } else if (n.nodeType === 1) walk(n);
+  });
+  walk(h);
+});
+const groups = new Map();
+document.querySelectorAll('[data-reveal="up"],[data-reveal="clip"]').forEach(el => { const k = el.parentElement; const n = groups.get(k) || 0; el.style.setProperty('--ri', Math.min(n, 5)); groups.set(k, n + 1); });
+const onReveal = new Map();
+const rio = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('rv-in'); e.target.classList.remove('rv-wait'); rio.unobserve(e.target);
+  const cb = onReveal.get(e.target); if (cb) cb();
+}), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+document.querySelectorAll('[data-reveal]').forEach(el => {
+  if (el.getBoundingClientRect().top > innerHeight * .95) { el.classList.add('rv-wait'); rio.observe(el); }
+});
+
+document.querySelectorAll('.palette .chip').forEach((c, i) => c.style.setProperty('--ci', i));
+
+/* ---------- Logo construction + symbol draw ---------- */
+const cx = document.querySelector('[data-construct]'), cxBtn = document.querySelector('[data-cx-toggle]');
+const setCx = on => { cx.dataset.on = String(on); cxBtn.setAttribute('aria-pressed', String(on)); cxBtn.lastChild.textContent = on ? 'Hide grid' : 'Show grid'; };
+cxBtn.addEventListener('click', () => setCx(cx.dataset.on !== 'true'));
+const idea = document.querySelector('[data-idea]');
+const once = (el, fn, opts = { threshold: .35 }) => { const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { io.disconnect(); fn(); } }, opts); io.observe(el); };
+once(cx, () => setTimeout(() => setCx(true), 250));
+once(idea, () => { idea.dataset.on = 'true'; });
+
+/* ---------- Assessment demo (progressive reveal + auto-scroll, per the Feel30 dev note) ---------- */
+const SYMPTOMS = ['Low Libido', 'Fatigue / Low Energy', 'Poor Sleep Quality', 'Low Motivation or Drive', 'Weight Gain', 'Irritability / Mood Changes', 'Decreased Muscle Mass', 'Difficulty Concentrating / Brain Fog'];
+const app = document.querySelector('[data-app]'), qs = document.querySelector('[data-qs]'), hint = document.querySelector('[data-demo-hint]');
+let rows = [], answered = 0, cta;
+const build = () => {
+  qs.querySelectorAll('.q, .app-cta').forEach(n => n.remove());
+  rows = SYMPTOMS.map((name, i) => {
+    const q = document.createElement('div'); q.className = 'q'; q.dataset.state = i === 0 ? 'active' : 'idle';
+    q.innerHTML = `<p id="q${i}">${name}</p><div class="scores" role="group" aria-labelledby="q${i}">${[0, 1, 2, 3].map(v => `<button type="button" aria-pressed="false" data-v="${v}" aria-label="${name}: ${['none', 'mild', 'moderate', 'severe'][v]}"${i ? ' disabled' : ''}>${v}</button>`).join('')}</div>`;
+    qs.append(q); return q;
+  });
+  cta = document.createElement('button'); cta.className = 'app-cta'; cta.type = 'button'; cta.dataset.ready = 'false'; cta.disabled = true; cta.textContent = 'Get my results →';
+  qs.append(cta); answered = 0; app.scrollTop = 0; hint.innerHTML = '<b>Try it:</b> tap a score';
+};
+qs.addEventListener('click', e => {
+  const b = e.target.closest('.scores button'); if (!b || b.disabled) return;
+  const q = b.closest('.q'), i = rows.indexOf(q);
+  q.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  const first = q.dataset.state !== 'done'; q.dataset.state = 'done';
+  if (!first) return;
+  answered++;
+  const next = rows[i + 1];
+  if (next && next.dataset.state === 'idle') {
+    next.dataset.state = 'active'; next.querySelectorAll('button').forEach(x => x.disabled = false);
+    app.scrollTo({ top: app.scrollTop + (next.offsetTop - q.offsetTop), behavior: reduceMQ.matches ? 'auto' : 'smooth' });
+    hint.innerHTML = `<b>${answered} of ${rows.length}</b> answered`;
+  } else if (!next) {
+    cta.dataset.ready = 'true'; cta.disabled = false;
+    app.scrollTo({ top: app.scrollHeight, behavior: reduceMQ.matches ? 'auto' : 'smooth' });
+    hint.innerHTML = '<b>Done.</b> That rhythm is the whole idea.';
+  }
+});
+document.querySelector('[data-reset]').addEventListener('click', build);
+build();
+
+/* ---------- Gauges ---------- */
+document.querySelectorAll('[data-gauges] .gauge').forEach(g => {
+  const val = +g.dataset.val, dot = g.querySelector('.g-bar i'), num = g.querySelector('[data-num]');
+  const run = () => {
+    requestAnimationFrame(() => { dot.style.left = (val / 30 * 100) + '%'; });
+    if (reduceMQ.matches) { num.textContent = val; return; }
+    const t0 = performance.now(), dur = 1400;
+    const tick = now => { const p = clamp((now - t0) / dur); num.textContent = Math.round(val * (1 - Math.pow(1 - p, 4))); if (p < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  };
+  if (g.classList.contains('rv-wait')) onReveal.set(g, () => setTimeout(run, 250)); else run();
+});
+
+/* ---------- Collection page tabs ---------- */
+const tabs = [...document.querySelectorAll('[data-tab]')], cps = [...document.querySelectorAll('.cp-stack img')], cpUrl = document.querySelector('[data-cp-url]');
+const CP_URLS = ['feel30.com/testosterone', 'feel30.com/sexual-health', 'feel30.com/peptides'];
+const selTab = (i, focus) => { tabs.forEach((t, j) => { t.setAttribute('aria-selected', String(i === j)); t.tabIndex = i === j ? 0 : -1; }); cps.forEach((im, j) => im.dataset.on = String(i === j)); cpUrl.textContent = CP_URLS[i]; if (focus) tabs[i].focus(); };
+tabs.forEach((t, i) => t.addEventListener('click', () => { selTab(i); userTabbed = true; }));
+document.querySelector('[data-tabs]').addEventListener('keydown', e => { const k = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!k) return; e.preventDefault(); const cur = tabs.findIndex(t => t.getAttribute('aria-selected') === 'true'); selTab((cur + k + 3) % 3, true); userTabbed = true; });
+let userTabbed = false, cpIdx = 0, cpVis = false;
+new IntersectionObserver(([e]) => { cpVis = e.isIntersecting; }, { threshold: .4 }).observe(document.querySelector('.cp'));
+setInterval(() => { if (!cpVis || userTabbed || document.hidden || reduceMQ.matches) return; cpIdx = (cpIdx + 1) % 3; selTab(cpIdx); }, 4200);
+
+/* ---------- Scroll-linked motion ---------- */
+const hdr = document.querySelector('.hdr'), bar = document.querySelector('[data-scrollbar]');
+const par = [...document.querySelectorAll('[data-par]')];
+const phoneImg = document.querySelector('[data-phone-scroll]'), show = document.querySelector('.compare');
+const fx = () => {
+  const y = scrollY, vh = innerHeight, doc = document.documentElement.scrollHeight - vh;
+  hdr.dataset.scrolled = String(y > 24);
+  bar.style.setProperty('--sp', doc > 0 ? (y / doc).toFixed(4) : 0);
+  if (reduceMQ.matches) return;
+  par.forEach(el => { const r = el.getBoundingClientRect(); if (r.bottom < -200 || r.top > vh + 200) return; el.style.setProperty('--' + el.dataset.par, (((r.top + r.height / 2) - vh / 2) * +el.dataset.speed).toFixed(1) + 'px'); });
+  const sr = show.getBoundingClientRect();
+  if (sr.bottom > 0 && sr.top < vh) {
+    const p = clamp((vh - sr.top) / (vh + sr.height)), sc = phoneImg.parentElement, max = Math.max(0, phoneImg.offsetHeight - sc.clientHeight);
+    phoneImg.style.setProperty('--sy', (-max * .55 * p).toFixed(1) + 'px');
+  }
+};
+addEventListener('scroll', () => requestAnimationFrame(fx), { passive: true });
+addEventListener('resize', fx); fx();
+
+/* ---------- Footer waves (same as the home page) ---------- */
+const footEl = document.querySelector('.foot'), wmStage = document.querySelector('[data-wm-stage]'), wmCv = document.querySelector('[data-wm-waves]'), wmCtx = wmCv.getContext('2d');
+const wm = { w: 0, h: 0, cx: .5, tx: .5, cy: 0, ty: 0, energy: .45, te: .45, t: 0, lastX: null, active: false, vis: false };
+const sizeWm = () => {
+  const fr = footEl.getBoundingClientRect(), sr = wmStage.getBoundingClientRect(), bandH = Math.max(sr.height * 2.2, 220);
+  wmCv.style.top = (sr.top - fr.top + sr.height / 2 - bandH / 2).toFixed(1) + 'px'; wmCv.style.height = bandH.toFixed(1) + 'px';
+  const d = Math.min(devicePixelRatio || 1, 2), w = wmCv.clientWidth, h = wmCv.clientHeight;
+  if (!w || !h) return; wm.w = w; wm.h = h; wmCv.width = Math.round(w * d); wmCv.height = Math.round(h * d); wmCtx.setTransform(d, 0, 0, d, 0, 0);
+};
+const ro = new ResizeObserver(sizeWm); ro.observe(footEl); ro.observe(wmStage); sizeWm();
+new IntersectionObserver(([e]) => { wm.vis = e.isIntersecting; }).observe(footEl);
+const aimWm = e => { const r = wmCv.getBoundingClientRect(); wm.tx = clamp((e.clientX - r.left) / r.width, -.1, 1.1); wm.ty = clamp(((e.clientY - r.top) / r.height - .5) * 2, -1, 1); if (wm.lastX !== null) wm.te = Math.min(1.6, wm.te + Math.abs(e.clientX - wm.lastX) / 160); wm.lastX = e.clientX; wm.active = true; };
+footEl.addEventListener('pointermove', aimWm); footEl.addEventListener('pointerdown', e => { aimWm(e); wm.te = 1.6; });
+footEl.addEventListener('pointerleave', () => { wm.active = false; wm.lastX = null; });
+const LINES = [{ a: 1, f: 1, s: 1, w: 2.25, o: .95 }, { a: .72, f: 1.35, s: -1.3, w: 1.5, o: .6 }, { a: .5, f: 1.8, s: 1.7, w: 1.25, o: .42 }, { a: .86, f: .7, s: -.8, w: 1.5, o: .5 }, { a: .32, f: 2.4, s: 2.2, w: 1, o: .3 }];
+let last = performance.now();
+const loop = now => {
+  const dt = Math.min(.05, (now - last) / 1000) * (reduceMQ.matches ? .4 : 1); last = now;
+  if (wm.vis && wm.w && !document.hidden) {
+    wm.t += dt;
+    if (!wm.active) { wm.tx = .5 + Math.sin(wm.t * .23) * .32; wm.ty = 0; }
+    const k = 1 - Math.exp(-dt * 6); wm.cx += (wm.tx - wm.cx) * k; wm.cy += (wm.ty - wm.cy) * k;
+    wm.te = Math.max(wm.active ? .7 : .45, wm.te * Math.exp(-dt * 1.2)); wm.energy += (wm.te - wm.energy) * (1 - Math.exp(-dt * 5));
+    const { w, h } = wm, mid = h / 2 + wm.cy * h * .08, cxp = wm.cx * w, spread = Math.max(180, w * .17), A = h * .19 * wm.energy;
+    wmCtx.clearRect(0, 0, w, h); wmCtx.globalCompositeOperation = 'lighter'; wmCtx.lineCap = 'round';
+    LINES.forEach((L, li) => {
+      wmCtx.beginPath();
+      for (let x = 0; x <= w; x += 4) { const dx = (x - cxp) / spread, env = Math.exp(-dx * dx) * .88 + .12, ph = x * .018 * L.f - wm.t * 3.2 * L.s; const yy = mid + Math.sin(ph) * A * L.a * env + Math.sin(ph * .43 + li) * A * .18 * env; x ? wmCtx.lineTo(x, yy) : wmCtx.moveTo(x, yy); }
+      wmCtx.strokeStyle = `rgba(0,198,230,${L.o})`; wmCtx.lineWidth = L.w; wmCtx.shadowColor = 'rgba(0,198,230,.6)'; wmCtx.shadowBlur = li ? 0 : 12; wmCtx.stroke();
+    });
+    wmCtx.shadowBlur = 0;
+  }
+  requestAnimationFrame(loop);
+};
+requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
