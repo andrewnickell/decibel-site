@@ -17,3 +17,6 @@ npm run build    # writes the finished site to dist/
 
 Pushing to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`).
 Pages build to `/name.html` and are served at the clean URL `/name`.
+
+**Contact forms** are Tally embeds (Project brief `OQPlz8`, Free profile check `Vplj0v`), loaded by `public/tally.js`.
+Edit questions at tally.so; submissions are emailed to the Tally account owner.
