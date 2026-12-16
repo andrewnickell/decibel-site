@@ -18,5 +18,7 @@ npm run build    # writes the finished site to dist/
 Pushing to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`).
 Pages build to `/name.html` and are served at the clean URL `/name`.
 
-**Contact forms** are Tally embeds (Project brief `OQPlz8`, Free profile check `Vplj0v`), loaded by `public/tally.js`.
-Edit questions at tally.so; submissions are emailed to the Tally account owner.
+**Contact forms** post to the `decibel-forms` Cloudflare Worker in `form-worker/`
+(https://decibel-forms.decibeldevelopment.workers.dev/submit), which emails each one via Resend
+with Reply-To set to the visitor. Deploy changes with `npx wrangler deploy` from that folder.
+Secrets (`RESEND_API_KEY`, `MAIL_TO`) live in Cloudflare, set with `npx wrangler secret put`.

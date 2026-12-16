@@ -1,0 +1,16 @@
+name = "decibel-forms"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGINS = "https://decibeldevelopment.com,https://www.decibeldevelopment.com,http://decibeldevelopment.com,http://localhost:4321"
+# Until a sending domain is verified in Resend, only onboarding@resend.dev works,
+# and only to the email address the Resend account was created with.
+MAIL_FROM = "Decibel website <onboarding@resend.dev>"
+
+# 5 submissions per visitor per minute
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 5, period = 60 }

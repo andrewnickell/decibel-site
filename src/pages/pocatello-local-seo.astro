@@ -98,7 +98,7 @@ import Footer from '../components/Footer.astro';
 <link rel="stylesheet" href="services.css">
 <link rel="stylesheet" href="journal.css">
 <script is:inline defer src="signal.js"></script>
-<script is:inline defer src="tally.js"></script>
+<script is:inline defer src="brief.js"></script>
 <link rel="stylesheet" href="navigation.css">
 <script is:inline defer src="navigation.js"></script>
 </head>
@@ -189,10 +189,19 @@ import Footer from '../components/Footer.astro';
       <p>I’m Andrew Nickell. Tell me where to find your business and I’ll send you three ways to improve your listing.</p>
       <a class="more" href="mailto:andrewnickell@gmail.com">andrewnickell@gmail.com</a>
     </div>
-    <div class="form" role="group" aria-label="Free local SEO profile check">
-      <iframe class="form-embed" data-tally-src="https://tally.so/embed/Vplj0v?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="380" title="Request a free Google Business Profile check"></iframe>
-      <div class="form-foot"><small>No payment or commitment.</small></div>
-    </div>
+    <form class="form" name="project-brief" data-form action="https://decibel-forms.decibeldevelopment.workers.dev/submit" method="POST" aria-label="Free local SEO profile check">
+        <p class="vh" aria-hidden="true"><label>Leave this empty <input name="company-url" tabindex="-1" autocomplete="off"></label></p>
+      <input type="hidden" name="message" value="Free Google Business Profile check requested via Pocatello local SEO page">
+      <input type="hidden" name="need" value="Local SEO">
+      <input type="hidden" name="budget" value="">
+      <div class="field"><label for="f-site">Business name and town or profile link</label><input class="input" id="f-site" name="site" required pattern=".*\S.*" placeholder="Business name, Pocatello" autocomplete="organization"></div>
+          <div class="field"><label for="f-name">Your name</label><input class="input" id="f-name" name="fullname" autocomplete="name" required placeholder="Jordan Avery"><span class="err" id="e-name"></span></div>
+          <div class="field"><label for="f-email">Email</label><input class="input" id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@business.com"><span class="err" id="e-email"></span></div>
+      <div class="form-foot">
+        <button class="btn btn-ink" type="submit" data-submit>Request my free check<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <small>No payment or commitment.</small>
+      </div>
+    </form>
   </section>
 </main>
 <Footer />
