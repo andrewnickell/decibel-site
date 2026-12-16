@@ -1,0 +1,42 @@
+---
+/**
+ * Site header. Props:
+ *  current  – path of the service page being viewed (highlights it in the menu)
+ *  cta      – where "Get in touch" points (pre-selects a service on the form)
+ *  progress – show the reading-progress bar used on case studies
+ *  home     – on the home page, link to sections in place
+ */
+interface Props { current?: string; cta?: string; progress?: boolean; home?: boolean }
+const { current, cta = '/#contact', progress = false, home = false } = Astro.props;
+const base = home ? '' : '/';
+const services = [
+  ['/pocatello-web-design', 'Web design'],
+  ['/pocatello-marketing', 'Marketing'],
+  ['/pocatello-local-seo', 'Local SEO'],
+  ['/idaho-google-ads', 'Google Ads'],
+  ['/pocatello-social-media', 'Social media'],
+  ['/ai-consulting', 'AI consulting'],
+  [`${base}#services`, 'All services'],
+];
+---
+<header class:list={['site-head', { hdr: progress }]} data-scrolled="false">
+  {progress && <div class="hdr-progress" aria-hidden="true"><i data-scrollbar></i></div>}
+  <div class="wrap site-bar">
+    <a class="site-brand" href={home ? '#top' : '/'} aria-label="Decibel Development home"><svg viewBox="0 0 844 212" width="144" height="36" aria-hidden="true"><use href="#logo"/></svg></a>
+    <button type="button" class="site-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-links"></button>
+    <nav class="site-links" id="site-links" aria-label="Main">
+      <details>
+        <summary>Services</summary>
+        <div class="site-pop">
+          {services.map(([href, label]) => (
+            <a href={href} aria-current={href === current ? 'page' : undefined}>{label}<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          ))}
+        </div>
+      </details>
+      <a href={`${base}#work`}>Work</a>
+      <a href={`${base}#process`}>Process</a>
+      <a href={`${base}#studio`}>Studio</a>
+    </nav>
+    <a class="btn btn-paper site-cta" href={cta}>Get in touch<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</header>
