@@ -5,9 +5,8 @@ workers_dev = true
 
 [vars]
 ALLOWED_ORIGINS = "https://decibeldevelopment.com,https://www.decibeldevelopment.com,http://decibeldevelopment.com,http://localhost:4321"
-# Until a sending domain is verified in Resend, only onboarding@resend.dev works,
-# and only to the email address the Resend account was created with.
-MAIL_FROM = "Decibel website <onboarding@resend.dev>"
+# send.decibeldevelopment.com is verified in Resend (DNS records in Squarespace).
+MAIL_FROM = "Decibel website <forms@send.decibeldevelopment.com>"
 
 # 5 submissions per visitor per minute
 [[ratelimits]]
