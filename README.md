@@ -15,8 +15,10 @@ npm run build    # writes the finished site to dist/
 - **Images, CSS, JS:** `public/` (served from the site root).
 - **Inline `<script>`/`<style>`** in pages need `is:inline` so Astro leaves them as written.
 
-Pushing to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`).
-Pages build to `/name.html` and are served at the clean URL `/name`.
+Pushing to `main` builds and deploys to Cloudflare (`.github/workflows/deploy.yml`, config in
+`wrangler.jsonc`). It needs the repo secret `CLOUDFLARE_API_TOKEN`. To deploy by hand:
+`npm run build && npx wrangler deploy`.
+Pages build to `/name.html` and are served at the clean URL `/name`; `/name.html` redirects there.
 
 **Contact forms** post to the `decibel-forms` Cloudflare Worker in `form-worker/`
 (https://decibel-forms.decibeldevelopment.workers.dev/submit), which emails each one via Resend

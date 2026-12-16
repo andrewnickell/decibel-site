@@ -1,0 +1,16 @@
+// Static site served by Cloudflare Workers static assets (the successor to Cloudflare Pages).
+// `npm run build` writes dist/, then `wrangler deploy` uploads it. No server code.
+{
+  "name": "decibel-site",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "decibeldevelopment.com", "custom_domain": true },
+    { "pattern": "www.decibeldevelopment.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
