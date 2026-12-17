@@ -1,0 +1,13 @@
+---
+/** Questions that open smoothly. Pass the same list to the layout's `faq` prop for FAQPage JSON-LD. */
+interface Props { title?: string; items: { q: string; a: string }[] }
+const { title = 'Good questions.', items } = Astro.props;
+---
+<section class="lx-faq light">
+  <div class="wrap lx-faq-grid">
+    <h2 class="lx-h2" data-reveal>{title}</h2>
+    <div>
+      {items.map((f) => <details data-reveal><summary>{f.q}<i aria-hidden="true"></i></summary><p>{f.a}</p></details>)}
+    </div>
+  </div>
+</section>

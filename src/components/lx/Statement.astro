@@ -1,0 +1,11 @@
+---
+/** One large sentence whose words brighten as it scrolls through the viewport. */
+interface Props { label: string; text: string; tone?: 'paper' | 'night' }
+const { label, text, tone = 'paper' } = Astro.props;
+---
+<section class:list={['lx-statement', tone === 'paper' ? 'light' : 'lx-night']}>
+  <div class="wrap lx-statement-grid">
+    <p class="lx-label" data-reveal>{label}</p>
+    <p class="lx-statement-text" data-words>{text}</p>
+  </div>
+</section>

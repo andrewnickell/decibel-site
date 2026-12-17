@@ -1,0 +1,74 @@
+---
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Statement from '../components/lx/Statement.astro';
+import Switcher from '../components/lx/Switcher.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Proof from '../components/lx/Proof.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
+
+const faq = [
+  { q: 'Should emergency and planned work be on the same site?', a: 'Yes, but not on the same path. The emergency path is a phone number and a clear answer about after-hours service. The planned path has the detail, pricing guidance and an estimate form. Each visitor should find their path in one glance.' },
+  { q: 'Do we need a page for every service?', a: 'For the work you want more of, yes. “Water heater replacement in Pocatello” and “furnace repair” are different searches with different customers. One page each lets you rank for both and speak to each properly.' },
+  { q: 'Is Google Ads worth it for plumbers and HVAC?', a: 'Often, because emergency searches are high-intent. The key is judging ads by booked jobs, not clicks, and pausing them when you can’t answer the phone. Our field note on cost per booked job walks through the math.' },
+  { q: 'Can you help with reviews?', a: 'Yes. A short, well-timed text after the job, with a direct link, does most of the work. Reviews that mention the specific job and town help both trust and rankings.' },
+];
+---
+<Landing
+  title="Plumbing & HVAC Websites in Idaho | Decibel Development"
+  description="Websites for East Idaho plumbers and heating & cooling companies. Built so the emergency caller can call in five seconds and the planned-work customer gets the detail to book."
+  path="plumbing-hvac-websites"
+  cta="/?service=design#contact"
+  service={{ name: 'Plumbing & HVAC Websites', type: 'Web design', area: 'Southeastern Idaho' }}
+  faq={faq}
+  accent="coral"
+>
+  <Hero
+    eyebrow="Websites for plumbing & HVAC"
+    lines={['The 2 a.m.', 'call has to', 'go somewhere.']}
+    em={0}
+    lede="Websites for East Idaho plumbers and heating & cooling companies that need emergency calls and scheduled work from the same page."
+    meta={['Emergency and planned work', 'Pocatello to Idaho Falls', 'Calls, not clicks']}
+  />
+  <Statement
+    tone="night"
+    label="The five-second test"
+    text="When a furnace quits on a January night, nobody reads your About page. They need three answers in five seconds: do you serve my town, are you available right now, and how do I call you."
+  />
+  <Switcher
+    id="callers"
+    label="Two customers, one site"
+    title="Design for the person on the other end."
+    tabs={[
+      { tab: 'The emergency', title: 'No heat. Water on the floor.', body: 'Panic and a phone. This visitor won’t fill out a form. They’ll call the first business that clearly says it can help tonight.', points: ['A tap-to-call number fixed to the top of the screen', 'An honest line about after-hours service', 'Towns served, visible without scrolling'] },
+      { tab: 'The planned job', title: 'A new water heater. A furnace before winter.', body: 'This visitor compares. They read, check reviews and want a sense of price and timing before they reach out.', points: ['A page for each service you want more of', 'Brands you install and the warranties you offer', 'An estimate form that asks the right questions'] },
+      { tab: 'The regular', title: 'Tune-ups and reminders.', body: 'Your best customers are the ones you already have. The site makes it easy to come back for seasonal service.', points: ['Maintenance plans explained in one screen', 'Spring cooling and fall heating check-ups', 'A booking link you can text after a job'] },
+    ]}
+  />
+  <Chapters
+    label="What we build"
+    title="Every page answers the phone."
+    items={[
+      { title: 'The phone number is the design.', body: 'Large, tappable and never more than a thumb away. On a phone, it follows the visitor down the page. On a desktop, it sits where the eye lands first.' },
+      { title: 'Pages for the jobs you want.', body: 'Water heaters, drain cleaning, furnace repair, AC installs: each gets its own page, written the way homeowners describe the problem, not the way the parts catalogue does.' },
+      { title: 'Reviews that name the job.', body: '“Fixed our furnace in Chubbuck the same evening” is worth ten five-star ratings with no words. We help you ask in a way that brings in those reviews.' },
+    ]}
+  />
+  <Proof
+    href="/google-ads-cost-per-job"
+    src="/work/studio.webp"
+    alt="Decibel Development website shown on a desktop, tablet and phone"
+    kicker="Field notes / Google Ads"
+    title="What does a booked job actually cost?"
+    body="Clicks are a vanity number. This field note shows how to work out what your ads really cost per booked job, and when to switch them off."
+    link="Read the field note"
+  />
+  <Faq items={faq} />
+  <Closer
+    title="Pass the five-second test."
+    body="Send me your site. I’ll open it on a phone the way a panicked homeowner would, and show you exactly where calls slip away."
+    href="/?service=design#contact"
+    label="Get a site check"
+  />
+</Landing>

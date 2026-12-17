@@ -1,0 +1,24 @@
+---
+/** A stretch of road drawn as you scroll, with stops that light up as the line reaches them. `here` marks the page's town. */
+interface Props { label: string; title: string; body: string; stops: { name: string; note: string }[]; here: number }
+const { label, title, body, stops, here } = Astro.props;
+---
+<section class="lx-route lx-night" data-route>
+  <div class="wrap">
+    <div class="lx-route-head">
+      <p class="lx-label" data-reveal>{label}</p>
+      <h2 class="lx-h2" data-reveal>{title}</h2>
+      <p class="lx-intro" data-reveal>{body}</p>
+    </div>
+    <ol class="lx-route-line" style={`--n:${stops.length}`}>
+      <i class="lx-route-track" aria-hidden="true"><b></b></i>
+      {stops.map((s, i) => (
+        <li class:list={{ 'is-here': i === here }} style={`--i:${i}`}>
+          <span class="lx-stop" aria-hidden="true"></span>
+          <strong>{s.name}</strong>
+          <small>{s.note}</small>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

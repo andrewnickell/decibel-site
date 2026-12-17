@@ -1,0 +1,75 @@
+---
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Switcher from '../components/lx/Switcher.astro';
+import Statement from '../components/lx/Statement.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Proof from '../components/lx/Proof.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
+
+const faq = [
+  { q: 'Should my roofing work have its own website?', a: 'If roofing is a big share of your work and you also do other trades, often yes. Sage Builders kept its main site for custom homes and remodels, and Sage Roofers of Idaho got a dedicated site that speaks only to homeowners with a roof problem.' },
+  { q: 'Can the site change when a storm hits?', a: 'Yes. We can build in a storm banner and a short inspection form that you switch on after hail or wind and off again when the rush passes, without redesigning anything.' },
+  { q: 'What should I list for trust?', a: 'Only what’s true and checkable: your Idaho contractor registration, insurance, the warranties you actually offer and any manufacturer certifications you hold. Real photos of your crew on real roofs do more than any badge.' },
+  { q: 'Do you handle Google Ads for roofers?', a: 'Yes. Roofing clicks are expensive, so we track calls and form requests back to the search that produced them and judge the ads by cost per inspection booked, not by clicks.' },
+];
+---
+<Landing
+  title="Roofing Contractor Websites in Idaho | Decibel Development"
+  description="Websites and local marketing for Idaho roofing contractors. Built for steady replacement work and the rush after hail, with proof up close and estimate forms your crew can act on."
+  path="roofing-websites"
+  image="/og/sage.jpg"
+  cta="/?service=design#contact"
+  service={{ name: 'Roofing Contractor Websites', type: 'Web design', area: 'Southeastern Idaho' }}
+  faq={faq}
+  accent="coral"
+>
+  <Hero
+    eyebrow="Websites & marketing for roofers"
+    lines={['Roofing sites', 'that hold up', 'after hail.']}
+    em={2}
+    lede="For Idaho roofing contractors who want inspections and estimate requests from homeowners who are ready to decide."
+    image={{ src: '/sage/rhero.webp', alt: 'Two Sage Roofers crew members installing shingles on a home in southeastern Idaho' }}
+  />
+  <Switcher
+    id="storm"
+    label="The roofing year"
+    title="Three moments your site has to handle."
+    intro="Roof searches don’t arrive evenly. A good roofing site is ready for each stage without a redesign."
+    tabs={[
+      { tab: 'A normal week', title: 'Slow, careful buyers.', body: 'Most replacement decisions take weeks. Homeowners compare contractors, read reviews and look closely at finished work.', points: ['Finished roofs, photographed up close', 'The materials and colours you install', 'How your estimate works, step by step'] },
+      { tab: 'The week after hail', title: 'Everyone searches at once.', body: 'After a storm, homeowners call whoever answers first and looks legitimate. Speed and clarity win the job.', points: ['A storm banner you can switch on and off', 'A short inspection form at the top of every page', 'An honest promise about response time'] },
+      { tab: 'The insurance claim', title: 'A process people don’t know.', body: 'Many storm jobs run through insurance. Explaining the steps in plain language builds the trust that wins the signature.', points: ['Inspection, documentation, adjuster visit, approval, install', 'What the homeowner does at each step', 'No promises about outcomes you can’t control'] },
+    ]}
+  />
+  <Statement
+    label="The problem with roofs"
+    text="A roof is the one part of a house its owner never sees up close. They can’t judge your work from the driveway, so they judge it from your website: the photos, the clarity, and how easy it is to reach a real person."
+  />
+  <Chapters
+    label="What we build"
+    title="Built like a good roof: nothing decorative that doesn’t do a job."
+    items={[
+      { title: 'Proof you can zoom into.', body: 'Before-and-after sets, close-ups of flashing and ridge lines, the crew at work. Homeowners can’t judge a roof from the street, so show them what they’re paying for.' },
+      { title: 'Trust that’s checkable.', body: 'Your Idaho contractor registration, insurance, warranty terms and real certifications, stated plainly near the estimate button instead of buried on an About page.' },
+      { title: 'A form your estimator can act on.', body: 'Address, roof type, the problem and how soon, with photos optional. Requests arrive on your phone ready to schedule, with a reply that reaches the homeowner, not your own inbox.' },
+    ]}
+  />
+  <Proof
+    href="/sage"
+    src="/sage/rhero.webp"
+    alt="Sage Roofers of Idaho crew on a roof"
+    kicker="Case study / Sage Roofers of Idaho"
+    title="A roofing division with a site of its own."
+    body="Sage Builders has served Pocatello and southeastern Idaho for over twenty years. We built its main site, then a dedicated site for its roofing division so roof leads never wade through kitchen remodels."
+    link="See the Sage project"
+  />
+  <Faq items={faq} />
+  <Closer
+    title="Ready for the next storm?"
+    body="Send your current site and the area you cover. I’ll show you what a homeowner sees in the first five seconds after hail, and what to change before the season."
+    href="/?service=design#contact"
+    label="Get a roofing site review"
+  />
+</Landing>

@@ -1,0 +1,27 @@
+---
+/** A year drawn as twelve columns with bands across it; markers sit on band edges. Bands draw in from the left on reveal. */
+interface Props { label: string; title: string; body: string; bands: { name: string; from: number; to: number; note: string }[]; footnote?: string }
+const { label, title, body, bands, footnote } = Astro.props;
+const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+---
+<section class="lx-cal light">
+  <div class="wrap">
+    <div class="lx-cal-head">
+      <p class="lx-label" data-reveal>{label}</p>
+      <h2 class="lx-h2" data-reveal>{title}</h2>
+      <p class="lx-intro" data-reveal>{body}</p>
+    </div>
+    <div class="lx-cal-year" data-reveal>
+      <ol class="lx-cal-months" aria-hidden="true">{months.map((m) => <li>{m}</li>)}</ol>
+      <ul class="lx-cal-bands">
+        {bands.map((b, i) => (
+          <li style={`--from:${b.from};--to:${b.to};--i:${i}`} tabindex="0">
+            <span class="lx-cal-bar"><b>{b.name}</b></span>
+            <small>{b.note}</small>
+          </li>
+        ))}
+      </ul>
+    </div>
+    {footnote && <p class="lx-cal-foot lx-label">{footnote}</p>}
+  </div>
+</section>

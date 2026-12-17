@@ -50,7 +50,7 @@ header.site-head:not(.hdr)::after{content:"";position:absolute;bottom:0;left:0;w
 
 footer.directory-footer{display:block;padding:0;border-top:1px solid #ffffff24}
 .directory,.directory-bottom{position:relative;z-index:1;color:#f8f4ec}
-.directory{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 24px;padding-block:48px 72px}
+.directory{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:44px 24px;padding-block:48px 72px}
 .directory>div{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 .directory a,.directory-bottom a{font:500 1rem/1.5 var(--f-body);color:#c6d4d4;text-decoration:none}
 .directory .directory-title{font:500 .81rem/1.4 var(--f-mono);text-transform:uppercase;color:#00c6e6;margin-bottom:10px}

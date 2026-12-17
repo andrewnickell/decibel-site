@@ -1,0 +1,74 @@
+---
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Statement from '../components/lx/Statement.astro';
+import Calendar from '../components/lx/Calendar.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Proof from '../components/lx/Proof.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
+
+const faq = [
+  { q: 'You’re in Pocatello. Is the distance a problem?', a: 'Not for the work itself. Planning happens over video, you review a live preview link from your phone, and we can meet in Rexburg when it’s worth the drive.' },
+  { q: 'Should I market to students or to locals?', a: 'Usually both, on separate pages. A student looking for move-out cleaning and a family looking for a contractor search differently and care about different things. One site can speak to each directly.' },
+  { q: 'When should a new site launch?', a: 'A few weeks before a semester starts, so Google has time to find the pages before the wave of searches arrives. Launching during move-in week means you miss it.' },
+  { q: 'Do you help with Google reviews?', a: 'Yes. In a town where customers turn over every few months, a steady stream of fresh reviews matters more than an old pile of them. We set up a simple routine for asking.' },
+];
+---
+<Landing
+  title="Rexburg Web Design for Local Businesses | Decibel Development"
+  description="Websites and local search for Rexburg, Idaho businesses whose customers arrive every semester. Get found before move-in week, not after."
+  path="rexburg-web-design"
+  cta="/?service=design#contact"
+  service={{ name: 'Rexburg Web Design', type: 'Web design', area: 'Rexburg, Idaho' }}
+  faq={faq}
+>
+  <Hero
+    eyebrow="Web design / Rexburg, Idaho"
+    lines={['Rexburg', 'runs on', 'semesters.']}
+    em={2}
+    lede="Websites for Rexburg businesses whose customers arrive a few times a year: rentals, cleaners, movers, food and everything a new resident needs in week one."
+    meta={['43.83° N, 111.79° W', 'About 75 minutes up I-15 and US-20', 'Madison County']}
+  />
+  <Statement
+    label="The short version"
+    text="Every semester, a wave of people arrives in Rexburg who has never heard of your business. They won’t ask a neighbour. They’ll search, tap the first result that looks right, and stay with it until they leave."
+  />
+  <Calendar
+    label="The Rexburg year"
+    title="Three arrivals. Three departures."
+    body="BYU–Idaho runs three semesters a year. Each start brings new customers searching from scratch, and each end brings a rush of move-outs, cleanings and storage."
+    bands={[
+      { name: 'Winter', from: 1, to: 4, note: 'January arrivals, a quick search for everything.' },
+      { name: 'Spring', from: 5, to: 7, note: 'A shorter term; summer jobs and sublets.' },
+      { name: 'Fall', from: 9, to: 12, note: 'The biggest wave of new faces.' },
+    ]}
+    footnote="Months are approximate. Check the BYU–Idaho academic calendar for exact dates."
+  />
+  <Chapters
+    tone="night"
+    label="What we build"
+    title="Win the first search of every semester."
+    items={[
+      { title: 'Be there before move-in.', body: 'Pages and a Google Business Profile in place weeks ahead, so you’re already in the results when the searches start. Fresh reviews from last semester help newcomers trust you.' },
+      { title: 'Book on a phone, in a hurry.', body: 'Move-out cleanings and storage get booked between classes. A short form or booking link, with prices or a range up front, beats a “call for a quote” that never gets returned.' },
+      { title: 'Speak to whoever’s paying.', body: 'Sometimes the person booking isn’t in Rexburg at all. Parents arranging storage or a cleaning from out of state need the same clarity, without local shorthand.' },
+    ]}
+  />
+  <Proof
+    href="/pawfect"
+    src="/pawfect/hero.webp"
+    alt="A freshly groomed dog at Pawfect Shine"
+    kicker="Case study / Starting from zero"
+    title="Found by new customers, fast."
+    body="A brand-new business has no search history at all. Local SEO and targeted ads helped Pawfect Shine get found by nearby customers and booked: the same problem every Rexburg business faces each semester."
+    link="Read the Pawfect Shine story"
+  />
+  <Faq items={faq} />
+  <Closer
+    title="Be ready for the next wave."
+    body="Tell me when your busy weeks are and who your customers are. I’ll map out what needs to be live, and by when, before the next semester starts."
+    href="/?service=design#contact"
+    label="Plan your launch"
+  />
+</Landing>

@@ -1,0 +1,22 @@
+---
+/** Concentric signal rings that pulse outward, each labelled with one idea. */
+interface Props { label: string; title: string; body: string; center: string; rings: { title: string; body: string }[] }
+const { label, title, body, center, rings } = Astro.props;
+---
+<section class="lx-rings light">
+  <div class="wrap lx-rings-grid">
+    <div class="lx-rings-copy">
+      <p class="lx-label" data-reveal>{label}</p>
+      <h2 class="lx-h2" data-reveal>{title}</h2>
+      <p class="lx-intro" data-reveal>{body}</p>
+      <dl>
+        {rings.map((r, i) => <div data-reveal><dt><span>{String(i + 1).padStart(2, '0')}</span>{r.title}</dt><dd>{r.body}</dd></div>)}
+      </dl>
+    </div>
+    <div class="lx-rings-art" aria-hidden="true" data-reveal>
+      {rings.map((_, i) => <i style={`--r:${i + 1}`}></i>)}
+      <i class="lx-pulse"></i><i class="lx-pulse" style="--delay:1.6s"></i>
+      <span>{center}</span>
+    </div>
+  </div>
+</section>

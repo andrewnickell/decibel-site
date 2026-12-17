@@ -1,0 +1,18 @@
+---
+/** Case study (or reading) link: large image with a cursor-following "View" disc, copy on the right. */
+interface Props { href: string; src: string; alt: string; kicker: string; title: string; body: string; link: string }
+const { href, src, alt, kicker, title, body, link } = Astro.props;
+---
+<section class="lx-proof light">
+  <div class="wrap">
+    <a class="lx-proof-card" href={href} data-reveal>
+      <span class="lx-proof-img"><img src={src} alt={alt} loading="lazy" decoding="async"><span class="lx-view" aria-hidden="true">View</span></span>
+      <span class="lx-proof-copy">
+        <span class="lx-label">{kicker}</span>
+        <strong class="lx-h3">{title}</strong>
+        <span class="lx-proof-body">{body}</span>
+        <span class="lx-link">{link}<svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </a>
+  </div>
+</section>

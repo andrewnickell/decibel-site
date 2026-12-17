@@ -1,0 +1,75 @@
+---
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Route from '../components/lx/Route.astro';
+import Statement from '../components/lx/Statement.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Proof from '../components/lx/Proof.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
+
+const faq = [
+  { q: 'Do you work with businesses outside Pocatello?', a: 'Yes. Blackfoot is about twenty-five minutes up I-15 from the studio, so meeting at your shop is easy. Day-to-day review happens over a shared preview link.' },
+  { q: 'I’m based in Pocatello but work in Blackfoot. Do I need a Blackfoot page?', a: 'If you regularly take jobs there, yes. A page that says what you do in Blackfoot and shows work from Bingham County helps you appear in searches from there, and reassures customers you’ll make the drive.' },
+  { q: 'Can the site change for busy seasons?', a: 'Yes. Whether your rush is spring planting, harvest or fair week in September, we can plan seasonal banners, hours and offers so the site is ready before the rush, not halfway through it.' },
+  { q: 'We already get most work by word of mouth. Why bother?', a: 'Because people check you out after the referral. A clear, current site with your phone number, services and recent work turns a recommendation into a call instead of a shrug.' },
+];
+---
+<Landing
+  title="Blackfoot Web Design for Bingham County Businesses | Decibel Development"
+  description="Websites and local search for Blackfoot, Idaho businesses. Built to confirm the referral, show real Bingham County work and make calling you easy."
+  path="blackfoot-web-design"
+  cta="/?service=design#contact"
+  service={{ name: 'Blackfoot Web Design', type: 'Web design', area: 'Blackfoot, Idaho' }}
+  faq={faq}
+>
+  <Hero
+    eyebrow="Web design / Blackfoot, Idaho"
+    lines={['Built for', 'Blackfoot.']}
+    em={1}
+    lede="Websites for Bingham County businesses: farm services, trades, shops, nonprofits and the crews that drive between Blackfoot, Shelley and Pocatello."
+    meta={['43.19° N, 112.34° W', 'About 25 minutes up I-15', 'Bingham County']}
+  />
+  <Route
+    label="Where you work"
+    title="One stretch of I-15."
+    body="Plenty of Blackfoot businesses serve customers in both directions. Your site should say plainly how far you’ll travel, and for what kind of job."
+    stops={[
+      { name: 'Pocatello', note: 'The studio' },
+      { name: 'Fort Hall', note: 'On the way' },
+      { name: 'Blackfoot', note: 'You are here' },
+      { name: 'Shelley', note: 'North on I-15' },
+      { name: 'Idaho Falls', note: 'About 50 min from the studio' },
+    ]}
+    here={2}
+  />
+  <Statement
+    label="How Blackfoot hires"
+    text="In a town where everyone already knows a guy, your website isn’t there to introduce you. It’s there to confirm the referral: that you’re still in business, that you do this kind of job, and that calling you is easy."
+  />
+  <Chapters
+    label="What we build"
+    title="Three things a Blackfoot site has to do."
+    items={[
+      { title: 'Pass the referral check.', body: 'Name, phone number, services and the towns you cover, all visible before the first scroll. Someone who heard your name at church or the feed store should be able to call you in ten seconds.' },
+      { title: 'Show real local work.', body: 'Photos of jobs in Bingham County beat any stock image. Customers recognise the landscape, sometimes even the property, and that does more than any claim you could write.' },
+      { title: 'Be ready for the busy weeks.', body: 'Planting, harvest, and the Eastern Idaho State Fair each September all change what people need from you. Hours, offers and banners go up before the rush, not after.' },
+    ]}
+  />
+  <Proof
+    href="/kendell"
+    src="/kendell/aerial.webp"
+    alt="Aerial view of a landscaped estate from the Kendell Landscaping portfolio"
+    kicker="Case study / Kendell Landscaping"
+    title="One crew, Pocatello to Idaho Falls."
+    body="A Southern Idaho landscaping crew whose routes run the length of this stretch of I-15. One site sells mowing, installs and snow removal, with a phone number never more than a thumb away."
+    link="Explore the Kendell project"
+  />
+  <Faq items={faq} />
+  <Closer
+    title="Make the referral count."
+    body="Tell me what you do and how far you’ll drive for it. I’ll show you what someone sees when they look you up after hearing your name."
+    href="/?service=design#contact"
+    label="Start a project"
+  />
+</Landing>

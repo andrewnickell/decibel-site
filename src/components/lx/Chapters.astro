@@ -1,0 +1,24 @@
+---
+/** Sticky heading and live counter on the left; numbered items scroll past on the right. */
+interface Props { label: string; title: string; items: { title: string; body: string }[]; tone?: 'paper' | 'night' }
+const { label, title, items, tone = 'paper' } = Astro.props;
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+<section class:list={['lx-chapters', tone === 'paper' ? 'light' : 'lx-night']} data-chapters>
+  <div class="wrap lx-chapters-grid">
+    <div class="lx-chapters-head">
+      <p class="lx-label" data-reveal>{label}</p>
+      <h2 class="lx-h2" data-reveal>{title}</h2>
+      <p class="lx-counter" aria-hidden="true"><span data-count>01</span><i></i>{pad(items.length)}</p>
+    </div>
+    <ol class="lx-chapters-list">
+      {items.map((it, i) => (
+        <li data-reveal data-chapter={i + 1}>
+          <span class="lx-num">{pad(i + 1)}</span>
+          <h3>{it.title}</h3>
+          <p>{it.body}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

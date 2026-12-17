@@ -1,0 +1,31 @@
+---
+import Landing from '../layouts/Landing.astro';
+const paths = [
+  ['/', 'Home', 'Start over'],
+  ['/#work', 'Our work', 'Case studies'],
+  ['/field-notes', 'Field notes', 'Guides & costs'],
+  ['/#contact', 'Get in touch', 'Start a project'],
+];
+---
+<Landing title="Page not found | Decibel Development" description="This page doesn’t exist. Head back to Decibel Development." path="404" noindex>
+  <section class="lx-hero lx-lost">
+    <div class="lx-hero-glow" aria-hidden="true"></div>
+    <div class="wrap lx-hero-grid">
+      <p class="lx-eyebrow lx-rise" style="--d:0"><i class="lx-dot" aria-hidden="true"></i>Error 404</p>
+      <h1 class="lx-display">
+        <span class="lx-line"><span class="lx-rise" style="--d:1">No signal</span></span>
+        <span class="lx-line"><span class="lx-rise lx-em" style="--d:2">here.</span></span>
+      </h1>
+      <div class="lx-rise" style="--d:3">
+        <svg class="lx-flat" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 60H520l18-34 22 68 20-52 14 18H1200" opacity=".18"/>
+          <path class="blip" d="M0 60H520l18-34 22 68 20-52 14 18H1200"/>
+        </svg>
+        <p class="lx-lede" style="grid-column:auto;margin-top:24px">The page you’re after has moved or never existed. One of these should get you back on frequency.</p>
+      </div>
+      <ul class="lx-paths lx-rise" style="--d:4">
+        {paths.map(([href, title, note]) => <li><a href={href}><small>{note}</small><strong>{title}</strong></a></li>)}
+      </ul>
+    </div>
+  </section>
+</Landing>

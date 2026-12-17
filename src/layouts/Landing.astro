@@ -1,0 +1,82 @@
+---
+/**
+ * Layout for the editorial landing pages (towns, trades, 404).
+ * Pages compose sections from src/components/lx/ in their own order, so each page reads
+ * differently while sharing one type scale, spacing rhythm and set of micro-interactions.
+ *
+ * Props:
+ *  title, description – <title> and meta description (also used for og/twitter)
+ *  path     – clean path without leading slash, e.g. "chubbuck-web-design" ('' for home)
+ *  image    – og:image path under the site root (default /og/home.jpg)
+ *  cta      – where header "Get in touch" points
+ *  service  – { name, type, area } for Service JSON-LD (omit for no Service block)
+ *  faq      – [{ q, a }] for FAQPage JSON-LD (render the same list with <Faq>)
+ *  accent   – 'signal' | 'coral' page accent
+ *  noindex  – for the 404 page
+ *  schema   – extra JSON-LD nodes (e.g. CreativeWork for case studies)
+ */
+import Sprite from '../components/Sprite.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string; description: string; path: string; image?: string; cta?: string;
+  service?: { name: string; type: string; area: string };
+  faq?: { q: string; a: string }[]; accent?: 'signal' | 'coral'; noindex?: boolean; schema?: Record<string, unknown>[];
+}
+const { title, description, path, image = '/og/home.jpg', cta = '/#contact', service, faq = [], accent = 'signal', noindex = false, schema = [] } = Astro.props;
+const site = 'https://decibeldevelopment.com';
+const url = `${site}/${path}`;
+const graph: any[] = [...schema];
+if (service) graph.push({
+  '@type': 'Service', name: service.name, serviceType: service.type, areaServed: service.area, url, description,
+  provider: { '@type': 'ProfessionalService', '@id': `${site}/#org`, name: 'Decibel Development', url: `${site}/`, telephone: '+1-208-417-1767',
+    address: { '@type': 'PostalAddress', addressLocality: 'Pocatello', addressRegion: 'ID', addressCountry: 'US' } },
+});
+if (faq.length) graph.push({ '@type': 'FAQPage', mainEntity: faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+if (!noindex) graph.push({ '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: 'Decibel Development', item: `${site}/` },
+  { '@type': 'ListItem', position: 2, name: service?.name ?? title, item: url },
+] });
+const ld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{title}</title>
+<meta name="description" content={description}>
+{noindex ? <meta name="robots" content="noindex"> : <link rel="canonical" href={url}>}
+<meta name="theme-color" content="#071D23">
+<script is:inline>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Decibel Development">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={url}>
+<meta property="og:image" content={`${site}${image}`}>
+<meta name="twitter:card" content="summary_large_image">
+{graph.length > 0 && <script is:inline type="application/ld+json" set:html={ld}></script>}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/services.css">
+<link rel="stylesheet" href="/navigation.css">
+<link rel="stylesheet" href="/landing.css">
+<script is:inline defer src="/navigation.js"></script>
+<script is:inline defer src="/landing.js"></script>
+<script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6fcd7f223a884fbdbdab51979fb07bb8"}'></script>
+</head>
+<body class="lx" data-accent={accent}>
+<Sprite />
+<a class="skip" href="#main">Skip to content</a>
+<Header cta={cta} />
+<main id="main">
+  <slot />
+</main>
+<Footer />
+</body>
+</html>

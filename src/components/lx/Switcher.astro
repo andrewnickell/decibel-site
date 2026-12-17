@@ -1,0 +1,30 @@
+---
+/** Segmented control with a sliding indicator; each tab swaps a panel. Works as plain stacked content without JS. */
+interface Props { id: string; label: string; title: string; intro?: string; tabs: { tab: string; title: string; body: string; points?: string[]; image?: { src: string; alt: string } }[] }
+const { id, label, title, intro, tabs } = Astro.props;
+---
+<section class="lx-switch lx-night" data-switch>
+  <div class="wrap">
+    <div class="lx-switch-head">
+      <p class="lx-label" data-reveal>{label}</p>
+      <h2 class="lx-h2" data-reveal>{title}</h2>
+      {intro && <p class="lx-intro" data-reveal>{intro}</p>}
+    </div>
+    <div class="lx-tabs" role="tablist" aria-label={title} data-reveal>
+      <i class="lx-tabs-ink" aria-hidden="true"></i>
+      {tabs.map((t, i) => <button type="button" role="tab" id={`${id}-t${i}`} aria-controls={`${id}-p${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{t.tab}</button>)}
+    </div>
+    <div class="lx-panels">
+      {tabs.map((t, i) => (
+        <div class="lx-panel" role="tabpanel" id={`${id}-p${i}`} aria-labelledby={`${id}-t${i}`} hidden={i !== 0}>
+          <h3>{t.title}</h3>
+          <div>
+            <p>{t.body}</p>
+            {t.points && <ul>{t.points.map((p) => <li>{p}</li>)}</ul>}
+          </div>
+          {t.image && <div class="lx-panel-img"><img src={t.image.src} alt={t.image.alt} loading="lazy" decoding="async"></div>}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

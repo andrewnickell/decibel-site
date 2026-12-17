@@ -1,0 +1,24 @@
+---
+/** Full-height opening. `lines` are set one per row and rise in on load; `em` marks the line in the accent colour. */
+interface Props { eyebrow: string; lines: string[]; em?: number; lede: string; meta?: string[]; image?: { src: string; alt: string } }
+const { eyebrow, lines, em = -1, lede, meta = [], image } = Astro.props;
+---
+<section class:list={['lx-hero', { 'has-image': image }]}>
+  <div class="lx-hero-glow" aria-hidden="true"></div>
+  <div class="wrap lx-hero-grid">
+    <p class="lx-eyebrow lx-rise" style="--d:0"><i class="lx-dot" aria-hidden="true"></i>{eyebrow}</p>
+    <h1 class="lx-display">
+      {lines.map((l, i) => <span class="lx-line"><span class:list={['lx-rise', { 'lx-em': i === em }]} style={`--d:${i + 1}`}>{l}</span></span>)}
+    </h1>
+    <div class="lx-hero-foot">
+      <p class="lx-lede lx-rise" style={`--d:${lines.length + 1}`}>{lede}</p>
+      {image && <figure class="lx-hero-img lx-rise" style={`--d:${lines.length + 2}`}><img src={image.src} alt={image.alt} fetchpriority="high"></figure>}
+    </div>
+    {meta.length > 0 && (
+      <ul class="lx-meta lx-rise" style={`--d:${lines.length + 2}`}>
+        {meta.map((m) => <li>{m}</li>)}
+        <li class="lx-cue" aria-hidden="true"><span>Scroll</span><i></i></li>
+      </ul>
+    )}
+  </div>
+</section>

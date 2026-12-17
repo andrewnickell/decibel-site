@@ -1,0 +1,18 @@
+---
+/** Closing call to action: big question, magnetic button, phone as the quiet alternative. */
+interface Props { title: string; body: string; href: string; label: string }
+const { title, body, href, label } = Astro.props;
+---
+<section class="lx-closer lx-night">
+  <div class="lx-hero-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="lx-display lx-closer-title" data-reveal>{title}</h2>
+    <div class="lx-closer-foot" data-reveal>
+      <p>{body}</p>
+      <div class="lx-closer-actions">
+        <a class="lx-magnet" href={href}><span>{label}</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="lx-link" href="tel:+12084171767">or call (208) 417-1767</a>
+      </div>
+    </div>
+  </div>
+</section>

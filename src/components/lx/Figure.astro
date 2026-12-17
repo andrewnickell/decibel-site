@@ -1,0 +1,9 @@
+---
+/** Wide image that opens from an inset frame as it scrolls into view. */
+interface Props { src: string; alt: string; caption?: string }
+const { src, alt, caption } = Astro.props;
+---
+<figure class="lx-figure" data-open>
+  <div class="lx-figure-frame"><img src={src} alt={alt} loading="lazy" decoding="async"></div>
+  {caption && <figcaption class="wrap lx-label">{caption}</figcaption>}
+</figure>

@@ -1,0 +1,18 @@
+---
+/** Screenshot in a quiet browser frame that settles into place as it scrolls in.
+ *  Pass one shot for a wide frame or two for a side-by-side pair; `phone` renders a phone frame. */
+interface Shot { src: string; alt: string; url?: string; phone?: boolean }
+interface Props { shots: Shot[]; caption?: string; tone?: 'paper' | 'night' }
+const { shots, caption, tone = 'night' } = Astro.props;
+---
+<figure class:list={['lx-screens', tone === 'paper' ? 'light' : 'lx-night', { 'is-duo': shots.length > 1 }]} data-open>
+  <div class="wrap lx-screens-row">
+    {shots.map((s) => (
+      <div class:list={['lx-screen', { 'is-phone': s.phone }]}>
+        {!s.phone && <div class="lx-screen-bar" aria-hidden="true"><i></i><i></i><i></i>{s.url && <span>{s.url}</span>}</div>}
+        <img src={s.src} alt={s.alt} loading="lazy" decoding="async">
+      </div>
+    ))}
+  </div>
+  {caption && <figcaption class="wrap lx-label">{caption}</figcaption>}
+</figure>

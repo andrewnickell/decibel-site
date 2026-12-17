@@ -1,0 +1,76 @@
+---
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Figure from '../components/lx/Figure.astro';
+import Switcher from '../components/lx/Switcher.astro';
+import Statement from '../components/lx/Statement.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Proof from '../components/lx/Proof.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
+
+const faq = [
+  { q: 'We do lawn care and snow removal. One site or two?', a: 'One. Kendell Landscaping sells mowing, installs and snow removal from a single site that shifts its emphasis with the season, so neither half of the business gets buried.' },
+  { q: 'Can I update photos myself?', a: 'Send them over any time and we’ll crop, caption and add them. If you’d rather post projects yourself, we’ll set up the simplest way to do that for your site.' },
+  { q: 'What should the estimate form ask?', a: 'Town, the type of work, rough size of the yard or project and timing. Photos help on installs but stay optional, because a required upload is where many homeowners give up.' },
+  { q: 'How do landscapers show up in the map results?', a: 'A complete Google Business Profile with the right categories, steady reviews that mention the work, and a website with a page for each service you want more of. We set up all three.' },
+];
+---
+<Landing
+  title="Landscaping Company Websites in Idaho | Decibel Development"
+  description="Websites for Idaho landscapers and snow removal crews. One site that follows the seasons, shows real yards and turns proud homeowners into estimate requests."
+  path="landscaping-websites"
+  image="/og/kendell.jpg"
+  cta="/?service=design#contact"
+  service={{ name: 'Landscaping Company Websites', type: 'Web design', area: 'Southeastern Idaho' }}
+  faq={faq}
+>
+  <Hero
+    eyebrow="Websites for landscapers"
+    lines={['Four seasons.', 'One site that', 'keeps up.']}
+    em={0}
+    lede="For Idaho landscaping and snow removal crews whose work changes every few months, and whose website should change with it."
+    meta={['Case study: Kendell Landscaping', 'Lawn care to snow removal', 'Southern Idaho']}
+  />
+  <Figure src="/kendell/aerial.webp" alt="Aerial view of a landscaped estate with a winding drive, from the Kendell Landscaping portfolio" caption="Kendell Landscaping / Southern Idaho" />
+  <Switcher
+    id="seasons"
+    label="The landscaping year"
+    title="Lead with what people are searching for now."
+    tabs={[
+      { tab: 'Spring', title: 'Cleanups and fresh starts.', body: 'The phones light up when the snow melts. Spring cleanups, sprinkler start-ups and new installs should be the first thing a visitor sees.', points: ['Cleanup and start-up booking up front', 'Install projects with before-and-after photos', 'Clear dates for when your schedule fills'] },
+      { tab: 'Summer', title: 'Routes and big projects.', body: 'Weekly maintenance fills the routes while design-build work fills the calendar. The site sells both without mixing them up.', points: ['Maintenance plans explained simply', 'Hardscape and sod projects by type', 'Service areas mapped to routes'] },
+      { tab: 'Fall', title: 'Last call before winter.', body: 'Aeration, leaf cleanups and sprinkler blowouts all have a deadline. A little urgency on the page is honest here.', points: ['Blowout and aeration booking', 'A reminder that snow contracts are open', 'Next year’s projects on the calendar'] },
+      { tab: 'Winter', title: 'Plowed before the school run.', body: 'Half the year in Idaho is snow. Snow and ice service gets equal weight, so commercial lots and homeowners find it in seconds.', points: ['Snow and ice service front and centre', 'Commercial contracts and storm response', 'Spring project planning for early birds'] },
+    ]}
+  />
+  <Statement
+    label="What homeowners notice"
+    text="Nobody hires a landscaper from a list of services. They hire the crew whose yards look like the one they want, from a site that feels as well kept as the work."
+  />
+  <Chapters
+    label="What we build"
+    title="Sites that look after themselves."
+    items={[
+      { title: 'Your own footage, no stock lawns.', body: 'Drone shots, finished patios, a crew on the job. Real Idaho yards persuade far better than a perfect stock lawn from somewhere it never snows.' },
+      { title: 'A portfolio sorted by project.', body: 'Retaining walls with retaining walls, sod with sod. Someone planning a patio sees patios first, not your whole camera roll.' },
+      { title: 'A phone number a thumb away.', body: 'On every screen, at every scroll position. Kendell’s goal was simple: turn a yard-proud homeowner into a free estimate request.' },
+    ]}
+  />
+  <Proof
+    href="/kendell"
+    src="/kendell/snow.webp"
+    alt="Winter services from the Kendell Landscaping project"
+    kicker="Case study / Kendell Landscaping"
+    title="One site, both seasons."
+    body="A Southern Idaho crew working yards since 2015, from weekly mowing to retaining walls and snow removal. We designed and hand-coded a site that sells summer and winter without feeling like two businesses stapled together."
+    link="Explore the Kendell project"
+  />
+  <Faq items={faq} />
+  <Closer
+    title="Make your site look as good as your yards."
+    body="Send a few photos of your best work and the towns you cover. I’ll sketch how your site should change from spring to snow."
+    href="/?service=design#contact"
+    label="Start a project"
+  />
+</Landing>

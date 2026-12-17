@@ -1,0 +1,89 @@
+---
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Screen from '../components/lx/Screen.astro';
+import Statement from '../components/lx/Statement.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Switcher from '../components/lx/Switcher.astro';
+import Proof from '../components/lx/Proof.astro';
+import Closer from '../components/lx/Closer.astro';
+
+const site = 'https://decibeldevelopment.com';
+---
+<Landing
+  title="Bingham Arts Council Case Study: Nonprofit Website & Admin | Decibel Development"
+  description="How Decibel built a new website and volunteer-friendly admin for the Bingham Arts Council in Blackfoot, Idaho: events, a member directory, memberships, giving and a newsletter in one place."
+  path="bingham-arts"
+  image="/bingham/home.webp"
+  cta="/?service=design#contact"
+  noindex
+  schema={[{
+    '@type': 'CreativeWork', '@id': `${site}/bingham-arts#work`, name: 'Bingham Arts Council Case Study', url: `${site}/bingham-arts`,
+    description: 'A new website and admin for the Bingham Arts Council in Blackfoot, Idaho.',
+    creator: { '@id': `${site}/#org` }, about: { '@type': 'Organization', name: 'Bingham Arts Council', address: { '@type': 'PostalAddress', addressLocality: 'Blackfoot', addressRegion: 'ID' } },
+  }]}
+>
+  <Hero
+    eyebrow="Case study / Bingham Arts Council"
+    lines={['Built for the', 'volunteers who', 'keep art alive.']}
+    em={2}
+    lede="A new website and admin for the Bingham Arts Council in Blackfoot: events, a directory of working artists, memberships and giving, all run by the volunteers who run the council."
+    meta={['Nonprofit / Visual arts', 'Blackfoot, Idaho', 'Website, admin & migration']}
+  />
+  <Screen shots={[{ src: '/bingham/home.webp', alt: 'Bingham Arts Council home page: a painter working outdoors by a river under the headline “Help art thrive in Bingham County.”' }]} caption="Home / a plein air painter, the council’s own kind of work" />
+  <Statement
+    label="The brief"
+    text="Arts councils run on volunteer evenings. Every hour spent wrestling a website is an hour not spent hanging a show. The public site had to make people want to show up, and the admin had to take care of everything else."
+  />
+  <Chapters
+    label="What the public sees"
+    title="A county’s art scene, in one place."
+    items={[
+      { title: 'An events calendar that becomes an archive.', body: 'Exhibitions, workshops and festivals, filterable by kind, with registration and capacity where it matters: the plein air workshop with Keith Bond was capped at twenty easels. Finished events move to a past list and photo archive instead of disappearing.' },
+      { title: 'A directory of working artists.', body: 'Members get a public profile with their medium, town, portfolio and statement. Each member chooses whether to appear, so the directory only shows people who want to be found.' },
+      { title: 'Membership, giving and thanks.', body: 'Annual membership with its perks spelled out, donations to specific funds, sponsorship levels, and sponsors from Bingham Healthcare to the Blackfoot Candy Jar thanked on the home page.' },
+    ]}
+  />
+  <Screen
+    tone="paper"
+    shots={[
+      { src: '/bingham/events.webp', alt: 'Bingham Arts Council events page listing the Holiday Art Show & Sale' },
+      { src: '/bingham/directory.webp', alt: 'Member directory of working artists of Southeastern Idaho, with portfolio thumbnails' },
+    ]}
+    caption="Events and the member directory"
+  />
+  <Switcher
+    id="admin"
+    label="What volunteers see"
+    title="An admin built for people with day jobs."
+    intro="Every task a volunteer does, in one calm dashboard. No plugins to update, no spreadsheets to reconcile."
+    tabs={[
+      { tab: 'Dashboard', title: 'Everything at a glance.', body: 'Upcoming events, registrations, active members and donations on one screen, with one-click CSV exports of members and donors for mailing tools.', image: { src: '/bingham/admin-dashboard.webp', alt: 'Admin dashboard showing upcoming events, registrations, active members and donations, with CSV export buttons' } },
+      { tab: 'Members', title: 'Every member, every expiry date.', body: 'Membership status, expiry, directory visibility and roles in one table. An importer brings members across from the old WordPress site, so nobody retypes a list.', image: { src: '/bingham/admin-members.webp', alt: 'Members table with membership status, expiry dates, directory toggles and roles; names blurred for privacy' } },
+      { tab: 'Events', title: 'Draft, publish, archive.', body: 'Create an event, set a capacity, publish when it’s ready and archive it when it’s over. Drafts stay hidden from the public site until someone presses publish.', image: { src: '/bingham/admin-events.webp', alt: 'Events admin listing exhibitions, workshops and festivals with published, draft and archived states' } },
+      { tab: 'And the rest', title: 'Messages, newsletter, audit log.', body: 'Contact and volunteer inquiries land in one inbox. Newsletter subscribers, campaigns and templates sit beside them, and an audit log records who changed what.', points: ['Volunteer sign-ups arrive tagged and ready to answer', 'Subscribers from the footer and event sign-ups in one list', 'A record that survives when board members change'] },
+    ]}
+  />
+  <Screen
+    shots={[
+      { src: '/bingham/membership.webp', alt: 'Membership page: become a member and bring art to life' },
+      { src: '/bingham/mobile-home.webp', alt: 'Bingham Arts Council home page on a phone', phone: true },
+    ]}
+    caption="Membership on desktop, the home page on a phone"
+  />
+  <Proof
+    href="/blackfoot-web-design"
+    src="/bingham/events.webp"
+    alt="Bingham Arts Council events page"
+    kicker="Working in Blackfoot"
+    title="Web design for Bingham County."
+    body="The same care, for Blackfoot businesses: farm services, trades, shops and the crews that drive between Blackfoot, Shelley and Pocatello."
+    link="Web design in Blackfoot"
+  />
+  <Closer
+    title="Run on volunteer hours?"
+    body="Nonprofits, clubs and councils: tell me which jobs eat your volunteers’ evenings. Most of them can be handled by the website."
+    href="/?service=design#contact"
+    label="Start a conversation"
+  />
+</Landing>

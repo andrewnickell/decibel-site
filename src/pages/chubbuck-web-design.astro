@@ -1,0 +1,73 @@
+---
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Statement from '../components/lx/Statement.astro';
+import Rings from '../components/lx/Rings.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Proof from '../components/lx/Proof.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
+
+const faq = [
+  { q: 'Is Chubbuck a separate market from Pocatello?', a: 'For search, mostly not. People cross the city line all day, and Google ranks by distance from the searcher, not by city limits. A Chubbuck address helps with searches in Chubbuck. Strong service pages and reviews carry you across the whole area.' },
+  { q: 'Can we meet in person?', a: 'Yes. The studio is in Pocatello, about ten minutes away, so a kickoff at your shop or over coffee is easy. Most of the review after that happens over a shared preview link.' },
+  { q: 'Do you only build websites?', a: 'No. Most Chubbuck clients need the website and their Google Business Profile working together, and some add Google Ads or social posting. We start with whatever will bring in calls soonest.' },
+  { q: 'What do you need from me to start?', a: 'A list of the services you want more of, the area you cover, a handful of real photos and twenty minutes to talk about your best customers. Copy and structure come from that conversation.' },
+];
+---
+<Landing
+  title="Chubbuck Web Design & Local SEO | Decibel Development"
+  description="Websites and Google Business Profiles for Chubbuck, Idaho businesses. Designed to win the “near me” search on Yellowstone Avenue and across the Pocatello line."
+  path="chubbuck-web-design"
+  cta="/?service=design#contact"
+  service={{ name: 'Chubbuck Web Design & Local SEO', type: 'Web design', area: 'Chubbuck, Idaho' }}
+  faq={faq}
+>
+  <Hero
+    eyebrow="Web design & local SEO / Chubbuck, Idaho"
+    lines={['Chubbuck,', 'found first.']}
+    em={1}
+    lede="Websites and Google profiles for Chubbuck businesses that want the call before the shop across the city line gets it."
+    meta={['42.92° N, 112.47° W', 'Ten minutes from the studio', 'Bannock County']}
+  />
+  <Statement
+    label="The short version"
+    text="Chubbuck and Pocatello share streets, customers and a search results page. When someone on Yellowstone Avenue searches “near me,” Google doesn’t check where the city limit sits. It checks who is close, who is relevant and who looks trusted."
+  />
+  <Rings
+    label="How local search works"
+    title="“Near me” is a radius, not a city."
+    body="Google ranks local results on three things. You can’t move your shop, but you can make the other two hard to miss."
+    center="Someone searching on Yellowstone Ave"
+    rings={[
+      { title: 'Relevance', body: 'Your services, named the way people actually search for them, each with its own page.' },
+      { title: 'Distance', body: 'A real address or a clearly drawn service area, consistent everywhere your business is listed.' },
+      { title: 'Prominence', body: 'Reviews that mention the job, local links and a profile that’s kept current.' },
+    ]}
+  />
+  <Chapters
+    label="What we build"
+    title="Three things every Chubbuck site gets right."
+    items={[
+      { title: 'It works on a phone in a parking lot.', body: 'Most local searches happen on a phone, often in a hurry. The page loads fast on a weak signal, and the number to call sits at the top where a thumb can reach it.' },
+      { title: 'One page for each service.', body: 'A single “Services” page can’t rank for ten different searches. Each service you want more of gets its own page, written the way customers describe the problem.' },
+      { title: 'A Google profile that matches.', body: 'Categories, hours, photos and services on your Business Profile line up with the website, so Google trusts both. Then we make asking for reviews part of your routine.' },
+    ]}
+  />
+  <Proof
+    href="/pawfect"
+    src="/pawfect/hero.webp"
+    alt="A freshly groomed dog at Pawfect Shine in Pocatello"
+    kicker="Case study / Local SEO & ads"
+    title="A new groomer, found by dog owners nearby."
+    body="A brand-new salon starts with no search history at all. Local SEO and tightly targeted ads helped Pawfect Shine get found by nearby dog owners, and booked."
+    link="Read the Pawfect Shine story"
+  />
+  <Faq items={faq} />
+  <Closer
+    title="Be the first call in Chubbuck."
+    body="Tell me what you do and where you do it. I’ll show you what’s keeping you out of the map results, and how long it’ll take to fix."
+    href="/?service=design#contact"
+    label="Start a project"
+  />
+</Landing>
