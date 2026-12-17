@@ -8,7 +8,7 @@ const { id, label, title, intro, tabs } = Astro.props;
     <div class="lx-switch-head">
       <p class="lx-label" data-reveal>{label}</p>
       <h2 class="lx-h2" data-reveal>{title}</h2>
-      {intro && <p class="lx-intro" data-reveal>{intro}</p>}
+      {intro && <p class="lx-intro" data-reveal set:html={intro} />}
     </div>
     <div class="lx-tabs" role="tablist" aria-label={title} data-reveal>
       <i class="lx-tabs-ink" aria-hidden="true"></i>
@@ -19,7 +19,7 @@ const { id, label, title, intro, tabs } = Astro.props;
         <div class="lx-panel" role="tabpanel" id={`${id}-p${i}`} aria-labelledby={`${id}-t${i}`} hidden={i !== 0}>
           <h3>{t.title}</h3>
           <div>
-            <p>{t.body}</p>
+            <p set:html={t.body} />
             {t.points && <ul>{t.points.map((p) => <li>{p}</li>)}</ul>}
           </div>
           {t.image && <div class="lx-panel-img"><img src={t.image.src} alt={t.image.alt} loading="lazy" decoding="async"></div>}

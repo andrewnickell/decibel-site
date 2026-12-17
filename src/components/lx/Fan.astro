@@ -1,0 +1,11 @@
+---
+/** Three photos fanned like prints on a table; they spread apart on hover. */
+interface Props { photos: { src: string; alt: string }[]; caption?: string }
+const { photos, caption } = Astro.props;
+---
+<figure class="lx-fan lx-night">
+  <div class="lx-fan-stack" data-reveal>
+    {photos.map((p, i) => <img src={p.src} alt={p.alt} style={`--i:${i - (photos.length - 1) / 2}`} loading="lazy" decoding="async">)}
+  </div>
+  {caption && <figcaption class="lx-label">{caption}</figcaption>}
+</figure>

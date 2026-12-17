@@ -1,0 +1,15 @@
+---
+/** Copy on the left, a form (passed as the default slot) on the right, on paper. Load /brief.js on the page. */
+interface Props { id?: string; label: string; title: string; body: string }
+const { id, label, title, body } = Astro.props;
+---
+<section class="lx-formsec light" id={id}>
+  <div class="wrap lx-formsec-grid">
+    <div class="lx-formsec-copy">
+      <p class="lx-label" data-reveal>{label}</p>
+      <h2 class="lx-h2" data-reveal>{title}</h2>
+      <p class="lx-intro" data-reveal set:html={body} />
+    </div>
+    <div class="lx-formsec-form" data-reveal><slot /></div>
+  </div>
+</section>

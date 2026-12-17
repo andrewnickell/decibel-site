@@ -1,18 +1,19 @@
 ---
 /** Full-height opening. `lines` are set one per row and rise in on load; `em` marks the line in the accent colour. */
-interface Props { eyebrow: string; lines: string[]; em?: number; lede: string; meta?: string[]; image?: { src: string; alt: string } }
-const { eyebrow, lines, em = -1, lede, meta = [], image } = Astro.props;
+interface Props { eyebrow: string; lines: string[]; em?: number; lede: string; meta?: string[]; image?: { src: string; alt: string; credit?: { href: string; label: string } }; query?: string }
+const { eyebrow, lines, em = -1, lede, meta = [], image, query } = Astro.props;
 ---
 <section class:list={['lx-hero', { 'has-image': image }]}>
   <div class="lx-hero-glow" aria-hidden="true"></div>
   <div class="wrap lx-hero-grid">
     <p class="lx-eyebrow lx-rise" style="--d:0"><i class="lx-dot" aria-hidden="true"></i>{eyebrow}</p>
+    {query && <p class="lx-query lx-rise" style={`--d:0;--chars:${query.length}`} aria-label={`Search: ${query}`}><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span aria-hidden="true">{query}</span></p>}
     <h1 class="lx-display">
       {lines.map((l, i) => <span class="lx-line"><span class:list={['lx-rise', { 'lx-em': i === em }]} style={`--d:${i + 1}`}>{l}</span></span>)}
     </h1>
     <div class="lx-hero-foot">
       <p class="lx-lede lx-rise" style={`--d:${lines.length + 1}`}>{lede}</p>
-      {image && <figure class="lx-hero-img lx-rise" style={`--d:${lines.length + 2}`}><img src={image.src} alt={image.alt} fetchpriority="high"></figure>}
+      {image && <figure class="lx-hero-img lx-rise" style={`--d:${lines.length + 2}`}><img src={image.src} alt={image.alt} fetchpriority="high">{image.credit && <figcaption><a href={image.credit.href} rel="noopener">{image.credit.label} ↗</a></figcaption>}</figure>}
     </div>
     {meta.length > 0 && (
       <ul class="lx-meta lx-rise" style={`--d:${lines.length + 2}`}>

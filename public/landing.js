@@ -84,6 +84,19 @@
     addEventListener('resize', () => place(tabs.find((t) => t.getAttribute('aria-selected') === 'true')));
   });
 
+  // Calculator: two sliders → spend per inquiry.
+  $$('[data-calc]').forEach((c) => {
+    const get = (k) => c.querySelector(`[data-in="${k}"]`), out = (k) => c.querySelector(`[data-out="${k}"]`);
+    const fill = (i) => i.style.setProperty('--fill', ((i.value - i.min) / (i.max - i.min)) * 100 + '%');
+    const run = () => {
+      const p = +get('profit').value, r = +get('ratio').value;
+      out('profit').textContent = '$' + p; out('ratio').textContent = r;
+      out('result').textContent = '$' + Math.floor(p / r);
+      fill(get('profit')); fill(get('ratio'));
+    };
+    c.addEventListener('input', run); run();
+  });
+
   if (!fine || reduce) return;
 
   // Proof card: "View" disc follows the cursor over the image.

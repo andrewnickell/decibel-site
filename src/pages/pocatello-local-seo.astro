@@ -1,210 +1,95 @@
 ---
-import Sprite from '../components/Sprite.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Price from '../components/lx/Price.astro';
+import Proof from '../components/lx/Proof.astro';
+import Faq from '../components/lx/Faq.astro';
+import FormSection from '../components/lx/FormSection.astro';
+
+const faq = [
+  { q: 'What’s in the free check?', a: 'Send your business name and town. I’ll look up your listing, search for your service and try to book from my phone. You’ll get three recommendations by email. No login or sales call needed.' },
+  { q: 'Can I keep my current website?', a: 'Yes. I’ll check what we can edit before you sign up. If another developer handles updates, I can send them the changes. Their fees are separate.' },
+  { q: 'Does this include ads?', a: 'The plan covers one location and existing pages. Paid campaigns, additional locations and new pages are quoted separately.' },
+];
 ---
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Local SEO in Pocatello | Decibel Development</title>
-<meta name="description" content="Get found on Google Maps and turn local searches into calls and bookings. Local SEO for Pocatello and Chubbuck businesses, with a free profile check.">
-<link rel="canonical" href="https://decibeldevelopment.com/pocatello-local-seo">
-<meta name="author" content="Andrew Nickell">
-<meta name="theme-color" content="#071D23">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Decibel Development">
-<meta property="og:title" content="Local SEO in Pocatello | Decibel Development">
-<meta property="og:description" content="Get found on Google Maps and turn local searches into calls and bookings. Local SEO for Pocatello and Chubbuck businesses, with a free profile check.">
-<meta property="og:url" content="https://decibeldevelopment.com/pocatello-local-seo">
-<meta property="og:image" content="https://decibeldevelopment.com/og/home.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script is:inline type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "Local SEO in Pocatello",
-      "url": "https://decibeldevelopment.com/pocatello-local-seo",
-      "serviceType": "Local search engine optimization",
-      "areaServed": [
-        "Pocatello, Idaho",
-        "Chubbuck, Idaho"
-      ],
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://decibeldevelopment.com/#org",
-        "name": "Decibel Development",
-        "url": "https://decibeldevelopment.com/"
-      },
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Monthly",
-          "price": "200",
-          "priceCurrency": "USD",
-          "description": "Month-to-month local SEO for one location.",
-          "url": "https://decibeldevelopment.com/pocatello-local-seo#pricing"
-        },
-        {
-          "@type": "Offer",
-          "name": "Annual",
-          "price": "1788",
-          "priceCurrency": "USD",
-          "description": "One upfront annual payment, equivalent to $149 per month.",
-          "url": "https://decibeldevelopment.com/pocatello-local-seo#pricing"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What’s in the free check?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Send your business name and town. I’ll look up your listing, search for your service and try to book from my phone. You’ll get three recommendations by email. No login or sales call needed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I keep my current website?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. I’ll check what we can edit before you sign up. If another developer handles updates, I can send them the changes. Their fees are separate."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does this include ads?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The plan covers one location and existing pages. Paid campaigns, additional locations and new pages are quoted separately."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="services.css">
-<link rel="stylesheet" href="journal.css">
-<script is:inline defer src="signal.js"></script>
-<script is:inline defer src="brief.js"></script>
-<link rel="stylesheet" href="navigation.css">
-<script is:inline defer src="navigation.js"></script>
-<script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6fcd7f223a884fbdbdab51979fb07bb8"}'></script>
-</head>
-<body class="local">
-<Sprite />
-<a class="skip" href="#main">Skip to content</a>
-<Header current="/pocatello-local-seo" cta="/?service=local#contact" />
-<main id="main">
-  <section class="intro">
-    <div class="land"><img fetchpriority="high" src="work/pocatello.jpg" alt="Historic view across Pocatello toward the mountains, circa 1892"></div>
-    <div class="beacon" aria-hidden="true">
-      <i></i><i></i><i></i>
-      <svg viewBox="0 0 90 110">
-        <path fill="#fc7a4e" d="M45 110C28 88 1 68 1 45a44 44 0 0 1 88 0c0 23-27 43-44 65Z"/>
-        <use href="#mark" x="23" y="20" width="44" height="48" color="#071d23"/>
-      </svg>
-    </div>
-    <a class="credit" href="https://commons.wikimedia.org/wiki/File:Town_view_with_mountains_(cropped).jpg">Pocatello, c. 1892 / BYU Library ↗</a>
-    <div class="wrap">
-      <h1>Local SEO for <span>Pocatello.</span></h1>
-      <p>I help Pocatello and Chubbuck businesses show up in local searches and make it easy for customers to call or book.</p>
-      <a class="btn btn-signal btn-lg" href="#check">Check my profile for free<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </div>
-  </section>
-  <section id="build" class="light">
-    <div class="wrap">
-      <div class="spread">
-        <div class="section-copy">
-          <h2>What you get.</h2>
-          <p>I look after your Google Business Profile and website together, so the details people see in Maps match what they find when they click.</p>
-          <a href="#check">Request a free check →</a>
-        </div>
-        <ol class="steps">
-          <li><h3>A complete listing</h3><p>I update your services, categories, hours and links on Google, then check up to five directories for conflicting details.</p></li>
-          <li><h3>A shorter path to booking</h3><p>I update one existing service page, test the contact links on a phone and give you a <a href="/google-reviews">review link to share with customers</a>.</p></li>
-          <li><h3>One improvement every month</h3><p>Each month I make one fix, like correcting a booking link, and email you what changed. I include call and website clicks when available.</p></li>
-        </ol>
-      </div>
-      <div class="rate" id="pricing"><span><strong>$200/month</strong> or <strong>$149/month</strong> paid annually ($1,788 upfront).</span><a href="#check">Get a free profile check →</a></div>
-    </div>
-  </section>
-  <section class="feature" id="example">
-    <picture class="salon"><img loading="lazy" src="pawfect/hero.webp" alt="Pawfect Shine client wearing a coral bow tie"></picture>
-    <article>
-      <h2>From Maps to the grooming chair.</h2>
-      <p>When Pawfect Shine opened in Pocatello, we matched the salon’s contact details across listings, updated page titles for local searches and checked the path from a search to a grooming appointment.</p>
-      <a class="more" href="/pawfect">See the Pawfect Shine project <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </article>
-  </section>
-  <section class="field-story" aria-labelledby="field-title">
-    <div class="wrap field-grid">
-      <div class="field-lead">
-        <div class="folio">Service area decisions</div>
-        <h2 id="field-title">How far will you go for a small job?</h2>
-        <p>A fence contractor might travel from Pocatello to Inkom for a full installation but stay closer to home for a gate repair. If your website just says “serving Southeast Idaho,” the homeowner with a broken latch still has to call to find out.</p>
-        <canvas class="signal-print" aria-hidden="true"></canvas>
-      </div>
-      <div>
-        <div class="field-item">
-          <small>01 /</small>
-          <div><h3>Draw up a short list</h3><p>Write the towns you serve across the top of a sheet of paper. List your most common jobs down the side. In each box, write yes, no or the condition that makes the drive worthwhile. Ask whoever answers the phone to check your answers.</p></div>
-        </div>
-        <div class="field-item">
-          <small>02 /</small>
-          <div><h3>Put the exception beside the service</h3><p>If you group Chubbuck repairs on Thursdays, say that next to the repair estimate button. If a trip charge applies outside Pocatello, explain when it kicks in. I’d put those details where people decide whether to ask for a quote.</p></div>
-        </div>
-        <div class="field-item">
-          <small>03 /</small>
-          <div><h3>Give each town a reason to be there</h3><p>Before adding a page for another town, ask what you’d put on it besides a different city name. A recent installation, photos you have permission to share and a note about delivery costs give a homeowner something to compare. Otherwise, a line on your existing service page may be enough.</p><a href="/pocatello-web-design">See what goes into a service page &rarr;</a></div>
-        </div>
-        <a class="note-link" href="/local-search-check"><span class="folio">Field notes / Local search</span><strong>Can a Pocatello customer find you and book a visit?</strong><svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-    </div>
-  </section>
-  <section class="light" id="faq">
-    <div class="wrap spread faq">
-      <h2>A few questions.</h2>
-      <div>
-        <details><summary>What’s in the free check?</summary><p>Send your business name and town. I’ll look up your listing, search for your service and try to book from my phone. You’ll get three recommendations by email. No login or sales call needed.</p></details>
-        <details><summary>Can I keep my current website?</summary><p>Yes. I’ll check what we can edit before you sign up. If another developer handles updates, I can send them the changes. Their fees are separate.</p></details>
-        <details><summary>Does this include ads?</summary><p>The plan covers one location and existing pages. Paid campaigns, additional locations and new pages are quoted separately.</p></details>
-      </div>
-    </div>
-  </section>
-  <section class="wrap spread" id="check">
-    <div>
-      <h2>Get your free <span>profile check.</span></h2>
-      <p>I’m Andrew Nickell. Tell me where to find your business and I’ll send you three ways to improve your listing.</p>
-      <a class="more" href="mailto:andrewnickell@gmail.com">andrewnickell@gmail.com</a>
-    </div>
+<Landing
+  title="Local SEO in Pocatello, Idaho | Decibel Development"
+  description="Get found on Google Maps and turn local searches into calls and bookings. Local SEO for Pocatello and Chubbuck businesses, with a free profile check."
+  path="pocatello-local-seo"
+  cta="#check"
+  service={{ name: 'Local SEO in Pocatello', type: 'Local search engine optimization', area: 'Pocatello, Idaho' }}
+  faq={faq}
+>
+  <Hero
+    eyebrow="Local SEO / Pocatello & Chubbuck"
+    lines={['Found on', 'the map.']}
+    em={1}
+    lede="Pocatello and Chubbuck businesses, showing up in local searches, with a listing that makes it easy to call or book."
+    image={{ src: '/work/pocatello.jpg', alt: 'Historic view across Pocatello toward the mountains, circa 1892', credit: { href: 'https://commons.wikimedia.org/wiki/File:Town_view_with_mountains_(cropped).jpg', label: 'Pocatello, c. 1892 / BYU Library' } }}
+  />
+  <Chapters
+    label="What you get"
+    title="Your listing and your site, working together."
+    lede="I look after your Google Business Profile and website together, so what people see in Maps matches what they find when they click."
+    items={[
+      { title: 'A complete listing.', body: 'I update your services, categories, hours and links on Google, then check up to five directories for conflicting details.' },
+      { title: 'A shorter path to booking.', body: 'I update one existing service page, test the contact links on a phone and give you a <a href="/google-reviews">review link</a> to share with customers.' },
+      { title: 'One improvement every month.', body: 'Each month I make one fix, like correcting a booking link, and email you what changed. I include call and website clicks when available.' },
+    ]}
+  />
+  <Price
+    label="One plan"
+    title="No tiers. No surprises."
+    price="$200"
+    per="per month"
+    alt="Or $149/month paid annually ($1,788 upfront)."
+    items={['Google Business Profile, kept complete and current', 'Up to five directories checked for conflicts', 'One service page improved and tested on a phone', 'A review link for your customers', 'One fix a month, with a short email about what changed']}
+    href="#check"
+    cta="Start with a free check"
+  />
+  <Proof
+    href="/pawfect"
+    src="/pawfect/hero.webp"
+    alt="Pawfect Shine client wearing a coral bow tie"
+    kicker="Case study / Pawfect Shine"
+    title="From Maps to the grooming chair."
+    body="When Pawfect Shine opened in Pocatello, we matched the salon’s contact details across listings, updated page titles for local searches and checked the path from a search to a grooming appointment."
+    link="See the Pawfect Shine project"
+  />
+  <Chapters
+    tone="night"
+    label="Service area decisions"
+    title="How far will you go for a small job?"
+    lede="A fence contractor might drive from Pocatello to Inkom for a full installation but stay closer to home for a gate repair. If your website just says “serving Southeast Idaho,” the homeowner with a broken latch still has to call to find out."
+    items={[
+      { title: 'Draw up a short list.', body: 'Write the towns you serve across the top of a sheet of paper and your most common jobs down the side. In each box, write yes, no or the condition that makes the drive worthwhile. Ask whoever answers the phone to check your answers.' },
+      { title: 'Put the exception beside the service.', body: 'If you group Chubbuck repairs on Thursdays, say that next to the repair estimate button. If a trip charge applies outside Pocatello, explain when it kicks in, right where people decide whether to ask for a quote.' },
+      { title: 'Give each town a reason to be there.', body: 'Before adding a page for another town, ask what you’d put on it besides a different city name. A recent installation, photos you can share and a note about delivery costs give a homeowner something to compare. Otherwise a line on your existing service page may be enough.' },
+    ]}
+    links={[{ href: '/pocatello-web-design', label: 'What goes into a service page' }]}
+    note={{ href: '/local-search-check', kicker: 'Field notes / Local search', title: 'Can a Pocatello customer find you and book a visit?' }}
+  />
+  <Faq title="A few questions." items={faq} />
+  <FormSection
+    id="check"
+    label="Free profile check"
+    title="Three ways to improve your listing."
+    body='Tell me where to find your business and I’ll email you three specific recommendations. Prefer email? <a href="mailto:andrewnickell@gmail.com">andrewnickell@gmail.com</a>'
+  >
     <form class="form" name="project-brief" data-form action="https://decibel-forms.decibeldevelopment.workers.dev/submit" method="POST" aria-label="Free local SEO profile check">
-        <p class="vh" aria-hidden="true"><label>Leave this empty <input name="company-url" tabindex="-1" autocomplete="off"></label></p>
+      <p class="vh" aria-hidden="true"><label>Leave this empty <input name="company-url" tabindex="-1" autocomplete="off"></label></p>
       <input type="hidden" name="message" value="Free Google Business Profile check requested via Pocatello local SEO page">
       <input type="hidden" name="need" value="Local SEO">
       <input type="hidden" name="budget" value="">
       <div class="field"><label for="f-site">Business name and town or profile link</label><input class="input" id="f-site" name="site" required pattern=".*\S.*" placeholder="Business name, Pocatello" autocomplete="organization"></div>
-          <div class="field"><label for="f-name">Your name</label><input class="input" id="f-name" name="fullname" autocomplete="name" required placeholder="Jordan Avery"><span class="err" id="e-name"></span></div>
-          <div class="field"><label for="f-email">Email</label><input class="input" id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@business.com"><span class="err" id="e-email"></span></div>
+      <div class="field"><label for="f-name">Your name</label><input class="input" id="f-name" name="fullname" autocomplete="name" required placeholder="Jordan Avery"><span class="err" id="e-name"></span></div>
+      <div class="field"><label for="f-email">Email</label><input class="input" id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@business.com"><span class="err" id="e-email"></span></div>
       <div class="form-foot">
         <button class="btn btn-ink" type="submit" data-submit>Request my free check<svg aria-hidden="true"><use href="#arrow"/></svg></button>
         <small>No payment or commitment.</small>
       </div>
     </form>
-  </section>
-</main>
-<Footer />
-</body>
-</html>
+    <script is:inline defer src="/brief.js"></script>
+  </FormSection>
+</Landing>

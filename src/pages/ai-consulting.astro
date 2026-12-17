@@ -1,199 +1,76 @@
 ---
-import Sprite from '../components/Sprite.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
----
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI Consulting for Idaho Small Businesses | Decibel Development</title>
-<meta name="description" content="Practical AI consulting for small businesses in Pocatello and across Idaho. Find the repetitive work worth automating, set up assistants your team will use and keep customer data safe.">
-<link rel="canonical" href="https://decibeldevelopment.com/ai-consulting">
-<meta name="author" content="Andrew Nickell">
-<meta name="theme-color" content="#071D23">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Decibel Development">
-<meta property="og:title" content="AI Consulting for Idaho Small Businesses | Decibel Development">
-<meta property="og:description" content="Practical AI consulting for small businesses in Pocatello and across Idaho. Find the repetitive work worth automating, set up assistants your team will use and keep customer data safe.">
-<meta property="og:url" content="https://decibeldevelopment.com/ai-consulting">
-<meta property="og:image" content="https://decibeldevelopment.com/og/home.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script is:inline type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "AI Consulting for Small Businesses",
-      "serviceType": "AI consulting",
-      "url": "https://decibeldevelopment.com/ai-consulting",
-      "description": "Practical AI consulting for small businesses in Pocatello and across Idaho. Find the repetitive work worth automating, set up assistants your team will use and keep customer data safe.",
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Pocatello"
-        },
-        {
-          "@type": "State",
-          "name": "Idaho"
-        }
-      ],
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://decibeldevelopment.com/#org",
-        "name": "Decibel Development",
-        "url": "https://decibeldevelopment.com/"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Will AI replace my staff?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The goal is fewer repetitive tasks for the people you already have. Most setups draft work for a person to check, so your team stays in charge of what customers see."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my customer information safe?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We choose tools and settings that don’t train on your data, and write down what can and can’t be pasted in. Payment details, health information and passwords stay out."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which AI tools do you use?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on what you already pay for. Many teams already have AI features in Google Workspace or Microsoft 365. I recommend a new tool only when it clearly does the job better."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much does AI consulting cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A workflow review is quoted as a fixed project. Setup and training are quoted once we know which tasks are worth handing off. Software subscriptions are billed by the vendor."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you work with businesses outside Pocatello?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Workflow reviews and team training work well over video, so I work with businesses across Idaho and beyond."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Decibel Development",
-          "item": "https://decibeldevelopment.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "AI Consulting",
-          "item": "https://decibeldevelopment.com/ai-consulting"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="services.css">
-<link rel="stylesheet" href="journal.css">
-<script is:inline defer src="signal.js"></script>
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Statement from '../components/lx/Statement.astro';
+import Ledger from '../components/lx/Ledger.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
 
-<link rel="stylesheet" href="navigation.css">
-<script is:inline defer src="navigation.js"></script>
-<script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6fcd7f223a884fbdbdab51979fb07bb8"}'></script>
-</head>
-<body class="resource">
-<Sprite />
-<a class="skip" href="#main">Skip to content</a>
-<Header current="/ai-consulting" cta="/?service=ai#contact" />
-<main id="main">
-  <section class="intro">
-    <div class="backdrop"><img src="work/studio.webp" alt="A desk with a monitor, tablet and phone set up for client work" fetchpriority="high"></div>
-    <div class="wrap">
-      <h1>AI consulting <span>for small teams.</span></h1>
-      <p>Answering the same questions every day? Retyping notes into three systems? Find the work AI can take off your plate, set it up safely and give your team that time back for customers.</p>
-      <a class="btn btn-signal btn-lg" href="/?service=ai#contact">Book a workflow review<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </div>
-  </section>
-  <section class="light" id="build">
-    <div class="wrap spread">
-      <div class="section-copy">
-        <h2>Start with the busywork.</h2>
-        <p>Most small businesses don’t need a chatbot on the homepage. They need the quote follow-up written before the truck leaves the driveway, and the same price question answered the same way every time. We start with the tasks your team repeats every week.</p>
-        <a href="#faq">Cost, tools and data safety →</a>
-      </div>
-      <ol class="steps">
-        <li><h3>Map the repeat work</h3><p>We list the tasks that fill your week: replying to inquiries, writing estimates, posting updates, summarizing calls. Each gets a rough time cost and a risk level, so we know where to start.</p></li>
-        <li><h3>Build assistants for the real job</h3><p>I set up assistants that know your prices, policies and tone. Drafts come back ready for a quick check instead of a rewrite.</p></li>
-        <li><h3>Train the team and set guardrails</h3><p>Your team learns what to hand off, what to check and what never goes into an AI tool. You get a one-page policy everyone can follow.</p></li>
-      </ol>
-    </div>
-  </section>
-  <section class="field-story" aria-labelledby="field-title">
-    <div class="wrap field-grid">
-      <div class="field-lead">
-        <div class="folio">Front desk example</div>
-        <h2 id="field-title">What could AI take off a groomer’s front desk?</h2>
-        <p>Picture a salon that gets thirty messages a week asking what a doodle cut costs. Every answer depends on size, coat and how long since the last visit. Here’s how I’d hand part of that job to an assistant without letting it quote the wrong price.</p>
-        <canvas class="signal-print" aria-hidden="true"></canvas>
-      </div>
-      <div>
-        <div class="field-item">
-          <small>01 /</small>
-          <div><h3>Write down the real answer</h3><p>Before choosing any tool, put the price chart, coat rules and add-ons in one document. If two staff members would answer differently, settle that first. An assistant can only be as consistent as the policy behind it.</p></div>
-        </div>
-        <div class="field-item">
-          <small>02 /</small>
-          <div><h3>Draft, don’t send</h3><p>The assistant drafts a reply from the customer’s message and the chart. A person reads it and taps send. After a few weeks you’ll know which replies never need edits, and only then is it worth automating them.</p></div>
-        </div>
-        <div class="field-item">
-          <small>03 /</small>
-          <div><h3>Measure the time saved</h3><p>Count messages and minutes for two weeks before and after. If the drafts aren’t saving time, change the setup or drop it. A tool that needs babysitting isn’t worth paying for.</p></div>
-        </div>
-        <a class="note-link" href="/social-media-bookings"><span class="folio">Field notes / Social media</span><strong>What should a booking post actually say?</strong><svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-    </div>
-  </section>
-  <section class="light" id="faq">
-    <div class="wrap spread faq">
-      <h2>Questions about AI.</h2>
-      <div>
-        <details><summary>Will AI replace my staff?</summary><p>No. The goal is fewer repetitive tasks for the people you already have. Most setups draft work for a person to check, so your team stays in charge of what customers see.</p></details>
-        <details><summary>Is my customer information safe?</summary><p>We choose tools and settings that don’t train on your data, and write down what can and can’t be pasted in. Payment details, health information and passwords stay out.</p></details>
-        <details><summary>Which AI tools do you use?</summary><p>It depends on what you already pay for. Many teams already have AI features in Google Workspace or Microsoft 365. I recommend a new tool only when it clearly does the job better.</p></details>
-        <details><summary>How much does AI consulting cost?</summary><p>A workflow review is quoted as a fixed project. Setup and training are quoted once we know which tasks are worth handing off. Software subscriptions are billed by the vendor.</p></details>
-        <details><summary>Do you work with businesses outside Pocatello?</summary><p>Yes. Workflow reviews and team training work well over video, so I work with businesses across Idaho and beyond.</p></details>
-      </div>
-    </div>
-  </section>
-  <section class="wrap quote">
-    <div><h2>What eats your week?</h2><p>Name one task your team repeats every day. That’s usually the best place to start.</p></div>
-    <a class="btn btn-signal btn-lg" href="/?service=ai#contact">Book a workflow review<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-  </section>
-</main>
-<Footer />
-</body>
-</html>
+const faq = [
+  { q: 'Will AI replace my staff?', a: 'No. The goal is fewer repetitive tasks for the people you already have. Most setups draft work for a person to check, so your team stays in charge of what customers see.' },
+  { q: 'Is my customer information safe?', a: 'We choose tools and settings that don’t train on your data, and write down what can and can’t be pasted in. Payment details, health information and passwords stay out.' },
+  { q: 'Which AI tools do you use?', a: 'It depends on what you already pay for. Many teams already have AI features in Google Workspace or Microsoft 365. I recommend a new tool only when it clearly does the job better.' },
+  { q: 'How much does AI consulting cost?', a: 'A workflow review is quoted as a fixed project. Setup and training are quoted once we know which tasks are worth handing off. Software subscriptions are billed by the vendor.' },
+  { q: 'Do you work with businesses outside Pocatello?', a: 'Yes. Workflow reviews and team training work well over video, so I work with businesses across Idaho and beyond.' },
+];
+---
+<Landing
+  title="AI Consulting for Idaho Small Businesses | Decibel Development"
+  description="Practical AI consulting for small businesses in Pocatello and across Idaho. Find the repetitive work worth automating, set up assistants your team will use and keep customer data safe."
+  path="ai-consulting"
+  cta="/?service=ai#contact"
+  service={{ name: 'AI Consulting for Small Businesses', type: 'AI consulting', area: 'Idaho' }}
+  faq={faq}
+>
+  <Hero
+    eyebrow="AI consulting / Small teams"
+    lines={['Give your team', 'the busywork', 'back.']}
+    em={2}
+    lede="Answering the same questions every day? Retyping notes into three systems? Find the work AI can take off your plate, set it up safely, and spend that time on customers."
+    meta={['Workflow review', 'Assistants & setup', 'Team training & guardrails']}
+  />
+  <Statement
+    label="Start with the busywork"
+    text="Most small businesses don’t need a chatbot on the homepage. They need the quote follow-up written before the truck leaves the driveway, and the same price question answered the same way every time."
+  />
+  <Ledger
+    label="Step one: map the repeat work"
+    title="Every task gets a time cost and a risk level."
+    body="We list what fills your week: replying to inquiries, writing estimates, posting updates, summarizing calls. The long, low-risk rows are where we start. The ones marked “keep human” stay with your team."
+    rows={[
+      { task: 'Answering price questions', mins: 150, risk: 'Low' },
+      { task: 'Writing quote follow-ups', mins: 120, risk: 'Low' },
+      { task: 'Summarizing calls into notes', mins: 90, risk: 'Medium' },
+      { task: 'Drafting social posts', mins: 60, risk: 'Low' },
+      { task: 'Handling a billing dispute', mins: 40, risk: 'Keep human' },
+    ]}
+    footnote="An illustrative week. Your review uses your own numbers."
+  />
+  <Chapters
+    label="Then"
+    title="Assistants your team will actually use."
+    items={[
+      { title: 'Build assistants for the real job.', body: 'I set up assistants that know your prices, policies and tone. Drafts come back ready for a quick check instead of a rewrite.' },
+      { title: 'Train the team and set guardrails.', body: 'Your team learns what to hand off, what to check and what never goes into an AI tool. You get a one-page policy everyone can follow.' }
+    ]}
+  />
+  <Chapters
+    tone="night"
+    label="Front desk example"
+    title="What could AI take off a groomer’s front desk?"
+    lede="Picture a salon that gets thirty messages a week asking what a doodle cut costs. Every answer depends on size, coat and how long since the last visit. Here’s how I’d hand part of that job to an assistant without letting it quote the wrong price."
+    items={[
+      { title: 'Write down the real answer.', body: 'Before choosing any tool, put the price chart, coat rules and add-ons in one document. If two staff members would answer differently, settle that first. An assistant can only be as consistent as the policy behind it.' },
+      { title: 'Draft, don’t send.', body: 'The assistant drafts a reply from the customer’s message and the chart. A person reads it and taps send. After a few weeks you’ll know which replies never need edits, and only then is it worth automating them.' },
+      { title: 'Measure the time saved.', body: 'Count messages and minutes for two weeks before and after. If the drafts aren’t saving time, change the setup or drop it. A tool that needs babysitting isn’t worth paying for.' },
+    ]}
+  />
+  <Faq title="Questions about AI." items={faq} />
+  <Closer
+    title="What eats your week?"
+    body="Name one task your team repeats every day. That’s usually the best place to start."
+    href="/?service=ai#contact"
+    label="Book a workflow review"
+  />
+</Landing>

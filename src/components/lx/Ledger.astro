@@ -1,0 +1,28 @@
+---
+/** A week of repeat tasks: bars grow to their minutes as the list scrolls in, each tagged with a risk level. */
+interface Props { label: string; title: string; body: string; rows: { task: string; mins: number; risk: 'Low' | 'Medium' | 'Keep human' }[]; footnote?: string }
+const { label, title, body, rows, footnote } = Astro.props;
+const max = Math.max(...rows.map((r) => r.mins));
+---
+<section class="lx-ledger light">
+  <div class="wrap lx-ledger-grid">
+    <div class="lx-ledger-copy">
+      <p class="lx-label" data-reveal>{label}</p>
+      <h2 class="lx-h2" data-reveal>{title}</h2>
+      <p class="lx-intro" data-reveal set:html={body} />
+    </div>
+    <div class="lx-ledger-table" data-reveal>
+      <div class="lx-ledger-row lx-ledger-th" aria-hidden="true"><span>Task</span><span>Minutes a week</span><span>Risk</span></div>
+      <ul>
+        {rows.map((r, i) => (
+          <li class="lx-ledger-row" style={`--w:${r.mins / max};--i:${i}`}>
+            <span>{r.task}</span>
+            <span class="lx-ledger-bar"><b></b><em>{r.mins}</em></span>
+            <span class:list={['lx-risk', { 'is-high': r.risk === 'Keep human', 'is-mid': r.risk === 'Medium' }]}>{r.risk}</span>
+          </li>
+        ))}
+      </ul>
+      {footnote && <p class="lx-label lx-ledger-foot">{footnote}</p>}
+    </div>
+  </div>
+</section>

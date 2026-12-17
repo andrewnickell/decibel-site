@@ -1,234 +1,81 @@
 ---
-import Sprite from '../components/Sprite.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
----
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Social Media Management in Pocatello, ID | Decibel Development</title>
-<meta name="description" content="Turn customer questions and project photos into a monthly social media plan. Decibel helps Pocatello businesses with captions, graphics, short videos and reporting.">
-<link rel="canonical" href="https://decibeldevelopment.com/pocatello-social-media">
-<meta name="author" content="Andrew Nickell">
-<meta name="theme-color" content="#071D23">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Decibel Development">
-<meta property="og:title" content="Social Media Management in Pocatello, ID | Decibel Development">
-<meta property="og:description" content="Turn customer questions and project photos into a monthly social media plan. Decibel helps Pocatello businesses with captions, graphics, short videos and reporting.">
-<meta property="og:url" content="https://decibeldevelopment.com/pocatello-social-media">
-<meta property="og:image" content="https://decibeldevelopment.com/og/home.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script is:inline type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "Social Media Management in Pocatello, ID",
-      "serviceType": "Social media management",
-      "areaServed": "Pocatello, Idaho",
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://decibeldevelopment.com/#org",
-        "name": "Decibel Development",
-        "url": "https://decibeldevelopment.com/"
-      },
-      "url": "https://decibeldevelopment.com/pocatello-social-media",
-      "description": "Turn customer questions and project photos into a monthly social media plan. Decibel helps Pocatello businesses with captions, graphics, short videos and reporting."
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do I need professional photos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Phone photos and short clips are a good starting point. I can provide a shot list for your next job. We’ll confirm permission before using identifiable customer images."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many posts are included?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We agree on channels, post count, video edits and approvals in the proposal. A weekly project feature and a daily publishing schedule require different amounts of production."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is ad spend included?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Organic content and paid distribution are separate decisions. We can plan a campaign around a particular service and agree on a budget before any spend."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Decibel Development",
-          "item": "https://decibeldevelopment.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Social Media Management in Pocatello, ID",
-          "item": "https://decibeldevelopment.com/pocatello-social-media"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="services.css">
-<link rel="stylesheet" href="journal.css">
-<script is:inline defer src="signal.js"></script>
-<style is:inline>
-.social-edition{
-  display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%;
-  padding-block:calc(var(--hdr) + 4rem) 5rem;
-}
-.social-edition .folio,.social-edition figcaption{
-  display:flex;align-items:center;gap:12px;
-  font:500 .75rem/1.5 var(--f-mono);text-transform:uppercase;
-}
-.social-edition .folio::before{
-  content:"";width:36px;height:10px;transform:skew(-23deg);
-  background:repeating-linear-gradient(90deg,var(--coral) 0 4px,transparent 4px 7px);
-}
-.social .social-edition h1{
-  margin:1.5rem 0;font-size:5.75rem;line-height:.98;
-  font-stretch:76%;overflow-wrap:anywhere;
-}
-.social-edition p{max-width:41ch;color:#cedcdd;font-size:1.15rem;margin-bottom:1.8rem}
-.social-edition figure{margin:0;min-width:0}
-.social-edition .proofs{position:relative;aspect-ratio:1.15}
-.social-edition img{width:100%;height:auto}
-.social-edition .cover{width:67%;position:absolute;bottom:0;left:0}
-.social-edition .strip{
-  position:absolute;width:34%;top:0;right:2.5%;transform:rotate(6deg);
-  display:grid;gap:6px;padding:6px;background:var(--paper);
-  box-shadow:-8px 14px 30px #0004;
-}
-.social-edition .strip img{aspect-ratio:4/5;object-fit:cover}
-.social-edition figcaption{margin-top:1.5rem;flex-wrap:wrap;gap:6px 14px}
-.social-edition figcaption::before{content:"";height:1px;flex:1;background:#ffffff50;order:1}
-.social-edition figcaption span{order:2;color:var(--signal)}
-@media(max-width:1199px){.social .social-edition h1{font-size:4.65rem}}
-@media(max-width:999px){.social .social-edition h1{font-size:3.85rem}}
-@media(max-width:800px){
-  .social-edition{grid-template-columns:minmax(0,1fr);gap:2.5rem;padding-block:calc(var(--hdr) + 2.5rem) 3rem}
-  .social-edition figure{width:min(100%,32rem);justify-self:center}
-  .social-edition p{font-size:1.0625rem}
-}
-@media(max-width:460px){
-  .social .social-edition h1{font-size:3.05rem;margin:1rem 0}
-  .social-edition figcaption{font-size:.6875rem}
-}
-@media(max-width:359px){.social .social-edition h1{font-size:2.6rem}}
-</style>
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Fan from '../components/lx/Fan.astro';
+import Statement from '../components/lx/Statement.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Proof from '../components/lx/Proof.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
 
-<link rel="stylesheet" href="navigation.css">
-<script is:inline defer src="navigation.js"></script>
-<script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6fcd7f223a884fbdbdab51979fb07bb8"}'></script>
-</head>
-<body class="resource social">
-<Sprite />
-<a class="skip" href="#main">Skip to content</a>
-<Header current="/pocatello-social-media" cta="/?service=social#contact" />
-<main id="main">
-  <section class="social-edition wrap" aria-labelledby="social-title">
-    <div>
-      <div class="folio">Planning &amp; management</div>
-      <h1 id="social-title">Social media <span>in Pocatello.</span></h1>
-      <p>Send me the photos and clips from your last few jobs. I’ll turn them into a month of posts that sound like you and show customers what you do best.</p>
-      <a class="btn btn-signal btn-lg" href="/?service=social#contact">Plan my posts<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </div>
-    <figure>
-      <div class="proofs">
-        <img class="cover" src="pawfect/d5.webp" width="400" height="510" fetchpriority="high" alt="A freshly groomed black and white doodle in a flower garden">
-        <div class="strip">
-          <img src="pawfect/d6.webp" width="353" height="510" alt="A grey poodle mix showing off a short trim against blue satin">
-          <img src="pawfect/bath.webp" width="382" height="510" alt="A brindle Lab mix wearing a green bandana after a deshedding bath">
-        </div>
-      </div>
-      <figcaption>Pawfect Shine <span>Social campaign</span></figcaption>
-    </figure>
-  </section>
-  <section class="light" id="build">
-    <div class="wrap spread">
-      <div class="section-copy">
-        <h2>One job. A month of ideas.</h2>
-        <p>Take a landscaping project. The first photo explains why water was pooling. A quick clip shows the crew changing the grade. The finished yard answers a question every homeowner has: what will this look like when you leave?</p>
-        <a href="/?service=social#contact">Plan my posts →</a>
-      </div>
-      <ol class="steps">
-        <li><h3>A calendar you can approve</h3><p>We pick the jobs you want to book, seasonal dates and customer questions worth answering. I map each post to a photo, a point to make and a next step.</p></li>
-        <li><h3>Edits, captions and graphics</h3><p>I cut short videos, crop images for the agreed channels and write captions in your voice. You check names, permissions and job details before anything goes out.</p></li>
-        <li><h3>A review of real inquiries</h3><p>Each month we compare saves and link clicks with the messages you actually received. If people ask the same question repeatedly, it becomes a post or a website update.</p></li>
-      </ol>
-    </div>
-  </section>
-  <section class="feature" id="example">
-    <picture><img loading="lazy" src="pawfect/luna.webp" alt="Luna after a grooming appointment at Pawfect Shine"></picture>
-    <article>
-      <h2>Meet the regulars.</h2>
-      <p>For Pawfect Shine’s paid social campaign, real salon photos carried the message. A short caption and a direct booking link gave nearby owners a way to schedule. The same photo library can support organic posts about coat care or first visits.</p>
-      <a class="more" href="/pawfect">See the campaign <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </article>
-  </section>
-  <section class="field-story" aria-labelledby="field-title">
-    <div class="wrap field-grid">
-      <div class="field-lead">
-        <div class="folio">Planning a post</div>
-        <h2 id="field-title">What would you tell someone at the counter?</h2>
-        <p>Imagine you run a Pocatello bike shop. Someone wheels in a dusty mountain bike and asks, “Do I need the full tuneup?” I’d pull out my phone for the next part. The way you walk them through that decision is worth sharing.</p>
-        <canvas class="signal-print" aria-hidden="true"></canvas>
-      </div>
-      <div>
-        <div class="field-item">
-          <small>01 /</small>
-          <div><h3>Show me what you’re looking at</h3><p>Use a shop bike and film a close view of the chain as you check it for wear. Hold the camera still long enough for someone watching on a phone to see where the tool sits. Say what you’re checking in the same words you’d use at the counter.</p></div>
-        </div>
-        <div class="field-item">
-          <small>02 /</small>
-          <div><h3>Explain the smaller option</h3><p>Tell me when you’d suggest a simple adjustment and what else you’d check before recommending a full tuneup. If parts cost extra, say so. Now I know what to ask about when I bring my own bike in.</p></div>
-        </div>
-        <div class="field-item">
-          <small>03 /</small>
-          <div><h3>Save me a trip across town</h3><p>Can I walk in for an estimate? Do I need to leave the bike? Put those answers in the caption. If you mention a turnaround time ahead of a busy weekend, include the date and update the post when the schedule fills.</p><a href="/pawfect">See how Pawfect Shine used client photos in ads &rarr;</a></div>
-        </div>
-        <a class="note-link" href="/social-media-bookings"><span class="folio">Field notes / Social media</span><strong>What should a booking post actually say?</strong><svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-    </div>
-  </section>
-  <section class="light" id="faq">
-    <div class="wrap spread faq">
-      <h2>Before we post.</h2>
-      <div>
-        <details><summary>Do I need professional photos?</summary><p>Phone photos and short clips are a good starting point. I can provide a shot list for your next job. We’ll confirm permission before using identifiable customer images.</p></details>
-        <details><summary>How many posts are included?</summary><p>We agree on channels, post count, video edits and approvals in the proposal. A weekly project feature and a daily publishing schedule require different amounts of production.</p></details>
-        <details><summary>Is ad spend included?</summary><p>No. Organic content and paid distribution are separate decisions. We can plan a campaign around a particular service and agree on a budget before any spend.</p></details>
-      </div>
-    </div>
-  </section>
-  <section class="wrap quote">
-    <div><h2>What’s on your camera roll?</h2><p>Share a link to your business profile and tell me what you’d like to book more often.</p></div>
-    <a class="btn btn-signal btn-lg" href="/?service=social#contact">Plan my posts<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-  </section>
-</main>
-<Footer />
-</body>
-</html>
+const faq = [
+  { q: 'Do I need professional photos?', a: 'Phone photos and short clips are a good starting point. I can provide a shot list for your next job. We’ll confirm permission before using identifiable customer images.' },
+  { q: 'How many posts are included?', a: 'We agree on channels, post count, video edits and approvals in the proposal. A weekly project feature and a daily publishing schedule need very different amounts of production.' },
+  { q: 'Is ad spend included?', a: 'No. Organic content and paid distribution are separate decisions. We can plan a campaign around a particular service and agree on a budget before any spend.' },
+];
+---
+<Landing
+  title="Social Media Management in Pocatello | Decibel Development"
+  description="Turn customer questions and project photos into a monthly social media plan. Decibel helps Pocatello businesses with captions, graphics, short videos and reporting."
+  path="pocatello-social-media"
+  cta="/?service=social#contact"
+  service={{ name: 'Social Media Management in Pocatello', type: 'Social media marketing', area: 'Pocatello, Idaho' }}
+  faq={faq}
+>
+  <Hero
+    eyebrow="Social media / Pocatello"
+    lines={['Your camera roll,', 'a month of posts.']}
+    em={1}
+    lede="Send the photos and clips from your last few jobs. I’ll turn them into a month of posts that sound like you and show customers what you do best."
+    meta={['Planning', 'Captions & short video', 'Monthly review']}
+  />
+  <Fan
+    photos={[
+      { src: '/pawfect/d5.webp', alt: 'A freshly groomed black and white doodle in a flower garden' },
+      { src: '/pawfect/d6.webp', alt: 'A grey poodle mix showing off a short trim against blue satin' },
+      { src: '/pawfect/bath.webp', alt: 'A brindle Lab mix wearing a green bandana after a deshedding bath' },
+    ]}
+    caption="Pawfect Shine / social campaign"
+  />
+  <Statement
+    label="One job, a month of ideas"
+    text="Take a landscaping project. The first photo explains why water was pooling. A quick clip shows the crew changing the grade. The finished yard answers the question every homeowner has: what will this look like when you leave?"
+  />
+  <Chapters
+    label="How it works"
+    title="Planned, edited, and checked against real inquiries."
+    items={[
+      { title: 'A calendar you can approve.', body: 'We pick the jobs you want to book, seasonal dates and customer questions worth answering. I map each post to a photo, a point to make and a next step.' },
+      { title: 'Edits, captions and graphics.', body: 'I cut short videos, crop images for the agreed channels and write captions in your voice. You check names, permissions and job details before anything goes out.' },
+      { title: 'A review of real inquiries.', body: 'Each month we compare saves and link clicks with the messages you actually received. If people keep asking the same question, it becomes a post or a website update.' },
+    ]}
+  />
+  <Proof
+    href="/pawfect"
+    src="/pawfect/luna.webp"
+    alt="Luna after a grooming appointment at Pawfect Shine"
+    kicker="Case study / Pawfect Shine"
+    title="Meet the regulars."
+    body="For Pawfect Shine’s paid social campaign, real salon photos carried the message. A short caption and a direct booking link gave nearby owners a way to schedule, and the same photo library supports posts about coat care or first visits."
+    link="See the campaign"
+  />
+  <Chapters
+    tone="night"
+    label="Planning a post"
+    title="What would you tell someone at the counter?"
+    lede="Imagine you run a Pocatello bike shop. Someone wheels in a dusty mountain bike and asks, “Do I need the full tune-up?” The way you walk them through that decision is worth sharing."
+    items={[
+      { title: 'Show what you’re looking at.', body: 'Use a shop bike and film a close view of the chain as you check it for wear. Hold the camera still long enough for someone on a phone to see where the tool sits, and say what you’re checking in the words you’d use at the counter.' },
+      { title: 'Explain the smaller option.', body: 'Say when you’d suggest a simple adjustment and what else you’d check before recommending a full tune-up. If parts cost extra, say so. Now viewers know what to ask about when they bring their own bike in.' },
+      { title: 'Save them a trip across town.', body: 'Can I walk in for an estimate? Do I need to leave the bike? Put those answers in the caption. If you mention a turnaround time before a busy weekend, include the date and update the post when the schedule fills.' },
+    ]}
+    note={{ href: '/social-media-bookings', kicker: 'Field notes / Social media', title: 'What should a booking post actually say?' }}
+  />
+  <Faq title="Before we post." items={faq} />
+  <Closer
+    title="What’s on your camera roll?"
+    body="Share a link to your business profile and tell me what you’d like to book more often."
+    href="/?service=social#contact"
+    label="Plan my posts"
+  />
+</Landing>

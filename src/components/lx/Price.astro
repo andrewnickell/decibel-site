@@ -1,0 +1,19 @@
+---
+/** A single plan, stated plainly: price, the annual option and what's included. */
+interface Props { label: string; title: string; price: string; per: string; alt?: string; items: string[]; href: string; cta: string }
+const { label, title, price, per, alt, items, href, cta } = Astro.props;
+---
+<section class="lx-price light">
+  <div class="wrap lx-price-grid">
+    <div class="lx-price-head">
+      <p class="lx-label" data-reveal>{label}</p>
+      <h2 class="lx-h2" data-reveal>{title}</h2>
+    </div>
+    <div class="lx-price-card" data-reveal>
+      <p class="lx-price-num"><strong>{price}</strong><span>{per}</span></p>
+      {alt && <p class="lx-price-alt">{alt}</p>}
+      <ul>{items.map((i) => <li set:html={i} />)}</ul>
+      <a class="lx-magnet" href={href}><span>{cta}</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+</section>

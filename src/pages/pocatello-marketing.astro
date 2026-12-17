@@ -1,155 +1,73 @@
 ---
-import Sprite from '../components/Sprite.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Switcher from '../components/lx/Switcher.astro';
+import Proof from '../components/lx/Proof.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
+
+const faq = [
+  { q: 'How much can I spend per inquiry?', a: 'Start with what you can afford to spend to win one job. For example, if your limit is $200 and you book one in four qualified inquiries, your ceiling is $50 per qualified inquiry, including fees.' },
+  { q: 'Can we use my existing site?', a: 'Yes, if we can make the changes you need. I’ll check what your current setup allows and flag anything that needs your developer’s help.' },
+  { q: 'How will we judge what’s working?', a: 'We’ll compare inquiries with the jobs you actually book. For a roofer, that means separating repair calls from replacement estimates and checking which estimates turned into signed work.' },
+];
 ---
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pocatello Digital Marketing Agency | Decibel Development</title>
-<meta name="description" content="Work directly with Decibel founder Andrew Nickell in Pocatello, Idaho. Connect local SEO, Google Ads, social media and web design to bring in the right inquiries.">
-<link rel="canonical" href="https://decibeldevelopment.com/pocatello-marketing">
-<meta name="author" content="Andrew Nickell">
-<meta name="theme-color" content="#071D23">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Decibel Development">
-<meta property="og:title" content="Pocatello Digital Marketing Agency | Decibel Development">
-<meta property="og:description" content="Work directly with Decibel founder Andrew Nickell in Pocatello, Idaho. Connect local SEO, Google Ads, social media and web design to bring in the right inquiries.">
-<meta property="og:url" content="https://decibeldevelopment.com/pocatello-marketing">
-<meta property="og:image" content="https://decibeldevelopment.com/og/home.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script is:inline type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "Pocatello Digital Marketing Agency",
-      "url": "https://decibeldevelopment.com/pocatello-marketing",
-      "serviceType": "Digital marketing",
-      "areaServed": [
-        "Pocatello, Idaho",
-        "Chubbuck, Idaho"
-      ],
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://decibeldevelopment.com/#org",
-        "name": "Decibel Development",
-        "url": "https://decibeldevelopment.com/"
-      }
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="services.css">
-<link rel="stylesheet" href="journal.css">
-<script is:inline defer src="signal.js"></script>
-<style is:inline>
-.marketing .intro .backdrop img{object-position:50% 44%}
-@media(min-width:781px){
-  .marketing .intro .backdrop{left:39%;mask-image:linear-gradient(90deg,transparent,#000 45%)}
-  .marketing .intro p{max-width:35ch}
-}
-.marketing .steps a { color:var(--ink); text-underline-offset:4px; font-weight:600 }
-.marketing .founder { display:flex; align-items:center; gap:16px; margin-bottom:24px }
-.marketing .founder img { border-radius:50% }
-.marketing .founder small { display:block; color:#ccd7d5 }
-</style>
-<link rel="stylesheet" href="navigation.css">
-<script is:inline defer src="navigation.js"></script>
-<script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6fcd7f223a884fbdbdab51979fb07bb8"}'></script>
-</head>
-<body class="marketing">
-<Sprite />
-<a class="skip" href="#main">Skip to content</a>
-<Header current="/pocatello-marketing" cta="/?service=marketing#contact" />
-<main id="main">
-  <section class="intro">
-    <div class="backdrop"><img fetchpriority="high" src="work/studio.webp" alt="Decibel’s Pocatello studio with the website running on desktop and mobile"></div>
-    <div class="wrap">
-      <h1>Pocatello <span>marketing.</span></h1>
-      <p>I’m Andrew Nickell, founder of Decibel Development in Pocatello, Idaho. I help small business owners decide where to spend their marketing budget and what can wait.</p>
-      <a class="btn btn-signal btn-lg" href="/?service=marketing#contact">Plan my marketing<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </div>
-  </section>
-  <section id="build" class="light">
-    <div class="wrap spread">
-      <div class="section-copy">
-        <h2>Where should you invest first?</h2>
-        <p>Pick one job you want more of, like roof replacements in Pocatello. Look at your last ten inquiries. How did people find you, what did they ask for and who booked?</p>
-      </div>
-      <ol class="steps">
-        <li><h3>Plenty of visits, few calls?</h3><p>Request an estimate on your phone. If the number is hard to find or the form never reaches your inbox, fix the <a href="/pocatello-web-design">website</a> before buying more traffic.</p></li>
-        <li><h3>Most calls come from referrals?</h3><p>If nearby customers rarely find you on Google, start with <a href="/pocatello-local-seo">local SEO</a>. Check that your Google Business Profile and website both list roof replacement and the towns you serve.</p></li>
-        <li><h3>Room for more jobs this month?</h3><p>If estimates already turn into jobs, test <a href="/idaho-google-ads">Google Ads</a> with a spending cap. Target local roof replacement searches and send clicks straight to the estimate page.</p></li>
-        <li><h3>Customers unsure about replacement?</h3><p>With permission, share before-and-after photos on <a href="/pocatello-social-media">social media</a>. Explain why a repair wouldn’t have solved the problem and link to the estimate form.</p></li>
-      </ol>
-    </div>
-  </section>
-  <section class="feature" id="example">
-    <picture class="salon"><img loading="lazy" src="pawfect/hero.webp" alt="Pawfect Shine client wearing a coral bow tie"></picture>
-    <article>
-      <h2>Pawfect Shine, Pocatello.</h2>
-      <p>For this new grooming salon, we updated local listings and ran search and social ads that linked directly to booking. The case study shows the client photos we used in ads and how owners could check prices by dog size before booking.</p>
-      <a class="more" href="/pawfect">Pawfect Shine case study <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </article>
-  </section>
-  <section class="field-story" aria-labelledby="field-title">
-    <div class="wrap field-grid">
-      <div class="field-lead">
-        <div class="folio">Comparing proposals</div>
-        <h2 id="field-title">What does your monthly budget actually buy?</h2>
-        <p>Say you run a carpet cleaning business in Pocatello and have $800 to spend next month. One proposal says “$800 for Google Ads.” Another says “$600 in ads plus $200 for management.” I’d ask three questions before deciding whether those offers cost the same.</p>
-        <canvas class="signal-print" aria-hidden="true"></canvas>
-      </div>
-      <div>
-        <div class="field-item">
-          <small>01 /</small>
-          <div><h3>Who charges my card?</h3><p>Ask each person to write out the first month’s bill and a regular month’s bill. Include what you pay Google directly, what you pay the person running the ads and any setup or call tracking fees. Check both totals against your $800 limit.</p></div>
-        </div>
-        <div class="field-item">
-          <small>02 /</small>
-          <div><h3>What will you change if the wrong people call?</h3><p>Suppose you clean carpets in homes but keep getting calls about renting machines. Ask who reviews the searches behind those calls, who can stop the ads from showing for rentals and whether that work is included in the fee.</p></div>
-        </div>
-        <div class="field-item">
-          <small>03 /</small>
-          <div><h3>What do I keep if I stop?</h3><p>Ask to see which account will hold the ads and who has permission to make changes. If the proposal includes a new page or a tracking number, find out whether customers can still reach you through either one after the last payment.</p><a href="/idaho-google-ads">See how I manage Google Ads in Idaho &rarr;</a></div>
-        </div>
-        <a class="note-link" href="/website-or-marketing"><span class="folio">Field notes / Marketing budget</span><strong>Should you fix your website or spend more on marketing?</strong><svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-    </div>
-  </section>
-  <section class="light" id="faq">
-    <div class="wrap spread faq">
-      <h2>Where to start.</h2>
-      <div>
-        <details><summary>How much can I spend per inquiry?</summary><p>Start with what you can afford to spend to win one job. For example, if your limit is $200 and you book one in four qualified inquiries, your ceiling is $50 per qualified inquiry, including fees.</p></details>
-        <details><summary>Can we use my existing site?</summary><p>Yes, if we can make the changes you need. I’ll check what your current setup allows and flag anything that needs your developer’s help.</p></details>
-        <details><summary>How will we judge what’s working?</summary><p>We’ll compare inquiries with the jobs you actually book. For the roofer, that means separating repair calls from replacement estimates and checking which estimates turned into signed work.</p></details>
-      </div>
-    </div>
-  </section>
-  <section class="wrap spread" id="check">
-    <div>
-      <h2>Ask me <span>where to start.</span></h2>
-      <p>Tell me where you work and which jobs you want more of. Add a monthly budget if you have one. I’ll reply with what I’d tackle first and what can wait.</p>
-    </div>
-    <div>
-      <div class="founder">
-        <img src="work/andrew.webp" width="84" height="84" alt="" loading="lazy">
-        <div>Andrew Nickell<small>Founder, Decibel Development<br>Pocatello, Idaho</small></div>
-      </div>
-      <a class="btn btn-signal btn-lg" href="/?service=marketing#contact">Open project brief<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </div>
-  </section>
-</main>
-<Footer />
-</body>
-</html>
+<Landing
+  title="Pocatello Digital Marketing Agency | Decibel Development"
+  description="Local marketing for Pocatello small businesses. Connect local SEO, Google Ads, social media and web design to bring in the right inquiries, and know what to skip."
+  path="pocatello-marketing"
+  cta="/?service=marketing#contact"
+  service={{ name: 'Pocatello Digital Marketing', type: 'Digital marketing', area: 'Pocatello, Idaho' }}
+  faq={faq}
+  accent="coral"
+>
+  <Hero
+    eyebrow="Marketing / Pocatello, Idaho"
+    lines={['Spend where', 'it brings', 'calls.']}
+    em={2}
+    lede="Marketing for Pocatello small businesses: where to put this month’s budget, what can wait, and how to tell which channel actually booked the job."
+    meta={['Local SEO', 'Google Ads', 'Social media', 'Web design']}
+  />
+  <Switcher
+    id="invest"
+    label="Where should you invest first?"
+    title="It depends on what’s happening now."
+    intro="Pick one job you want more of, like roof replacements in Pocatello. Look at your last ten inquiries: how did people find you, what did they ask for and who booked?"
+    tabs={[
+      { tab: 'Visits, few calls', title: 'Plenty of visits, few calls?', body: 'Request an estimate on your own phone. If the number is hard to find or the form never reaches your inbox, fix the <a href="/pocatello-web-design">website</a> before buying more traffic.', points: ['Phone number visible on every screen', 'A form that actually arrives', 'One clear next step per page'] },
+      { tab: 'Mostly referrals', title: 'Most calls come from referrals?', body: 'If nearby customers rarely find you on Google, start with <a href="/pocatello-local-seo">local SEO</a>. Check that your Google Business Profile and website both list roof replacement and the towns you serve.', points: ['A complete Business Profile', 'A page for each service', 'Reviews that mention the job'] },
+      { tab: 'Room for more', title: 'Room for more jobs this month?', body: 'If estimates already turn into jobs, test <a href="/idaho-google-ads">Google Ads</a> with a spending cap. Target local roof replacement searches and send clicks straight to the estimate page.', points: ['A hard monthly cap', 'Local, job-specific searches only', 'Judged by booked jobs, not clicks'] },
+      { tab: 'Unsure buyers', title: 'Customers unsure about replacement?', body: 'With permission, share before-and-after photos on <a href="/pocatello-social-media">social media</a>. Explain why a repair wouldn’t have solved the problem and link to the estimate form.', points: ['Real jobs, real photos', 'The reasoning, not just the result', 'A link to book in every post'] },
+    ]}
+  />
+  <Proof
+    href="/pawfect"
+    src="/pawfect/hero.webp"
+    alt="Pawfect Shine client wearing a coral bow tie"
+    kicker="Case study / Pawfect Shine, Pocatello"
+    title="Listings, search and social, pointed at one booking page."
+    body="For this new grooming salon, we updated local listings and ran search and social ads that linked directly to booking. The case study shows the client photos we used in ads and how owners could check prices by dog size first."
+    link="Read the Pawfect Shine story"
+  />
+  <Chapters
+    tone="night"
+    label="Comparing proposals"
+    title="What does your monthly budget actually buy?"
+    lede="Say you run a carpet cleaning business in Pocatello with $800 for next month. One proposal says “$800 for Google Ads.” Another says “$600 in ads plus $200 for management.” Three questions decide whether those offers cost the same."
+    items={[
+      { title: 'Who charges my card?', body: 'Ask each person to write out the first month’s bill and a regular month’s bill: what you pay Google directly, what you pay the person running the ads, and any setup or call tracking fees. Check both totals against your $800 limit.' },
+      { title: 'What will you change if the wrong people call?', body: 'Suppose you clean carpets in homes but keep getting calls about renting machines. Ask who reviews the searches behind those calls, who can stop the ads showing for rentals, and whether that work is included in the fee.' },
+      { title: 'What do I keep if I stop?', body: 'Ask which account holds the ads and who can make changes. If the proposal includes a new page or a tracking number, find out whether customers can still reach you through either one after the last payment.' },
+    ]}
+    links={[{ href: '/idaho-google-ads', label: 'How I manage Google Ads in Idaho' }]}
+    note={{ href: '/website-or-marketing', kicker: 'Field notes / Marketing budget', title: 'Should you fix your website or spend more on marketing?' }}
+  />
+  <Faq title="Where to start." items={faq} />
+  <Closer
+    title="Ask me where to start."
+    body="Tell me where you work and which jobs you want more of. Add a monthly budget if you have one. I’ll reply with what I’d tackle first and what can wait."
+    href="/?service=marketing#contact"
+    label="Plan my marketing"
+  />
+</Landing>

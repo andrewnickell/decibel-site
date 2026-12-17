@@ -1,0 +1,26 @@
+---
+/** Client work as tall, staggered cards. Image zooms and the title's arrow lifts on hover. */
+interface Props { label: string; title: string; intro?: string; items: { href: string; src: string; alt: string; title: string; meta: string; body: string }[]; tone?: 'paper' | 'night' }
+const { label, title, intro, items, tone = 'night' } = Astro.props;
+---
+<section class:list={['lx-showcase', tone === 'paper' ? 'light' : 'lx-night']}>
+  <div class="wrap">
+    <div class="lx-showcase-head">
+      <p class="lx-label" data-reveal>{label}</p>
+      <h2 class="lx-h2" data-reveal>{title}</h2>
+      {intro && <p class="lx-intro" data-reveal set:html={intro} />}
+    </div>
+    <ul class="lx-showcase-grid" style={`--n:${items.length}`}>
+      {items.map((it) => (
+        <li data-reveal>
+          <a href={it.href}>
+            <span class="lx-showcase-img"><img src={it.src} alt={it.alt} loading="lazy" decoding="async"></span>
+            <span class="lx-label">{it.meta}</span>
+            <strong>{it.title}<svg aria-hidden="true"><use href="#arrow"/></svg></strong>
+            <span class="lx-showcase-body">{it.body}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

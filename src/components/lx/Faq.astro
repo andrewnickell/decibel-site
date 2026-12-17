@@ -1,5 +1,5 @@
 ---
-/** Questions that open smoothly. Pass the same list to the layout's `faq` prop for FAQPage JSON-LD. */
+/** Questions that open smoothly. Answers may contain simple inline HTML (links). Pass the same list to the layout's `faq` prop for FAQPage JSON-LD. */
 interface Props { title?: string; items: { q: string; a: string }[] }
 const { title = 'Good questions.', items } = Astro.props;
 ---
@@ -7,7 +7,7 @@ const { title = 'Good questions.', items } = Astro.props;
   <div class="wrap lx-faq-grid">
     <h2 class="lx-h2" data-reveal>{title}</h2>
     <div>
-      {items.map((f) => <details data-reveal><summary>{f.q}<i aria-hidden="true"></i></summary><p>{f.a}</p></details>)}
+      {items.map((f) => <details data-reveal><summary>{f.q}<i aria-hidden="true"></i></summary><p set:html={f.a} /></details>)}
     </div>
   </div>
 </section>

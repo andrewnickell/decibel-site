@@ -33,7 +33,7 @@ if (service) graph.push({
   provider: { '@type': 'ProfessionalService', '@id': `${site}/#org`, name: 'Decibel Development', url: `${site}/`, telephone: '+1-208-417-1767',
     address: { '@type': 'PostalAddress', addressLocality: 'Pocatello', addressRegion: 'ID', addressCountry: 'US' } },
 });
-if (faq.length) graph.push({ '@type': 'FAQPage', mainEntity: faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+if (faq.length) graph.push({ '@type': 'FAQPage', mainEntity: faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') } })) });
 if (!noindex) graph.push({ '@type': 'BreadcrumbList', itemListElement: [
   { '@type': 'ListItem', position: 1, name: 'Decibel Development', item: `${site}/` },
   { '@type': 'ListItem', position: 2, name: service?.name ?? title, item: url },
@@ -73,7 +73,7 @@ const ld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })
 <body class="lx" data-accent={accent}>
 <Sprite />
 <a class="skip" href="#main">Skip to content</a>
-<Header cta={cta} />
+<Header cta={cta} current={`/${path}`} />
 <main id="main">
   <slot />
 </main>

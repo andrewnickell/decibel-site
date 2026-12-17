@@ -23,7 +23,8 @@ src/pages/*.astro       one file per page; each is a full HTML document with its
 src/components/         Header.astro (menu: `services` array), Footer.astro (directory footer), Sprite.astro (SVG icons)
 src/layouts/Landing.astro   layout for editorial pages: head/SEO/JSON-LD from props (service, faq, schema), analytics
 src/components/lx/      editorial sections: Hero, Statement, Chapters, Switcher, Route, Rings, Calendar,
-                        Figure, Screen, Proof, Faq, Closer. Styles public/landing.css, motion public/landing.js
+                        Figure, Screen, Proof, Faq, Closer, Showcase, Price, FormSection, Calculator,
+                        Fan, Ledger. Styles public/landing.css, motion public/landing.js
 public/                 served from site root: shared css/js, images per case study, og/ images,
                         robots.txt, sitemap.xml (hand-maintained), CNAME (GitHub Pages leftover)
 form-worker/            worker.js + wrangler.toml for the contact-form Worker
@@ -32,9 +33,9 @@ form-worker/            worker.js + wrangler.toml for the contact-form Worker
 
 Page groups:
 - Home `index`; case studies `sage`, `kendell`, `feel30`, `pawfect` (own footers, no Footer component).
-- Service/SEO landing pages: `pocatello-web-design`, `pocatello-marketing`, `pocatello-local-seo`,
-  `idaho-google-ads`, `pocatello-social-media`, `ai-consulting`, `contractor-websites`,
-  `google-reviews`, `idaho-falls-web-design`.
+- Service pages (Landing layout): `pocatello-web-design`, `pocatello-marketing`, `pocatello-local-seo`
+  (has the site-check form, loads brief.js), `idaho-google-ads`, `pocatello-social-media`, `ai-consulting`,
+  `contractor-websites`, `idaho-falls-web-design`. `google-reviews` is still the old standalone template.
 - Editorial pages (Landing layout): towns `chubbuck-web-design`, `blackfoot-web-design`,
   `rexburg-web-design`; trades `roofing-websites`, `landscaping-websites`, `plumbing-hvac-websites`;
   case study `bingham-arts` (unlinked + noindex at the user's request; screens in public/bingham/, member PII blurred); `404`.

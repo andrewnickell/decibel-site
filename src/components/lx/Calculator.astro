@@ -1,0 +1,27 @@
+---
+/** "What can you spend to win one inquiry?" Two sliders, one answer, updated live. Static fallback shows the worked example. */
+interface Props { label: string; title: string; body: string; profit?: number; ratio?: number }
+const { label, title, body, profit = 60, ratio = 3 } = Astro.props;
+---
+<section class="lx-calc lx-night" data-calc>
+  <div class="wrap lx-calc-grid">
+    <div class="lx-calc-copy">
+      <p class="lx-label" data-reveal>{label}</p>
+      <h2 class="lx-h2" data-reveal>{title}</h2>
+      <p class="lx-intro" data-reveal set:html={body} />
+    </div>
+    <div class="lx-calc-card" data-reveal>
+      <label>
+        <span>Left over from one job, after labour, supplies, overhead and profit</span>
+        <output data-out="profit">${profit}</output>
+        <input type="range" min="10" max="500" step="5" value={profit} data-in="profit" aria-label="Dollars left per job">
+      </label>
+      <label>
+        <span>Serious inquiries it takes to book one job</span>
+        <output data-out="ratio">{ratio}</output>
+        <input type="range" min="1" max="10" step="1" value={ratio} data-in="ratio" aria-label="Inquiries per booked job">
+      </label>
+      <p class="lx-calc-result" aria-live="polite"><small>Most you can spend per inquiry, including fees</small><strong data-out="result">${Math.round(profit / ratio)}</strong></p>
+    </div>
+  </div>
+</section>

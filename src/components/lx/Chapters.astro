@@ -1,7 +1,12 @@
 ---
-/** Sticky heading and live counter on the left; numbered items scroll past on the right. */
-interface Props { label: string; title: string; items: { title: string; body: string }[]; tone?: 'paper' | 'night' }
-const { label, title, items, tone = 'paper' } = Astro.props;
+/** Sticky heading and live counter on the left; numbered items scroll past on the right.
+ *  Optional `lede` (a scenario under the title), `links` under the list and `note` (a field-notes card).
+ *  Item bodies, lede and links accept simple inline HTML (links, em). */
+interface Props {
+  label: string; title: string; items: { title: string; body: string }[]; tone?: 'paper' | 'night';
+  lede?: string; links?: { href: string; label: string }[]; note?: { href: string; kicker: string; title: string };
+}
+const { label, title, items, tone = 'paper', lede, links = [], note } = Astro.props;
 const pad = (n: number) => String(n).padStart(2, '0');
 ---
 <section class:list={['lx-chapters', tone === 'paper' ? 'light' : 'lx-night']} data-chapters>
@@ -9,16 +14,27 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <div class="lx-chapters-head">
       <p class="lx-label" data-reveal>{label}</p>
       <h2 class="lx-h2" data-reveal>{title}</h2>
+      {lede && <p class="lx-intro" data-reveal set:html={lede} />}
       <p class="lx-counter" aria-hidden="true"><span data-count>01</span><i></i>{pad(items.length)}</p>
     </div>
-    <ol class="lx-chapters-list">
-      {items.map((it, i) => (
-        <li data-reveal data-chapter={i + 1}>
-          <span class="lx-num">{pad(i + 1)}</span>
-          <h3>{it.title}</h3>
-          <p>{it.body}</p>
-        </li>
-      ))}
-    </ol>
+    <div class="lx-chapters-body">
+      <ol class="lx-chapters-list">
+        {items.map((it, i) => (
+          <li data-reveal data-chapter={i + 1}>
+            <span class="lx-num">{pad(i + 1)}</span>
+            <h3>{it.title}</h3>
+            <p set:html={it.body} />
+          </li>
+        ))}
+      </ol>
+      {links.length > 0 && <p class="lx-chapters-links" data-reveal>{links.map((l) => <a class="lx-link" href={l.href}>{l.label}<svg aria-hidden="true"><use href="#arrow"/></svg></a>)}</p>}
+      {note && (
+        <a class="lx-note" href={note.href} data-reveal>
+          <span class="lx-label">{note.kicker}</span>
+          <strong>{note.title}</strong>
+          <svg aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
+      )}
+    </div>
   </div>
 </section>

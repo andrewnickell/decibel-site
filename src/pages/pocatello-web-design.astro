@@ -1,218 +1,77 @@
 ---
-import Sprite from '../components/Sprite.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
----
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Web Design in Pocatello, Idaho | Decibel Development</title>
-<meta name="description" content="Custom web design and development for Pocatello businesses. Explore Decibel’s local work, from contractor websites to online booking, and request a project quote.">
-<link rel="canonical" href="https://decibeldevelopment.com/pocatello-web-design">
-<meta name="author" content="Andrew Nickell">
-<meta name="theme-color" content="#071D23">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Decibel Development">
-<meta property="og:title" content="Web Design in Pocatello, Idaho | Decibel Development">
-<meta property="og:description" content="Custom web design and development for Pocatello businesses. Explore Decibel’s local work, from contractor websites to online booking, and request a project quote.">
-<meta property="og:url" content="https://decibeldevelopment.com/pocatello-web-design">
-<meta property="og:image" content="https://decibeldevelopment.com/og/home.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script is:inline type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "Web Design in Pocatello, Idaho",
-      "url": "https://decibeldevelopment.com/pocatello-web-design",
-      "serviceType": "Web design and development",
-      "areaServed": [
-        "Pocatello, Idaho",
-        "Chubbuck, Idaho",
-        "Blackfoot, Idaho"
-      ],
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://decibeldevelopment.com/#org",
-        "name": "Decibel Development",
-        "url": "https://decibeldevelopment.com/"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How much does a website cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "I quote each project separately. A service page with a quote form costs less to build than a site that checks availability and books appointments. I’ll itemize the design, writing and development work and show recurring costs like hosting and booking software separately."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long will the project take?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "I’ll include design, review and launch dates with your quote. If you need the site live before spring bookings open, tell me when you start taking calls. We can launch the service page and estimate form first, then add a gallery when the new project photos are ready."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who owns the finished website?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We’ll spell out ownership of the code, design files and content in the proposal before you commit. I recommend keeping the domain in an account you control. Third-party software and photos can have their own licenses."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I keep my hosting?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "I’ll check your current host against the features you need. If we move the site, we’ll plan the domain switch and check your email settings before launch."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will you redesign just part of a site?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Sometimes the best starting point is a clearer services page or a simpler request form. I can review the current site and flag what’s worth keeping."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="services.css">
-<link rel="stylesheet" href="journal.css">
-<script is:inline defer src="signal.js"></script>
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Showcase from '../components/lx/Showcase.astro';
+import Statement from '../components/lx/Statement.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
 
-<link rel="stylesheet" href="navigation.css">
-<script is:inline defer src="navigation.js"></script>
-<script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6fcd7f223a884fbdbdab51979fb07bb8"}'></script>
-</head>
-<body class="web">
-<Sprite />
-<a class="skip" href="#main">Skip to content</a>
-<Header current="/pocatello-web-design" cta="/?service=design#contact" />
-<main id="main">
-  <section class="intro">
-    <div class="backdrop"><img src="sage/rhero.webp" alt=""></div>
-    <div class="wrap web-intro">
-      <div>
-      <h1>Web design <span>in Pocatello.</span></h1>
-      <p>I build websites that help Pocatello customers decide whether you’re a good fit, see your work and request an estimate or book an appointment from their phone.</p>
-      <a class="btn btn-signal btn-lg" href="/?service=design#contact">Get a website quote<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-      <fieldset class="sites">
-        <legend class="vh">Preview a client website</legend>
-        <input type="radio" class="vh" name="preview" id="builder" checked>
-        <input type="radio" class="vh" name="preview" id="landscaper">
-        <input type="radio" class="vh" name="preview" id="groomer">
-        <div class="window">
-          <a href="/sage"><span>sagebuildersofidaho.com</span><img fetchpriority="high" src="work/sage.webp" alt="Explore Sage Builders"></a>
-          <a href="/kendell"><span>kendell-landscaping.com</span><img src="work/kendell.webp" alt="Explore Kendell Landscaping"></a>
-          <a href="/pawfect"><span>pawfectshinegrooming.com</span><img src="work/pawfect.webp" alt="Explore Pawfect Shine"></a>
-        </div>
-        <div class="choices"><label for="builder">Sage</label><label for="landscaper">Kendell</label><label for="groomer">Pawfect</label></div>
-      </fieldset>
-    </div>
-  </section>
-  <section id="build" class="light">
-    <div class="wrap">
-      <div class="spread">
-        <div class="section-copy">
-          <h2>From a first sketch to a live site.</h2>
-          <p>One designer and developer, from first sketch to launch, for businesses in Pocatello, Chubbuck and Blackfoot. Run a construction or home service crew? See <a href="/contractor-websites">websites for contractors</a>.</p>
-          <a href="#faq">See pricing and timing →</a>
-        </div>
-        <ol class="steps">
-          <li><h3>Plan around real questions</h3><p>We start with the questions you answer on the phone. Those shape the sitemap, service pages and the words around each call or booking button.</p></li>
-          <li><h3>Design with your work</h3><p>Send photos from the field, a product catalog or a few favorite projects. I build a clickable prototype so you can try the site on your phone before development.</p></li>
-          <li><h3>Build, test and launch</h3><p>I code responsive pages, connect forms or scheduling tools and test the full inquiry path. For redesigns, I also map old URLs to their replacements.</p></li>
-        </ol>
-      </div>
-      
-    </div>
-  </section>
-  <section id="example" class="showcase">
-    <div class="wrap">
-      <h2>Made in Pocatello.</h2>
-      <div class="projects">
-        <a href="/sage">
-          <figure><img loading="lazy" src="work/sage.webp" alt="Sage Builders homepage with a custom kitchen and a quote button"></figure>
-          <h3>Sage Builders ↗</h3>
-          <p>Homebuyers can tour the Berkshire Road build room by room. Homeowners with hail damage can request a free inspection on Sage’s separate roofing site.</p>
-        </a>
-        <a href="/kendell">
-          <figure><img loading="lazy" src="work/kendell.webp" alt="Kendell Landscaping website showing a summer lawn"></figure>
-          <h3>Kendell Landscaping ↗</h3>
-          <p>Kendell puts its fix-it-free guarantee up front. Homeowners in Chubbuck can check coverage for mowing or snow removal and tap to call from any page.</p>
-        </a>
-        <a href="/pawfect">
-          <figure><img loading="lazy" src="work/pawfect.webp" alt="Pawfect Shine booking page with a groomed dog wearing a bow tie"></figure>
-          <h3>Pawfect Shine ↗</h3>
-          <p>Pawfect Shine’s ads use photos from the salon and link straight to booking. See how owners can compare grooming prices by dog size before they book.</p>
-        </a>
-      </div>
-    </div>
-  </section>
-  <section class="field-story" aria-labelledby="field-title">
-    <div class="wrap field-grid">
-      <div class="field-lead">
-        <div class="folio">Planning your website</div>
-        <h2 id="field-title">What can one finished job tell a buyer?</h2>
-        <p>Say you remodel kitchens in Pocatello. A homeowner likes the cabinets in your gallery, but the reason she’s looking for a contractor is that she can’t open the dishwasher and the back door at the same time. Here’s how I’d put a kitchen like hers on your site.</p>
-        <canvas class="signal-print" aria-hidden="true"></canvas>
-      </div>
-      <div>
-        <div class="field-item">
-          <small>01 /</small>
-          <div><h3>Start with the awkward part</h3><p>Find a photo that shows where the doors met. A quick phone shot from the walkthrough might tell the story better than a professional close-up of the hinges. Get the owner’s permission and leave the street address out.</p></div>
-        </div>
-        <div class="field-item">
-          <small>02 /</small>
-          <div><h3>Explain one decision</h3><p>Show the finished room from the same spot. If moving the dishwasher meant giving up a bank of drawers, say where the storage went. That’s the kind of detail I’d want to know before trusting someone with my own kitchen.</p></div>
-        </div>
-        <div class="field-item">
-          <small>03 /</small>
-          <div><h3>Give the next homeowner a starting point</h3><p>List what you handled and what the owner supplied. Then ask, “What gets in your way when you use your kitchen?” Put that question beside the estimate link. You’ve given someone a way to start the conversation even if they haven’t picked a single finish.</p><a href="/sage">See how Sage Builders shows the Berkshire Road home &rarr;</a></div>
-        </div>
-        <a class="note-link" href="/contractor-website-photos"><span class="folio">Field notes / Project photography</span><strong>Which photos actually help sell a remodel?</strong><svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-    </div>
-  </section>
-  <section class="light" id="faq">
-    <div class="wrap spread faq">
-      <h2>Planning a website?</h2>
-      <div>
-        <details><summary>How much does a website cost?</summary><p>I quote each project separately. A service page with a quote form costs less to build than a site that checks availability and books appointments. I’ll itemize the design, writing and development work and show recurring costs like hosting and booking software separately. <a href="/idaho-website-cost">Compare example prices from other Idaho studios</a>.</p></details>
-        <details><summary>How long will the project take?</summary><p>I’ll include design, review and launch dates with your quote. If you need the site live before spring bookings open, tell me when you start taking calls. We can launch the service page and estimate form first, then add a gallery when the new project photos are ready.</p></details>
-        <details><summary>Who owns the finished website?</summary><p>We’ll spell out ownership of the code, design files and content in the proposal before you commit. I recommend keeping the domain in an account you control. Third-party software and photos can have their own licenses.</p></details>
-        <details><summary>Can I keep my hosting?</summary><p>I’ll check your current host against the features you need. If we move the site, we’ll plan the domain switch and check your email settings before launch.</p></details>
-        <details><summary>Will you redesign just part of a site?</summary><p>Yes. Sometimes the best starting point is a clearer services page or a simpler request form. I can review the current site and flag what’s worth keeping.</p></details>
-      </div>
-    </div>
-  </section>
-  <section class="wrap quote">
-    <div>
-      <h2>What should your site do?</h2>
-      <p>A few lines are enough: “We install sprinklers in Chubbuck and need estimate requests before spring.” Include your current site if you have one.</p>
-    </div>
-    <a class="btn btn-signal btn-lg" href="/?service=design#contact">Request a quote<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-  </section>
-</main>
-<Footer />
-</body>
-</html>
+const faq = [
+  { q: 'How much does a website cost?', a: 'I quote each project separately. A service page with a quote form costs less to build than a site that checks availability and books appointments. I’ll itemize the design, writing and development work and show recurring costs like hosting and booking software separately. <a href="/idaho-website-cost">Compare example prices from other Idaho studios.</a>' },
+  { q: 'How long will the project take?', a: 'I’ll include design, review and launch dates with your quote. If you need the site live before spring bookings open, tell me when you start taking calls. We can launch the service page and estimate form first, then add a gallery when the new project photos are ready.' },
+  { q: 'Who owns the finished website?', a: 'We’ll spell out ownership of the code, design files and content in the proposal before you commit. I recommend keeping the domain in an account you control. Third-party software and photos can have their own licenses.' },
+  { q: 'Can I keep my hosting?', a: 'I’ll check your current host against the features you need. If we move the site, we’ll plan the domain switch and check your email settings before launch.' },
+  { q: 'Will you redesign just part of a site?', a: 'Yes. Sometimes the best starting point is a clearer services page or a simpler request form. I can review the current site and flag what’s worth keeping.' },
+];
+---
+<Landing
+  title="Web Design in Pocatello, Idaho | Decibel Development"
+  description="Custom web design and development for Pocatello businesses. Explore Decibel’s local work, from contractor websites to online booking, and request a project quote."
+  path="pocatello-web-design"
+  image="/og/home.jpg"
+  cta="/?service=design#contact"
+  service={{ name: 'Web Design in Pocatello', type: 'Web design', area: 'Pocatello, Idaho' }}
+  faq={faq}
+>
+  <Hero
+    eyebrow="Web design / Pocatello, Idaho"
+    lines={['Web design', 'in Pocatello.']}
+    em={1}
+    lede="Websites that help Pocatello customers decide you’re a good fit, see your work and request an estimate or book an appointment from their phone."
+    meta={['Pocatello, Chubbuck & Blackfoot', 'Design, build & launch', 'One person, first sketch to live site']}
+  />
+  <Showcase
+    label="Recent work"
+    title="Made in Pocatello."
+    items={[
+      { href: '/sage', src: '/work/sage.webp', alt: 'Sage Builders homepage with a custom kitchen and a quote button', title: 'Sage Builders', meta: 'General contractor / Roofing', body: 'Homebuyers can tour the Berkshire Road build room by room. Homeowners with hail damage can request a free inspection on Sage’s separate roofing site.' },
+      { href: '/kendell', src: '/work/kendell.webp', alt: 'Kendell Landscaping website showing a summer lawn', title: 'Kendell Landscaping', meta: 'Landscaping / Snow removal', body: 'Kendell puts its fix-it-free guarantee up front. Homeowners in Chubbuck can check coverage for mowing or snow removal and tap to call from any page.' },
+      { href: '/pawfect', src: '/work/pawfect.webp', alt: 'Pawfect Shine booking page with a groomed dog wearing a bow tie', title: 'Pawfect Shine', meta: 'Dog grooming / Booking', body: 'Ads use photos from the salon and link straight to booking, where owners can compare grooming prices by dog size before they book.' },
+    ]}
+  />
+  <Statement
+    label="How it works"
+    text="One designer and developer, from the first sketch to launch. No hand-offs between an agency’s departments, and no one in the middle translating what you meant."
+  />
+  <Chapters
+    label="The process"
+    title="From a first sketch to a live site."
+    lede='For businesses in Pocatello, Chubbuck and Blackfoot. Run a construction or home service crew? See <a href="/contractor-websites">websites for contractors</a>.'
+    items={[
+      { title: 'Plan around real questions.', body: 'We start with the questions you answer on the phone. Those shape the sitemap, service pages and the words around each call or booking button.' },
+      { title: 'Design with your work.', body: 'Send photos from the field, a product catalog or a few favorite projects. I build a clickable prototype so you can try the site on your phone before development.' },
+      { title: 'Build, test and launch.', body: 'I code responsive pages, connect forms or scheduling tools and test the full inquiry path. For redesigns, I also map old URLs to their replacements so you keep your search rankings.' },
+    ]}
+  />
+  <Chapters
+    tone="night"
+    label="Planning your website"
+    title="What can one finished job tell a buyer?"
+    lede="Say you remodel kitchens in Pocatello. A homeowner likes the cabinets in your gallery, but the reason she’s calling is that she can’t open the dishwasher and the back door at the same time. Here’s how I’d put a kitchen like hers on your site."
+    items={[
+      { title: 'Start with the awkward part.', body: 'Find a photo that shows where the doors met. A quick phone shot from the walkthrough might tell the story better than a professional close-up of the hinges. Get the owner’s permission and leave the street address out.' },
+      { title: 'Explain one decision.', body: 'Show the finished room from the same spot. If moving the dishwasher meant giving up a bank of drawers, say where the storage went. That’s the detail I’d want before trusting someone with my own kitchen.' },
+      { title: 'Give the next homeowner a starting point.', body: 'List what you handled and what the owner supplied. Then ask, “What gets in your way when you use your kitchen?” and put that question beside the estimate link. Now someone can start the conversation before picking a single finish.' },
+    ]}
+    links={[{ href: '/sage', label: 'See how Sage shows the Berkshire Road home' }]}
+    note={{ href: '/contractor-website-photos', kicker: 'Field notes / Project photography', title: 'Which photos actually help sell a remodel?' }}
+  />
+  <Faq title="Planning a website?" items={faq} />
+  <Closer
+    title="What should your site do?"
+    body="A few lines are enough: “We install sprinklers in Chubbuck and need estimate requests before spring.” Include your current site if you have one."
+    href="/?service=design#contact"
+    label="Request a quote"
+  />
+</Landing>

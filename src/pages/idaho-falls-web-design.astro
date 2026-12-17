@@ -1,180 +1,83 @@
 ---
-import Sprite from '../components/Sprite.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
----
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Idaho Falls Web Design for Service Businesses | Decibel Development</title>
-<meta name="description" content="Custom websites for Idaho Falls contractors and service crews. See how Decibel handles seasonal services, project galleries and estimate requests across eastern Idaho.">
-<link rel="canonical" href="https://decibeldevelopment.com/idaho-falls-web-design">
-<meta name="author" content="Andrew Nickell">
-<meta name="theme-color" content="#071D23">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Decibel Development">
-<meta property="og:title" content="Idaho Falls Web Design for Service Businesses | Decibel Development">
-<meta property="og:description" content="Custom websites for Idaho Falls contractors and service crews. See how Decibel handles seasonal services, project galleries and estimate requests across eastern Idaho.">
-<meta property="og:url" content="https://decibeldevelopment.com/idaho-falls-web-design">
-<meta property="og:image" content="https://decibeldevelopment.com/og/home.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script is:inline type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "Idaho Falls Web Design for Service Businesses",
-      "serviceType": "Web design",
-      "areaServed": "Idaho Falls, Idaho",
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://decibeldevelopment.com/#org",
-        "name": "Decibel Development",
-        "url": "https://decibeldevelopment.com/"
-      },
-      "url": "https://decibeldevelopment.com/idaho-falls-web-design",
-      "description": "Custom websites for Idaho Falls contractors and service crews. See how Decibel handles seasonal services, project galleries and estimate requests across eastern Idaho."
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do you have an Idaho Falls office?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "My studio is in Pocatello. We can review layouts together by video, share photos and copy online, and test a working preview before launch."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need a separate site for each town?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Usually one site is enough. A dedicated area page makes sense when you have different services, photos, availability or instructions for that area."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do you need for a redesign estimate?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Send your current address on the web, a list of services, your coverage area and one example of a lead you want more of. I’ll identify what to keep, what to rewrite and which pages need redirects."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Decibel Development",
-          "item": "https://decibeldevelopment.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Idaho Falls Web Design for Service Businesses",
-          "item": "https://decibeldevelopment.com/idaho-falls-web-design"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="services.css">
-<link rel="stylesheet" href="journal.css">
-<script is:inline defer src="signal.js"></script>
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Route from '../components/lx/Route.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Proof from '../components/lx/Proof.astro';
+import Switcher from '../components/lx/Switcher.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
 
-<link rel="stylesheet" href="navigation.css">
-<script is:inline defer src="navigation.js"></script>
-<script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6fcd7f223a884fbdbdab51979fb07bb8"}'></script>
-</head>
-<body class="resource falls">
-<Sprite />
-<a class="skip" href="#main">Skip to content</a>
-<Header cta="/?service=design#contact" />
-<main id="main">
-  <section class="intro">
-    <div class="backdrop"><img src="kendell/estate.webp" alt="A landscaped property from the Kendell Landscaping portfolio" fetchpriority="high"></div>
-    <div class="wrap">
-      <h1>Web design <span>for Idaho Falls.</span></h1>
-      <p>Can you get to my neighborhood? Do you take jobs this size? I build websites that answer those questions before the first call.</p>
-      <a class="btn btn-signal btn-lg" href="#example">See the Kendell project<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </div>
-  </section>
-  <section class="light" id="build">
-    <div class="wrap spread">
-      <div class="section-copy">
-        <h2>One crew, several towns.</h2>
-        <p>I’m Andrew Nickell, a web designer based in Pocatello. When a crew works between Pocatello and Idaho Falls, a single list of towns can hide an important detail. The places you’ll drive for a new patio may be very different from your weekly mowing route.</p>
-        <a href="/?service=design#contact">Get a quote →</a>
-      </div>
-      <ol class="steps">
-        <li><h3>Match services to routes</h3><p>We map where you take each kind of work. A customer in Idaho Falls can check whether you handle their type of job without hunting through the footer.</p></li>
-        <li><h3>Show the right job</h3><p>For a contractor, I pair project photos with the scope, materials and a short explanation of the work. A homeowner looking for a roof can skip the kitchen remodels.</p></li>
-        <li><h3>Collect a useful estimate request</h3><p>We ask for the town, job type and timing up front. A photo can help with a difficult site, but it shouldn’t be a reason to abandon the form.</p></li>
-      </ol>
-    </div>
-  </section>
-  <section class="feature" id="example">
-    <picture><img loading="lazy" src="kendell/snow.webp" alt="Winter services from the Kendell Landscaping project"></picture>
-    <article>
-      <h2>From lawn care to snow removal.</h2>
-      <p>Kendell’s service area includes Idaho Falls. We built a seasonal website that switches the emphasis from green lawns to snow and ice work. The estimate request stays easy to reach through both seasons.</p>
-      <a class="more" href="/kendell">Explore Kendell Landscaping <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </article>
-  </section>
-  <section class="field-story" aria-labelledby="field-title">
-    <div class="wrap field-grid">
-      <div class="field-lead">
-        <div class="folio">Booking a site visit</div>
-        <h2 id="field-title">Does Tuesday mean a phone call or a truck in the driveway?</h2>
-        <p>Picture a Pocatello crew that sets aside Tuesdays for estimates in Idaho Falls. A homeowner picks Tuesday on the website and takes the morning off. The office thinks she’s asking for a callback. I’d sort that out in three places before putting a calendar on the site.</p>
-        <canvas class="signal-print" aria-hidden="true"></canvas>
-      </div>
-      <div>
-        <div class="field-item">
-          <small>01 /</small>
-          <div><h3>Before someone picks a date</h3><p>If the office builds the route after requests come in, label the field “Preferred Tuesday.” Explain who will confirm the visit and how. Save “Book a visit” for a time you can actually hold for that customer.</p></div>
-        </div>
-        <div class="field-item">
-          <small>02 /</small>
-          <div><h3>On the confirmation screen</h3><p>Repeat the requested date and town so a homeowner can catch a mistake. If you need someone home to unlock a gate or walk the property line, say so here. Include a number to call if their plans change.</p></div>
-        </div>
-        <div class="field-item">
-          <small>03 /</small>
-          <div><h3>In the message your crew gets</h3><p>Try two requests with the same street name, one in Idaho Falls and one in Ammon. Open both on the phone your estimator carries. Can they tell which is which from the subject line? Check that tapping reply reaches the homeowner instead of sending a note back to your own office.</p><a href="/kendell">See how Kendell explains the first property walkthrough &rarr;</a></div>
-        </div>
-        <a class="note-link" href="/idaho-website-cost"><span class="folio">Field notes / Web design</span><strong>What does a website cost in Idaho?</strong><svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-    </div>
-  </section>
-  <section class="light" id="faq">
-    <div class="wrap spread faq">
-      <h2>Working together.</h2>
-      <div>
-        <details><summary>Do you have an Idaho Falls office?</summary><p>My studio is in Pocatello. We can review layouts together by video, share photos and copy online, and test a working preview before launch.</p></details>
-        <details><summary>Do I need a separate site for each town?</summary><p>Usually one site is enough. A dedicated area page makes sense when you have different services, photos, availability or instructions for that area.</p></details>
-        <details><summary>What do you need for a redesign estimate?</summary><p>Send your current address on the web, a list of services, your coverage area and one example of a lead you want more of. I’ll identify what to keep, what to rewrite and which pages need redirects.</p></details>
-      </div>
-    </div>
-  </section>
-  <section class="wrap quote">
-    <div><h2>Where do you work?</h2><p>Tell me which towns you serve and the kinds of projects you want next.</p></div>
-    <a class="btn btn-signal btn-lg" href="/?service=design#contact">Get a quote<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-  </section>
-</main>
-<Footer />
-</body>
-</html>
+const faq = [
+  { q: 'Do you have an Idaho Falls office?', a: 'My studio is in Pocatello. We can review layouts together by video, share photos and copy online, and test a working preview before launch.' },
+  { q: 'Do I need a separate site for each town?', a: 'Usually one site is enough. A dedicated area page makes sense when you have different services, photos, availability or instructions for that area.' },
+  { q: 'What do you need for a redesign estimate?', a: 'Send your current web address, a list of services, your coverage area and one example of a lead you want more of. I’ll identify what to keep, what to rewrite and which pages need redirects.' },
+];
+---
+<Landing
+  title="Idaho Falls Web Design for Service Businesses | Decibel Development"
+  description="Custom websites for Idaho Falls contractors and service crews. See how Decibel handles seasonal services, project galleries and estimate requests across eastern Idaho."
+  path="idaho-falls-web-design"
+  cta="/?service=design#contact"
+  service={{ name: 'Idaho Falls Web Design', type: 'Web design', area: 'Idaho Falls, ID' }}
+  faq={faq}
+>
+  <Hero
+    eyebrow="Web design / Idaho Falls"
+    lines={['Web design', 'for Idaho Falls.']}
+    em={1}
+    lede="Can you get to my neighborhood? Do you take jobs this size? Your website should answer those questions before the first call."
+    meta={['Service areas', 'Project galleries', 'Estimate requests']}
+    image={{ src: '/kendell/estate.webp', alt: 'Landscaped estate maintained by Kendell Landscaping' }}
+  />
+  <Route
+    label="Where you work"
+    title="One crew, several towns."
+    body="When a crew works between Pocatello and Idaho Falls, a single list of towns can hide an important detail. The places you’ll drive for a new patio may be very different from your weekly mowing route."
+    stops={[
+      { name: 'Pocatello', note: 'The studio' },
+      { name: 'Blackfoot', note: 'Bingham County' },
+      { name: 'Idaho Falls', note: 'You are here' },
+      { name: 'Ammon', note: 'Next door' },
+      { name: 'Rexburg', note: 'North on US-20' },
+    ]}
+    here={2}
+  />
+  <Chapters
+    label="What the site does"
+    title="Answer the route question first."
+    items={[
+      { title: 'Match services to routes.', body: 'We map where you take each kind of work. A customer in Idaho Falls can check whether you handle their type of job without hunting through the footer.' },
+      { title: 'Show the right job.', body: 'Project photos are paired with the scope, materials and a short explanation of the work. A homeowner looking for a roof can skip the kitchen remodels.' },
+      { title: 'Collect a useful estimate request.', body: 'We ask for the town, job type and timing up front. A photo can help with a difficult site, but it shouldn’t be a reason to abandon the form.' },
+    ]}
+    note={{ href: '/idaho-website-cost', kicker: 'Field notes / Web design', title: 'What does a website cost in Idaho?' }}
+  />
+  <Proof
+    href="/kendell"
+    src="/kendell/snow.webp"
+    alt="Kendell Landscaping snow removal at a home"
+    kicker="Case study / Kendell Landscaping"
+    title="From lawn care to snow removal."
+    body="Kendell’s service area includes Idaho Falls. We built a seasonal website that switches the emphasis from green lawns to snow and ice work. The estimate request stays easy to reach through both seasons."
+    link="Explore Kendell Landscaping"
+  />
+  <Switcher
+    id="tuesday"
+    label="Booking a site visit"
+    title="Does Tuesday mean a phone call or a truck in the driveway?"
+    intro="Picture a Pocatello crew that sets aside Tuesdays for estimates in Idaho Falls. A homeowner picks Tuesday on the website and takes the morning off. The office thinks she’s asking for a callback. I’d sort that out in three places before putting a calendar on the site."
+    tabs={[
+      { tab: 'Picking a date', title: 'Before someone picks a date', body: 'If the office builds the route after requests come in, label the field “Preferred Tuesday.” Explain who will confirm the visit and how. Save “Book a visit” for a time you can actually hold for that customer.' },
+      { tab: 'Confirmation', title: 'On the confirmation screen', body: 'Repeat the requested date and town so a homeowner can catch a mistake. If you need someone home to unlock a gate or walk the property line, say so here. Include a number to call if their plans change.' },
+      { tab: 'Crew message', title: 'In the message your crew gets', body: 'Try two requests with the same street name, one in Idaho Falls and one in Ammon. Open both on the phone your estimator carries. Can they tell which is which from the subject line? Check that tapping reply reaches the homeowner, not your own office. <a href="/kendell">See how Kendell explains the first walkthrough</a>.' },
+    ]}
+  />
+  <Faq title="Working together." items={faq} />
+  <Closer
+    title="Where do you work?"
+    body="Tell me which towns you serve and the kinds of projects you want next."
+    href="/?service=design#contact"
+    label="Get a quote"
+  />
+</Landing>

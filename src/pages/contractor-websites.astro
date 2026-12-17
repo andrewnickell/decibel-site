@@ -1,215 +1,82 @@
 ---
-import Sprite from '../components/Sprite.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
----
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Websites for Contractors &amp; Home Service Businesses in Idaho | Decibel Development</title>
-<meta name="description" content="Custom websites for Idaho contractors, builders, landscapers and home service crews. Show your best projects, explain your service area and turn visitors into estimate requests.">
-<link rel="canonical" href="https://decibeldevelopment.com/contractor-websites">
-<meta name="author" content="Andrew Nickell">
-<meta name="theme-color" content="#071D23">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Decibel Development">
-<meta property="og:title" content="Websites for Contractors &amp; Home Service Businesses in Idaho | Decibel Development">
-<meta property="og:description" content="Custom websites for Idaho contractors, builders, landscapers and home service crews. Show your best projects, explain your service area and turn visitors into estimate requests.">
-<meta property="og:url" content="https://decibeldevelopment.com/contractor-websites">
-<meta property="og:image" content="https://decibeldevelopment.com/og/sage.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<script is:inline type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "Websites for Contractors and Home Service Businesses",
-      "serviceType": "Web design",
-      "url": "https://decibeldevelopment.com/contractor-websites",
-      "description": "Custom websites for Idaho contractors, builders, landscapers and home service crews. Show your best projects, explain your service area and turn visitors into estimate requests.",
-      "audience": {
-        "@type": "BusinessAudience",
-        "audienceType": "Contractors, builders, landscapers and home service businesses"
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Pocatello"
-        },
-        {
-          "@type": "City",
-          "name": "Idaho Falls"
-        },
-        {
-          "@type": "State",
-          "name": "Idaho"
-        }
-      ],
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://decibeldevelopment.com/#org",
-        "name": "Decibel Development",
-        "url": "https://decibeldevelopment.com/"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do you only build websites for contractors?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No, but builders, remodelers, landscapers and other home service crews are a big part of the work, so I know the questions homeowners ask before they call."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much does a contractor website cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on how many services and projects you want to show and whether you need online booking. Each quote itemizes design, writing and development. See example prices from Idaho studios."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can you help us show up on Google Maps?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Your website and Google Business Profile work together. I can build the site and set up the profile, or pair the new site with ongoing local SEO."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "We don’t have good project photos. Can we still start?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Phone photos from recent jobs work for a first launch. I’ll send a shot list so your next projects are easier to show."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which areas do you serve?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The studio is in Pocatello, and I work with crews across Chubbuck, Blackfoot, Idaho Falls and the rest of Idaho."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Decibel Development",
-          "item": "https://decibeldevelopment.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Contractor Websites",
-          "item": "https://decibeldevelopment.com/contractor-websites"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="services.css">
-<link rel="stylesheet" href="journal.css">
-<script is:inline defer src="signal.js"></script>
+import Landing from '../layouts/Landing.astro';
+import Hero from '../components/lx/Hero.astro';
+import Statement from '../components/lx/Statement.astro';
+import Chapters from '../components/lx/Chapters.astro';
+import Proof from '../components/lx/Proof.astro';
+import Switcher from '../components/lx/Switcher.astro';
+import Faq from '../components/lx/Faq.astro';
+import Closer from '../components/lx/Closer.astro';
 
-<link rel="stylesheet" href="navigation.css">
-<script is:inline defer src="navigation.js"></script>
-<script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6fcd7f223a884fbdbdab51979fb07bb8"}'></script>
-</head>
-<body class="resource">
-<Sprite />
-<a class="skip" href="#main">Skip to content</a>
-<Header cta="/?service=design#contact" />
-<main id="main">
-  <section class="intro">
-    <div class="backdrop"><img src="sage/hiram.webp" alt="A newly built two-story home from the Sage Builders portfolio" fetchpriority="high"></div>
-    <div class="wrap">
-      <h1>Websites <span>for contractors.</span></h1>
-      <p>Homeowners want to see your work, know you’ll come to their neighborhood and request an estimate in under a minute. Your site should make all three easy from a phone.</p>
-      <a class="btn btn-signal btn-lg" href="/?service=design#contact">Get a website quote<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </div>
-  </section>
-  <section class="light" id="build">
-    <div class="wrap spread">
-      <div class="section-copy">
-        <h2>Built for the estimate request.</h2>
-        <p>A contractor site has one job: turn a homeowner’s search into a request your crew can price. Every page should help them decide you’re the right fit for their project, in their town, this season.</p>
-        <a href="#faq">See pricing and timing →</a>
-      </div>
-      <ol class="steps">
-        <li><h3>Service pages that match searches</h3><p>A page for each job you want more of, like roof repair, kitchen remodels or snow removal, with the towns you cover. That’s what homeowners type into Google and what Google needs to show you.</p></li>
-        <li><h3>Project galleries with context</h3><p>Photos paired with the scope, materials and timeline, so a homeowner can find a job like theirs. <a href="/contractor-website-photos">Which photos actually help sell a remodel?</a></p></li>
-        <li><h3>An estimate form your crew can use</h3><p>Ask for the town, job type and timing up front. Requests land on the phone your estimator carries, and every page has tap-to-call.</p></li>
-      </ol>
-    </div>
-  </section>
-  <section class="feature" id="example">
-    <picture><img loading="lazy" src="sage/b21.webp" alt="A finished kitchen with walnut cabinets and white quartz counters from a Sage Builders home"></picture>
-    <article>
-      <h2>One builder, two kinds of buyer.</h2>
-      <p>Sage Builders needed to reach families touring a new build and homeowners with hail damage. Each gets its own path: a room-by-room tour of the Berkshire Road home, and a separate roofing site with a free inspection request.</p>
-      <a class="more" href="/sage">Explore Sage Builders <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    </article>
-  </section>
-  <section class="field-story" aria-labelledby="field-title">
-    <div class="wrap field-grid">
-      <div class="field-lead">
-        <div class="folio">Writing a service page</div>
-        <h2 id="field-title">What should a homeowner know before they call?</h2>
-        <p>Say you build decks in Chubbuck. A homeowner lands on your deck page from Google at nine at night. Nobody’s answering the phone, so the page has to answer three questions on its own.</p>
-        <canvas class="signal-print" aria-hidden="true"></canvas>
-      </div>
-      <div>
-        <div class="field-item">
-          <small>01 /</small>
-          <div><h3>Will you come to me?</h3><p>List the towns you cover for this kind of job, not just a county. If there’s a minimum project size outside town, say so. It saves you a wasted drive and them a wasted wait.</p></div>
-        </div>
-        <div class="field-item">
-          <small>02 /</small>
-          <div><h3>Have you done a job like mine?</h3><p>Show two or three finished decks with the size, material and how long the build took. A composite deck on a sloped lot tells a homeowner more than ten photos of flat patios.</p></div>
-        </div>
-        <div class="field-item">
-          <small>03 /</small>
-          <div><h3>What happens after I ask?</h3><p>Say when you call back, whether the estimate is free and whether someone needs to be home. A clear next step is often what makes someone submit the form instead of closing the tab.</p></div>
-        </div>
-        <a class="note-link" href="/google-ads-cost-per-job"><span class="folio">Field notes / Google Ads</span><strong>How much can you spend to book one job?</strong><svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      </div>
-    </div>
-  </section>
-  <section class="light" id="faq">
-    <div class="wrap spread faq">
-      <h2>Planning a contractor site?</h2>
-      <div>
-        <details><summary>Do you only build websites for contractors?</summary><p>No, but builders, remodelers, landscapers and other home service crews are a big part of the work, so I know the questions homeowners ask before they call.</p></details>
-        <details><summary>How much does a contractor website cost?</summary><p>It depends on how many services and projects you want to show and whether you need online booking. Each quote itemizes design, writing and development. <a href="/idaho-website-cost">See example prices from Idaho studios</a>.</p></details>
-        <details><summary>Can you help us show up on Google Maps?</summary><p>Your website and Google Business Profile work together. I can build the site and set up the profile, or pair the new site with ongoing <a href="/pocatello-local-seo">local SEO</a>.</p></details>
-        <details><summary>We don’t have good project photos. Can we still start?</summary><p>Yes. Phone photos from recent jobs work for a first launch. I’ll send a <a href="/contractor-website-photos">shot list</a> so your next projects are easier to show.</p></details>
-        <details><summary>Which areas do you serve?</summary><p>The studio is in Pocatello, and I work with crews across Chubbuck, Blackfoot, <a href="/idaho-falls-web-design">Idaho Falls</a> and the rest of Idaho.</p></details>
-      </div>
-    </div>
-  </section>
-  <section class="wrap quote">
-    <div><h2>What job do you want more of?</h2><p>Tell me the work you want to book next season and the towns you cover.</p></div>
-    <a class="btn btn-signal btn-lg" href="/?service=design#contact">Get a quote<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-  </section>
-</main>
-<Footer />
-</body>
-</html>
+const faq = [
+  { q: 'Do you only build websites for contractors?', a: 'No, but builders, remodelers, landscapers and other home service crews are a big part of the work, so I know the questions homeowners ask before they call.' },
+  { q: 'How much does a contractor website cost?', a: 'It depends on how many services and projects you want to show and whether you need online booking. Each quote itemizes design, writing and development. <a href="/idaho-website-cost">See example prices from Idaho studios</a>.' },
+  { q: 'Can you help us show up on Google Maps?', a: 'Your website and Google Business Profile work together. I can build the site and set up the profile, or pair the new site with ongoing <a href="/pocatello-local-seo">local SEO</a>.' },
+  { q: 'We don’t have good project photos. Can we still start?', a: 'Yes. Phone photos from recent jobs work for a first launch. I’ll send a <a href="/contractor-website-photos">shot list</a> so your next projects are easier to show.' },
+  { q: 'Which areas do you serve?', a: 'The studio is in Pocatello, and I work with crews across Chubbuck, Blackfoot, <a href="/idaho-falls-web-design">Idaho Falls</a> and the rest of Idaho.' },
+];
+---
+<Landing
+  title="Websites for Contractors & Home Service Businesses in Idaho | Decibel Development"
+  description="Custom websites for Idaho contractors, builders, landscapers and home service crews. Show your best projects, explain your service area and turn visitors into estimate requests."
+  path="contractor-websites"
+  cta="/?service=design#contact"
+  service={{ name: 'Contractor Website Design', type: 'Web design', area: 'Idaho' }}
+  faq={faq}
+>
+  <Hero
+    eyebrow="Contractors / Home services"
+    lines={['Websites', 'for contractors.']}
+    em={1}
+    lede="Homeowners want to see your work, know you’ll come to their neighborhood and request an estimate in under a minute. Your site should make all three easy from a phone."
+    meta={['Service pages', 'Project galleries', 'Estimate requests']}
+    image={{ src: '/sage/hiram.webp', alt: 'Finished custom home built by Sage Builders' }}
+  />
+  <Statement
+    label="Built for the estimate request"
+    text="A contractor site has one job: turn a homeowner’s search into a request your crew can price."
+  />
+  <Chapters
+    label="What goes on it"
+    title="Every page helps them decide you’re the right fit."
+    lede="For their project, in their town, this season."
+    items={[
+      { title: 'Service pages that match searches.', body: 'A page for each job you want more of, like roof repair, kitchen remodels or snow removal, with the towns you cover. That’s what homeowners type into Google and what Google needs to show you.' },
+      { title: 'Project galleries with context.', body: 'Photos paired with the scope, materials and timeline, so a homeowner can find a job like theirs. <a href="/contractor-website-photos">Which photos actually help sell a remodel?</a>' },
+      { title: 'An estimate form your crew can use.', body: 'Ask for the town, job type and timing up front. Requests land on the phone your estimator carries, and every page has tap-to-call.' },
+    ]}
+    links={[
+      { href: '/roofing-websites', label: 'Roofers' },
+      { href: '/landscaping-websites', label: 'Landscapers' },
+      { href: '/plumbing-hvac-websites', label: 'Plumbing & HVAC' },
+    ]}
+    note={{ href: '/google-ads-cost-per-job', kicker: 'Field notes / Google Ads', title: 'How much can you spend to book one job?' }}
+  />
+  <Proof
+    href="/sage"
+    src="/sage/b21.webp"
+    alt="Interior of a Sage Builders home"
+    kicker="Case study / Sage Builders"
+    title="One builder, two kinds of buyer."
+    body="Sage Builders needed to reach families touring a new build and homeowners with hail damage. Each gets its own path: a room-by-room tour of the Berkshire Road home, and a separate roofing site with a free inspection request."
+    link="Explore Sage Builders"
+  />
+  <Switcher
+    id="service-page"
+    label="Writing a service page"
+    title="What should a homeowner know before they call?"
+    intro="Say you build decks in Chubbuck. A homeowner lands on your deck page from Google at nine at night. Nobody’s answering the phone, so the page has to answer three questions on its own."
+    tabs={[
+      { tab: 'Will you come?', title: 'Will you come to me?', body: 'List the towns you cover for this kind of job, not just a county. If there’s a minimum project size outside town, say so. It saves you a wasted drive and them a wasted wait.' },
+      { tab: 'Done one like mine?', title: 'Have you done a job like mine?', body: 'Show two or three finished decks with the size, material and how long the build took. A composite deck on a sloped lot tells a homeowner more than ten photos of flat patios.' },
+      { tab: 'What happens next?', title: 'What happens after I ask?', body: 'Say when you call back, whether the estimate is free and whether someone needs to be home. A clear next step is often what makes someone submit the form instead of closing the tab.' },
+    ]}
+  />
+  <Faq title="Planning a contractor site?" items={faq} />
+  <Closer
+    title="What job do you want more of?"
+    body="Tell me the work you want to book next season and the towns you cover."
+    href="/?service=design#contact"
+    label="Get a quote"
+  />
+</Landing>
